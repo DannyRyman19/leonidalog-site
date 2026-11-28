@@ -1,5 +1,5 @@
 {
-  "version": 163,
+  "version": 165,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5609,6 +5609,7 @@
     },
     {
       "id": "cd-02-14",
+      "imageURL": "https://leonidalog.app/images/cards/cd-02-14.jpg",
       "title": "Kyle Lewicki - Silver",
       "category": "cards",
       "subgroup": "Vice City Narcos",
@@ -5617,7 +5618,10 @@
       "ny": 0.318,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 24 cards in the Vice City Narcos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Narcos set. At the Port Gellhorn courts on Gellhorn Ave and Washburn Ave: on the metal bleachers by the fence, next to the green bag.",
+      "guideLinks": {
+        "Port Gellhorn courts": "hp-092"
+      }
     },
     {
       "id": "cd-02-15",
@@ -7344,6 +7348,7 @@
     },
     {
       "id": "cd-08-01",
+      "imageURL": "https://leonidalog.app/images/cards/cd-08-01.jpg",
       "title": "Anthony Herndon - Bronze",
       "category": "cards",
       "subgroup": "Los Santos Corkers",
@@ -7352,7 +7357,7 @@
       "ny": 0.315,
       "region": "Kelly County",
       "area": "Frogswater",
-      "guide": "One of the 24 cards in the Los Santos Corkers set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Corkers set. In Frogswater: inside a workshop shed, on the wooden desk under the clock, next to the stepladder."
     },
     {
       "id": "cd-08-02",
@@ -8684,6 +8689,7 @@
     },
     {
       "id": "cd-12-21",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-21.jpg",
       "title": "Sapphire - Bronze",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8692,7 +8698,7 @@
       "ny": 0.3168,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. In Ambrosia: down in the basement of the house, on the bedside table next to the bed."
     },
     {
       "id": "cd-12-22",
@@ -9211,15 +9217,16 @@
     },
     {
       "id": "cd-14-20",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-20.jpg",
       "title": "Lexi Campbell - Gold",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
       "spoiler": true,
-      "nx": 0.3433,
-      "ny": 0.3292,
+      "nx": 0.3435,
+      "ny": 0.3288,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. In Port Gellhorn: in a dark back room full of music gear, on top of the old monitor on the desk by the filing cabinet."
     },
     {
       "id": "cd-14-21",
@@ -9531,6 +9538,7 @@
     },
     {
       "id": "cd-15-08",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-08.jpg",
       "title": "Chrissie - Pink",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9539,7 +9547,10 @@
       "ny": 0.3343,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In Port Gellhorn, by the Prairie Court stunt jump: in a dark house nearby, on the old red armchair by the window.",
+      "guideLinks": {
+        "Prairie Court stunt jump": "sj-019"
+      }
     },
     {
       "id": "cd-15-09",
@@ -9813,6 +9824,7 @@
     },
     {
       "id": "cd-15-30",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-30.jpg",
       "title": "Louise - Silver",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9821,7 +9833,7 @@
       "ny": 0.3109,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In Belville: in the men's bathroom, on the toilet cistern in the stall with the garden gnome."
     },
     {
       "id": "cd-15-31",
@@ -9863,15 +9875,16 @@
     },
     {
       "id": "cd-15-34",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-34.jpg",
       "title": "Serena - Bronze",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
       "spoiler": true,
       "nx": 0.548,
-      "ny": 0.2042,
+      "ny": 0.2039,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In Kalaga National Park: by the old blue sofa outside, on the ground next to the pile of magazines in front of it."
     },
     {
       "id": "cd-15-35",
@@ -10327,15 +10340,16 @@
     },
     {
       "id": "cd-16-33",
+      "imageURL": "https://leonidalog.app/images/cards/cd-16-33.jpg",
       "title": "Todd - Purple",
       "category": "cards",
       "subgroup": "The Legends of Ratface",
       "spoiler": true,
-      "nx": 0.6643,
-      "ny": 0.2639,
+      "nx": 0.6642,
+      "ny": 0.2648,
       "region": "Leonard County",
       "area": "Blackrock Beach",
-      "guide": "One of the 36 cards in The Legends of Ratface set. Follow the map pin."
+      "guide": "One of the 36 cards in The Legends of Ratface set. On the wooden lookout deck above the highway near Blackrock Beach: on the floor by the bench."
     },
     {
       "id": "cd-16-34",
@@ -10521,15 +10535,19 @@
     },
     {
       "id": "cd-17-12",
+      "imageURL": "https://leonidalog.app/images/cards/cd-17-12.jpg",
       "title": "Great Uncle Sam & President Blunt - White",
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
       "spoiler": true,
-      "nx": 0.3514,
-      "ny": 0.318,
+      "nx": 0.351,
+      "ny": 0.3174,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
+      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Across the road from the Port Gellhorn courts: in a small house, on top of the washing machine by the laundry basket.",
+      "guideLinks": {
+        "Port Gellhorn courts": "hp-092"
+      }
     },
     {
       "id": "cd-17-13",
@@ -11217,6 +11235,7 @@
     },
     {
       "id": "cd-18-31",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-31.jpg",
       "title": "Side Effect - Light Blue",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
@@ -11225,7 +11244,10 @@
       "ny": 0.3371,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. In Port Gellhorn, by the Prairie Court stunt jump: in the pink bedroom of the trailer next to it, on top of the chest of drawers.",
+      "guideLinks": {
+        "Prairie Court stunt jump": "sj-019"
+      }
     },
     {
       "id": "cd-18-32",
@@ -14719,6 +14741,35 @@
       }
     },
     {
+      "id": "fl-030",
+      "title": "Flamingo 30",
+      "category": "flamingos",
+      "spoiler": true,
+      "nx": 0.271,
+      "ny": 0.5529,
+      "guide": "Belpoint: at the very top of Belpoint Lighthouse. Climb the ladder up to the platform.",
+      "region": "Mariana County",
+      "area": "Belpoint"
+    },
+    {
+      "id": "fl-031",
+      "title": "Flamingo 31",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Key Lento: at the north end of the island, on the ground between two trees next to a fire hydrant.",
+      "region": "Mariana County",
+      "area": "Key Lento"
+    },
+    {
+      "id": "fl-032",
+      "title": "Flamingo 32",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn: on the small island just west of town, on top of a rubbish heap under a dumped fridge.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
       "id": "mz-01",
       "imageURL": "https://leonidalog.app/images/magazines/mz-01.jpg",
       "title": "Ashes of Glory",
@@ -14929,13 +14980,14 @@
     },
     {
       "id": "mz-14",
+      "imageURL": "https://leonidalog.app/images/magazines/mz-14.jpg",
       "title": "The Johnsons (Issue 1)",
       "category": "magazines",
       "subgroup": "Kelly County",
       "spoiler": true,
-      "nx": 0.4053,
-      "ny": 0.3493,
-      "guide": "Gellhorn: inside Alpha Gas, northeast of the Starlet Motel.",
+      "nx": 0.4057,
+      "ny": 0.3481,
+      "guide": "Gellhorn: inside Alpha Gas, northeast of the Starlet Motel, on the magazine rack next to the cash machine.",
       "region": "Kelly County",
       "area": "Gellhorn"
     },
@@ -15155,6 +15207,7 @@
     },
     {
       "id": "bs-5",
+      "imageURL": "https://leonidalog.app/images/book-swaps/bs-5.jpg",
       "title": "Humanity vs Space",
       "category": "book-swaps",
       "spoiler": true,
@@ -16028,6 +16081,42 @@
       "region": "Lummox County",
       "guide": "Frampton Islands: on the west coast of the largest island. Guides say there's a second one a little further north, by the cliff.",
       "area": "Frampton Islands"
+    },
+    {
+      "id": "mt-31",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Little Hardin Island",
+      "guide": "Burg Facility 2, out in the sea east of Little Hardin Island: dive in through the hatch, and the meteorite is inside the station. Two guides say the other Burg stations hold meteorites; the exact spot comes from one of them."
+    },
+    {
+      "id": "mt-32",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Wild Hog Point",
+      "guide": "Burg Facility 3, underwater west of Wild Hog Point by the sand bars: inside the station, on the counter next to the action figures. Two guides say the other Burg stations hold meteorites; the exact spot comes from one of them."
+    },
+    {
+      "id": "mt-33",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Burg Facility 5, underwater east of Key Lento near Kenton's shop: inside the station, on the counter beside the computer. Two guides say the other Burg stations hold meteorites; the exact spot comes from one of them."
+    },
+    {
+      "id": "mt-34",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Belpoint",
+      "guide": "Belpoint Island, west of Capri: tucked just under the wooden pier, close to the Santa statue. One guide puts it at the pier on the island's north side."
     },
     {
       "id": "hl-01",
@@ -17298,6 +17387,7 @@
     },
     {
       "id": "ws-thrillbilly-mascot",
+      "imageURL": "https://leonidalog.app/images/waink/ws-thrillbilly-mascot.jpg",
       "title": "Thrillbilly Mascot",
       "category": "waink",
       "subgroup": "Sculptures",
@@ -17773,6 +17863,7 @@
     },
     {
       "id": "sm-11",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-11.jpg",
       "title": "Lilac-Brown 90s Beach Waves",
       "category": "style-magazines",
       "subgroup": "Lucia",
@@ -17795,6 +17886,7 @@
     },
     {
       "id": "sm-13",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-13.jpg",
       "title": "The Bridge to Enlightenment",
       "category": "style-magazines",
       "subgroup": "Tattoos",
@@ -17822,6 +17914,7 @@
     },
     {
       "id": "sm-15",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-15.jpg",
       "title": "The Tower Tarot & The High Priestess Tarot",
       "category": "style-magazines",
       "subgroup": "Tattoos",
@@ -17874,15 +17967,16 @@
     },
     {
       "id": "sm-19",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-19.jpg",
       "title": "Graffiti Point",
       "category": "style-magazines",
       "subgroup": "Tattoos",
       "spoiler": true,
-      "nx": 0.4567,
-      "ny": 0.1994,
+      "nx": 0.4576,
+      "ny": 0.2001,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "A tattoo magazine at the very top of the fire lookout tower in Mount Kalaga National Park.",
+      "guide": "A tattoo magazine at the very top of the fire lookout tower in Mount Kalaga National Park: on the kitchen counter in the lookout cabin, next to the hot plate.",
       "areas": [
         {
           "nx": 0.4567,
@@ -18079,6 +18173,16 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "A hairstyle magazine for Jason at a run-down beach shack in west Port Gellhorn: up the stairs and round the balcony, on the floor next to the lounge chairs at the end."
+    },
+    {
+      "id": "sm-38",
+      "title": "Rose Buzz Cut",
+      "category": "style-magazines",
+      "subgroup": "Jason",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "guide": "A hairstyle magazine for Jason in south-west Balsero, a short way south-west of the Lumberjack trailer: break into the blue house and it's on the table to the left of the sliding doors."
     },
     {
       "id": "sm-37",
@@ -18293,6 +18397,7 @@
     },
     {
       "id": "sj-017",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-017.jpg",
       "title": "Richard Barebone overpass, south end",
       "category": "stunt-jumps",
       "subgroup": "Leonard County",
@@ -18317,6 +18422,7 @@
     },
     {
       "id": "sj-019",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-019.jpg",
       "title": "Prairie Court",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18329,6 +18435,7 @@
     },
     {
       "id": "sj-020",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-020.jpg",
       "title": "Starlet Motel construction site",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18353,6 +18460,7 @@
     },
     {
       "id": "sj-022",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-022.jpg",
       "title": "Saputka River",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18423,6 +18531,7 @@
     },
     {
       "id": "sj-mud-club-pond",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-mud-club-pond.jpg",
       "title": "Mud Club Pond",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18620,6 +18729,7 @@
     },
     {
       "id": "sj-gellhorn-roadworks-east",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-gellhorn-roadworks-east.jpg",
       "title": "Gellhorn Roadworks East",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18644,6 +18754,7 @@
     },
     {
       "id": "sj-lake-leonida-lock-east",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-lake-leonida-lock-east.jpg",
       "title": "Lake Leonida Lock East",
       "category": "stunt-jumps",
       "subgroup": "Leonard County",
@@ -18667,6 +18778,7 @@
     },
     {
       "id": "sj-gellhorn-drive-in-theatre",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-gellhorn-drive-in-theatre.jpg",
       "title": "Gellhorn Drive-In Theatre",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18792,6 +18904,7 @@
     },
     {
       "id": "sj-lake-leonida-lock-northwest",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-lake-leonida-lock-northwest.jpg",
       "title": "Lake Leonida Lock Northwest",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -18999,6 +19112,7 @@
     },
     {
       "id": "sj-richard-barebone-overpass-north",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-richard-barebone-overpass-north.jpg",
       "title": "Richard Barebone Overpass North",
       "category": "stunt-jumps",
       "subgroup": "Lummox County",
@@ -19058,6 +19172,7 @@
     },
     {
       "id": "sj-kalaga-roadside",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-kalaga-roadside.jpg",
       "title": "Kalaga Roadside",
       "category": "stunt-jumps",
       "subgroup": "Lummox County",
@@ -19592,6 +19707,7 @@
     },
     {
       "id": "sj-port-gellhorn-center-of-praise-purpose",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-port-gellhorn-center-of-praise-purpose.jpg",
       "title": "Port Gellhorn Center of Praise & Purpose",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -23883,6 +23999,7 @@
     },
     {
       "id": "hp-093",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-093.jpg",
       "title": "Port Gellhorn courts (2)",
       "category": "hoops",
       "subgroup": "Kelly County",
@@ -23895,6 +24012,7 @@
     },
     {
       "id": "hp-094",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-094.jpg",
       "title": "Port Gellhorn courts (3)",
       "category": "hoops",
       "subgroup": "Kelly County",
@@ -23907,6 +24025,7 @@
     },
     {
       "id": "hp-095",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-095.jpg",
       "title": "Port Gellhorn courts (4)",
       "category": "hoops",
       "subgroup": "Kelly County",
@@ -23919,6 +24038,7 @@
     },
     {
       "id": "hp-092",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-092.jpg",
       "title": "Port Gellhorn courts (1)",
       "category": "hoops",
       "subgroup": "Kelly County",
@@ -35246,6 +35366,177 @@
       "guide": "Look in the forest. Deck 8 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-american-black-bear"
+      ]
+    },
+    {
+      "id": "bd-09-gulf-coast-box-turtle",
+      "title": "Gulf Coast box turtle",
+      "category": "bret-decks",
+      "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
+      "spoiler": true,
+      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-gulf-coast-box-turtle"
+      ]
+    },
+    {
+      "id": "bd-09-blue-axanthic-iguana",
+      "title": "Blue axanthic iguana",
+      "category": "bret-decks",
+      "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
+      "spoiler": true,
+      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-blue-axanthic-iguana"
+      ]
+    },
+    {
+      "id": "bd-09-leonida-black-bobcat",
+      "title": "Leonida black bobcat",
+      "category": "bret-decks",
+      "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
+      "spoiler": true,
+      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-leonida-black-bobcat"
+      ]
+    },
+    {
+      "id": "bd-10-round-tailed-muskrat",
+      "title": "Round-tailed muskrat",
+      "category": "bret-decks",
+      "subgroup": "Deck 10: Musk Glands and Gator Skin",
+      "spoiler": true,
+      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-round-tailed-muskrat"
+      ]
+    },
+    {
+      "id": "bd-10-albino-american-alligator",
+      "title": "Albino American alligator",
+      "category": "bret-decks",
+      "subgroup": "Deck 10: Musk Glands and Gator Skin",
+      "spoiler": true,
+      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-albino-american-alligator"
+      ]
+    },
+    {
+      "id": "bd-10-mosaic-mottled-duck",
+      "title": "Mosaic mottled duck",
+      "category": "bret-decks",
+      "subgroup": "Deck 10: Musk Glands and Gator Skin",
+      "spoiler": true,
+      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-mosaic-mottled-duck"
+      ]
+    },
+    {
+      "id": "bd-11-super-red-iguana",
+      "title": "Super red iguana",
+      "category": "bret-decks",
+      "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
+      "spoiler": true,
+      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-super-red-iguana"
+      ]
+    },
+    {
+      "id": "bd-11-softshell-turtle",
+      "title": "Softshell turtle",
+      "category": "bret-decks",
+      "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
+      "spoiler": true,
+      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-softshell-turtle"
+      ]
+    },
+    {
+      "id": "bd-11-piebald-whitetail-buck",
+      "title": "Piebald whitetail buck",
+      "category": "bret-decks",
+      "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
+      "spoiler": true,
+      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-piebald-whitetail-buck"
+      ]
+    },
+    {
+      "id": "bd-12-northern-silver-coyote",
+      "title": "Northern silver coyote",
+      "category": "bret-decks",
+      "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
+      "spoiler": true,
+      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-northern-silver-coyote"
+      ]
+    },
+    {
+      "id": "bd-12-soot-spotted-cottontail-rabbit",
+      "title": "Soot-spotted cottontail rabbit",
+      "category": "bret-decks",
+      "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
+      "spoiler": true,
+      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-soot-spotted-cottontail-rabbit"
+      ]
+    },
+    {
+      "id": "bd-12-albino-spectacled-caiman",
+      "title": "Albino spectacled caiman",
+      "category": "bret-decks",
+      "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
+      "spoiler": true,
+      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-albino-spectacled-caiman"
+      ]
+    },
+    {
+      "id": "bd-13-unique-panther",
+      "title": "Unique panther",
+      "category": "bret-decks",
+      "subgroup": "Deck 13: Snapmatic Panther",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Belpoint",
+      "guide": "Deck 13 target, found on Belpoint Island west of Capri. Take it down with the SM-69 and send Bret a photo of it.",
+      "linkedMissions": [
+        "an-unique-panther"
+      ]
+    },
+    {
+      "id": "bd-14-unique-coyote",
+      "title": "Unique coyote",
+      "category": "bret-decks",
+      "subgroup": "Deck 14: Snapmatic Coyote",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Deck 14 target, in the fields north of the big houses above Belville. Take it down with the Mediator and deliver it to Bret yourself.",
+      "linkedMissions": [
+        "an-unique-coyote"
+      ]
+    },
+    {
+      "id": "bd-15-unique-white-fox",
+      "title": "Unique white fox",
+      "category": "bret-decks",
+      "subgroup": "Deck 15: Snapmatic White Fox",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Emerald Springs",
+      "guide": "Deck 15 target, in the field between the highway and the Emerald Springs amusement park. Take it down with the Mediator and deliver it to Bret yourself.",
+      "linkedMissions": [
+        "an-unique-white-fox"
       ]
     },
     {
