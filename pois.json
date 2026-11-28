@@ -1,5 +1,5 @@
 {
-  "version": 165,
+  "version": 166,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -276,7 +276,7 @@
       "symbol": "watch.analog",
       "colorHex": "E0B84A",
       "verb": "found",
-      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 15 of 34 so far, more as guides find them.",
+      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 16 of 34 so far, more as guides find them.",
       "collectible": true
     },
     {
@@ -6848,6 +6848,7 @@
     },
     {
       "id": "cd-06-09",
+      "imageURL": "https://leonidalog.app/images/cards/cd-06-09.jpg",
       "title": "Dimitri Petrov - Standard",
       "category": "cards",
       "subgroup": "Liberty City Penetrators",
@@ -6856,7 +6857,10 @@
       "ny": 0.3694,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "One of the 24 cards in the Liberty City Penetrators set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Penetrators set. At the lakeside park courts in north Belville: on the metal bleachers by the fence, next to the blue cool box.",
+      "guideLinks": {
+        "lakeside park courts": "hp-040"
+      }
     },
     {
       "id": "cd-06-10",
@@ -7113,6 +7117,7 @@
     },
     {
       "id": "cd-07-06",
+      "imageURL": "https://leonidalog.app/images/cards/cd-07-06.jpg",
       "title": "Atonga Alaalatoa - Standard",
       "category": "cards",
       "subgroup": "Liberty City Wrath",
@@ -7121,7 +7126,7 @@
       "ny": 0.3899,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. In Belville: at the sports field with the Manifest banner, on the top row of the concrete bleachers, next to a water bottle."
     },
     {
       "id": "cd-07-07",
@@ -14955,15 +14960,19 @@
     },
     {
       "id": "mz-12",
+      "imageURL": "https://leonidalog.app/images/magazines/mz-12.jpg",
       "title": "Remote Strike",
       "category": "magazines",
       "subgroup": "Vice Beach",
       "spoiler": true,
       "nx": 0.7416,
       "ny": 0.4404,
-      "guide": "Penmarch Isle, Washington Beach: the back room at Ajax Gym. From chapter 4.",
+      "guide": "Penmarch Isle, Washington Beach: the back room at Ajax Gym. From chapter 4. There's a second copy in Tallaloko, on a bedside table in the same house as the Crowex Ambassador 'Sprunk' watch (pictured).",
       "region": "Vice Beach",
-      "area": "Oldby Island"
+      "area": "Oldby Island",
+      "guideLinks": {
+        "Crowex Ambassador 'Sprunk'": "wt-16"
+      }
     },
     {
       "id": "mz-13",
@@ -17712,6 +17721,22 @@
       "area": "Leaf Links"
     },
     {
+      "id": "wt-16",
+      "imageURL": "https://leonidalog.app/images/watches/wt-16.jpg",
+      "title": "Crowex Ambassador 'Sprunk'",
+      "category": "watches",
+      "subgroup": "Lummox County",
+      "spoiler": true,
+      "nx": 0.5739,
+      "ny": 0.1777,
+      "guide": "Tallaloko: in a house on the looping road of hillside homes west of the lake. It's on the bedside table by the window, next to the Fleek magazine. A copy of the Remote Strike magazine is on the other bedside table.",
+      "region": "Lummox County",
+      "area": "Tallaloko",
+      "guideLinks": {
+        "Remote Strike": "mz-12"
+      }
+    },
+    {
       "id": "sm-01",
       "title": "Sunset Blush Makeup",
       "category": "style-magazines",
@@ -18002,8 +18027,8 @@
       "category": "style-magazines",
       "subgroup": "Lucia",
       "spoiler": true,
-      "nx": 0.591,
-      "ny": 0.3802,
+      "nx": 0.5915,
+      "ny": 0.3804,
       "region": "Leonard County",
       "area": "Belville",
       "guide": "A makeup magazine for Lucia in Belville's town centre, north-west of Peewees: on the dining table of the house full of mannequins, in the northern row of houses. A trading card is in the green bedroom of the same house.",
@@ -24168,6 +24193,7 @@
     },
     {
       "id": "hp-051",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-051.jpg",
       "title": "Belville park (2)",
       "category": "hoops",
       "subgroup": "Leonard County",
@@ -24180,6 +24206,7 @@
     },
     {
       "id": "hp-072",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-072.jpg",
       "title": "Belville park (3)",
       "category": "hoops",
       "subgroup": "Leonard County",
@@ -24192,6 +24219,7 @@
     },
     {
       "id": "hp-040",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-040.jpg",
       "title": "Belville park (1)",
       "category": "hoops",
       "subgroup": "Leonard County",
@@ -24204,6 +24232,7 @@
     },
     {
       "id": "hp-078",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-078.jpg",
       "title": "Belville park (4)",
       "category": "hoops",
       "subgroup": "Leonard County",
@@ -24216,6 +24245,7 @@
     },
     {
       "id": "hp-100",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-100.jpg",
       "title": "North Belville mansion",
       "category": "hoops",
       "subgroup": "Leonard County",
