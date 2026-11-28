@@ -1,5 +1,5 @@
 {
-  "version": 161,
+  "version": 162,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -276,7 +276,7 @@
       "symbol": "watch.analog",
       "colorHex": "E0B84A",
       "verb": "found",
-      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 14 of 34 so far, more as guides find them.",
+      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 15 of 34 so far, more as guides find them.",
       "collectible": true
     },
     {
@@ -5244,15 +5244,20 @@
     },
     {
       "id": "cd-01-10",
+      "imageURL": "https://leonidalog.app/images/cards/cd-01-10.jpg",
       "title": "Harold Toye - Pink",
       "category": "cards",
       "subgroup": "Vice City Flamingos",
       "spoiler": true,
-      "nx": 0.7111,
-      "ny": 0.3517,
+      "nx": 0.7105,
+      "ny": 0.352,
       "region": "Leonard County",
       "area": "Vinewood Beach",
-      "guide": "One of the 24 cards in the Vice City Flamingos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Flamingos set. In the pink villa on the island in east Waning Sands (the one with the pink basketball court): on the counter in the pink room with the Flamingos jacket, by the flamingo ornaments. A Cocaine Flamingo is on the same counter, and the garage holds the Cotton Candy Devanity.",
+      "guideLinks": {
+        "Cocaine Flamingo": "fl-029",
+        "Cotton Candy Devanity": "sv-87"
+      }
     },
     {
       "id": "cd-01-11",
@@ -5750,15 +5755,16 @@
     },
     {
       "id": "cd-03-01",
+      "imageURL": "https://leonidalog.app/images/cards/cd-03-01.jpg",
       "title": "Ali Zeidan - Standard",
       "category": "cards",
       "subgroup": "Vice City Manatees",
       "spoiler": true,
-      "nx": 0.6272,
-      "ny": 0.4524,
-      "region": "Vice-Dale County",
-      "area": "La Perle",
-      "guide": "One of the 24 cards in the Vice City Manatees set. Follow the map pin."
+      "nx": 0.6844,
+      "ny": 0.2476,
+      "region": "Leonard County",
+      "area": "Little Hardin Island",
+      "guide": "One of the 24 cards in the Vice City Manatees set. On Little Hardin Island: on the wooden dock with the tent, in the open orange box next to the tent."
     },
     {
       "id": "cd-03-02",
@@ -6277,15 +6283,16 @@
     },
     {
       "id": "cd-04-18",
+      "imageURL": "https://leonidalog.app/images/cards/cd-04-18.jpg",
       "title": "Ian Harris - Gold",
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
       "spoiler": true,
-      "nx": 0.6789,
-      "ny": 0.4064,
+      "nx": 0.6787,
+      "ny": 0.4071,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "One of the 30 cards in the Vice City Club De Futbol set. Follow the map pin."
+      "guide": "One of the 30 cards in the Vice City Club De Futbol set. By Leaf Links: in the garage of a house, on the metal shelving by the football, next to the parked sports car."
     },
     {
       "id": "cd-04-19",
@@ -6301,15 +6308,16 @@
     },
     {
       "id": "cd-04-20",
+      "imageURL": "https://leonidalog.app/images/cards/cd-04-20.jpg",
       "title": "Leon Correo - Dusty Pink",
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
       "spoiler": true,
-      "nx": 0.7276,
-      "ny": 0.4113,
+      "nx": 0.7269,
+      "ny": 0.4118,
       "region": "Vice-Dale County",
       "area": "Washington Island",
-      "guide": "One of the 30 cards in the Vice City Club De Futbol set. Follow the map pin."
+      "guide": "One of the 30 cards in the Vice City Club De Futbol set. On Washington Island: in the flat with the \"I'm a Mermaid\" poster, on the bookcase under the poster, next to the TV."
     },
     {
       "id": "cd-04-21",
@@ -6873,6 +6881,7 @@
     },
     {
       "id": "cd-06-12",
+      "imageURL": "https://leonidalog.app/images/cards/cd-06-12.jpg",
       "title": "Lev Volkov - Gold",
       "category": "cards",
       "subgroup": "Liberty City Penetrators",
@@ -6881,7 +6890,7 @@
       "ny": 0.4074,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "One of the 24 cards in the Liberty City Penetrators set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Penetrators set. At the mansion on Delamore Dr opposite Leaf Links: on the ground by the folding chairs at the edge of the front-lawn basketball court."
     },
     {
       "id": "cd-06-13",
@@ -6973,6 +6982,7 @@
     },
     {
       "id": "cd-06-20",
+      "imageURL": "https://leonidalog.app/images/cards/cd-06-20.jpg",
       "title": "Rion Yapa - Bright Orange",
       "category": "cards",
       "subgroup": "Liberty City Penetrators",
@@ -6981,19 +6991,20 @@
       "ny": 0.3644,
       "region": "Leonard County",
       "area": "Vinewood Beach",
-      "guide": "One of the 24 cards in the Liberty City Penetrators set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Penetrators set. On the Vinewood Beach waterfront: on the low wall by the water, next to the ladder down to the bay, with the bridge in view."
     },
     {
       "id": "cd-06-21",
+      "imageURL": "https://leonidalog.app/images/cards/cd-06-21.jpg",
       "title": "Rion Yapa - Navy Blue",
       "category": "cards",
       "subgroup": "Liberty City Penetrators",
       "spoiler": true,
-      "nx": 0.7247,
-      "ny": 0.4181,
+      "nx": 0.7243,
+      "ny": 0.4175,
       "region": "Vice-Dale County",
       "area": "Penmarch Isle",
-      "guide": "One of the 24 cards in the Liberty City Penetrators set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Penetrators set. Underneath a blue chair at the back entrance to the Hawthorne Wing of the St. Vitus Medical Center on Penmarch Isle."
     },
     {
       "id": "cd-06-22",
@@ -7037,6 +7048,7 @@
     },
     {
       "id": "cd-07-01",
+      "imageURL": "https://leonidalog.app/images/cards/cd-07-01.jpg",
       "title": "Alvin Orlowski - Standard",
       "category": "cards",
       "subgroup": "Liberty City Wrath",
@@ -7045,7 +7057,7 @@
       "ny": 0.4532,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. In La Perle: apartment 26, on the right-hand side of the top floor, on a shelf of the bookcase."
     },
     {
       "id": "cd-07-02",
@@ -7662,15 +7674,16 @@
     },
     {
       "id": "cd-09-03",
+      "imageURL": "https://leonidalog.app/images/cards/cd-09-03.jpg",
       "title": "Chibuike Bello - Gold",
       "category": "cards",
       "subgroup": "Los Santos Panic",
       "spoiler": true,
       "nx": 0.6791,
-      "ny": 0.2849,
+      "ny": 0.2841,
       "region": "Leonard County",
       "area": "Vinewood Beach",
-      "guide": "One of the 24 cards in the Los Santos Panic set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Panic set. In Vinewood Beach: in a dark room with a mattress on pallets, on the counter between the water bottles and the orange cool box."
     },
     {
       "id": "cd-09-04",
@@ -8187,15 +8200,16 @@
     },
     {
       "id": "cd-10-19",
+      "imageURL": "https://leonidalog.app/images/cards/cd-10-19.jpg",
       "title": "Rider Butler - Silver",
       "category": "cards",
       "subgroup": "Los Santos Pounders",
       "spoiler": true,
-      "nx": 0.6321,
-      "ny": 0.2171,
+      "nx": 0.6324,
+      "ny": 0.2177,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "One of the 24 cards in the Los Santos Pounders set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Pounders set. In Millport: on the pavement outside the building with the green doors, by the bench next to the payphone, near the bus stop."
     },
     {
       "id": "cd-10-20",
@@ -8240,27 +8254,29 @@
     },
     {
       "id": "cd-10-23",
+      "imageURL": "https://leonidalog.app/images/cards/cd-10-23.jpg",
       "title": "Tyson Brooks - Standard",
       "category": "cards",
       "subgroup": "Los Santos Pounders",
       "spoiler": true,
-      "nx": 0.6204,
-      "ny": 0.2279,
+      "nx": 0.6205,
+      "ny": 0.228,
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
-      "guide": "One of the 24 cards in the Los Santos Pounders set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Pounders set. Near Mount Hailes Country Club: in a garden home-gym shed, on the white counter by the coffee maker."
     },
     {
       "id": "cd-10-24",
+      "imageURL": "https://leonidalog.app/images/cards/cd-10-24.jpg",
       "title": "Zander Paton - Standard",
       "category": "cards",
       "subgroup": "Los Santos Pounders",
       "spoiler": true,
-      "nx": 0.6838,
-      "ny": 0.2717,
+      "nx": 0.6837,
+      "ny": 0.272,
       "region": "Leonard County",
       "area": "Vinewood Beach",
-      "guide": "One of the 24 cards in the Los Santos Pounders set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Pounders set. At the north end of Vinewood Beach: on the low wall of the lookout above the beach path, by the blue cool box."
     },
     {
       "id": "cd-11-01",
@@ -8468,6 +8484,7 @@
     },
     {
       "id": "cd-12-05",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-05.jpg",
       "title": "Boris - Bronze",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8476,7 +8493,7 @@
       "ny": 0.381,
       "region": "Vice-Dale County",
       "area": "Atlantic Island",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. At the 24/7 store: in the small back room, on the mattress on the floor."
     },
     {
       "id": "cd-12-06",
@@ -8492,6 +8509,7 @@
     },
     {
       "id": "cd-12-07",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-07.jpg",
       "title": "Boris - Silver",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8500,7 +8518,7 @@
       "ny": 0.2162,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. In Millport: climb up into the top of the rusty silo; the card is on the hatch in the middle, between the magazines."
     },
     {
       "id": "cd-12-08",
@@ -9282,6 +9300,7 @@
     },
     {
       "id": "cd-14-27",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-27.jpg",
       "title": "MonaLi$a - Silver",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9290,7 +9309,7 @@
       "ny": 0.1206,
       "region": "Lummox County",
       "area": "Featherstone Islands",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. On the top deck of the Wreck of the Meerwunder in the Featherstone Islands, up by the funnel: by the blue crate at the railing, next to the magazines."
     },
     {
       "id": "cd-14-28",
@@ -9386,6 +9405,7 @@
     },
     {
       "id": "cd-14-35",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-35.jpg",
       "title": "Zaria RI RI Luckett - Gold",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9394,7 +9414,7 @@
       "ny": 0.2449,
       "region": "Leonard County",
       "area": "Little Hardin Island",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. On Little Hardin Island: on the beach by the striped deckchair and the blue cool box, at the end of a line of bottles."
     },
     {
       "id": "cd-14-36",
@@ -9577,6 +9597,7 @@
     },
     {
       "id": "cd-15-13",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-13.jpg",
       "title": "Georgia - Deep Red",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9585,7 +9606,7 @@
       "ny": 0.2108,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In Millport: on the porch of a white wooden house, on the floor by the two plastic chairs."
     },
     {
       "id": "cd-15-14",
@@ -9829,6 +9850,7 @@
     },
     {
       "id": "cd-15-33",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-33.jpg",
       "title": "Meghan - Silver",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9837,7 +9859,7 @@
       "ny": 0.3569,
       "region": "Leonard County",
       "area": "Vinewood Beach",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. On the beach at Vinewood Beach, below the sea wall: by the old mattress with the armchair and the garden gnome."
     },
     {
       "id": "cd-15-34",
@@ -11464,6 +11486,7 @@
     },
     {
       "id": "md-16",
+      "imageURL": "https://leonidalog.app/images/meditation/md-16.jpg",
       "title": "Seaside (1 of 2)",
       "category": "meditation",
       "subgroup": "Leonard County",
@@ -13547,7 +13570,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Keep a wanted level for 5 minutes in a stolen police car.",
+      "guide": "Criminal challenge. Keep a wanted level for 5 minutes in a stolen police car. It has to be the same vehicle the whole time, so steal a police riot van: it's tough enough to last the 5 minutes.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-15.jpg"
     },
     {
@@ -14533,12 +14556,13 @@
     },
     {
       "id": "fl-019",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-019.jpg",
       "title": "Flamingo 19",
       "category": "flamingos",
       "spoiler": true,
       "nx": 0.3987,
       "ny": 0.1164,
-      "guide": "Featherstone Islands: the south shore of the north island.",
+      "guide": "Featherstone Islands: on the sandbar off the south shore of the north island, facing the wooded island.",
       "region": "Lummox County",
       "area": "Featherstone Islands",
       "areas": [
@@ -14551,12 +14575,13 @@
     },
     {
       "id": "fl-020",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-020.jpg",
       "title": "Flamingo 20",
       "category": "flamingos",
       "spoiler": true,
       "nx": 0.4061,
       "ny": 0.1223,
-      "guide": "Featherstone Islands: on the beach by the Wreck of the Meerwunder (1 of 3 there).",
+      "guide": "Featherstone Islands: on the beach in front of the Wreck of the Meerwunder, among the fallen flamingos (1 of 3 there).",
       "region": "Lummox County",
       "area": "Featherstone Islands",
       "guideLinks": {
@@ -14565,12 +14590,13 @@
     },
     {
       "id": "fl-021",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-021.jpg",
       "title": "Flamingo 21",
       "category": "flamingos",
       "spoiler": true,
       "nx": 0.4062,
       "ny": 0.1223,
-      "guide": "Featherstone Islands: on the beach by the Wreck of the Meerwunder (2 of 3 there).",
+      "guide": "Featherstone Islands: on top of a container under the crane at the Wreck of the Meerwunder (2 of 3 there).",
       "region": "Lummox County",
       "area": "Featherstone Islands",
       "guideLinks": {
@@ -14579,12 +14605,13 @@
     },
     {
       "id": "fl-022",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-022.jpg",
       "title": "Flamingo 22",
       "category": "flamingos",
       "spoiler": true,
       "nx": 0.4064,
       "ny": 0.1223,
-      "guide": "Featherstone Islands: on the beach by the Wreck of the Meerwunder (3 of 3 there).",
+      "guide": "Featherstone Islands: on the sand against the hull of the Wreck of the Meerwunder (3 of 3 there).",
       "region": "Lummox County",
       "area": "Featherstone Islands",
       "guideLinks": {
@@ -14674,6 +14701,21 @@
       "area": "Key Lento",
       "guideLinks": {
         "The Wonder Whale": "ws-the-wonder-whale"
+      }
+    },
+    {
+      "id": "fl-029",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-029.jpg",
+      "title": "Flamingo 29",
+      "category": "flamingos",
+      "spoiler": true,
+      "nx": 0.7105,
+      "ny": 0.352,
+      "guide": "In the pink villa on the island in east Waning Sands: on the counter in the pink room with the Flamingos jacket, among the flamingo ornaments. The Harold Toye card is on the same counter.",
+      "region": "Leonard County",
+      "area": "Vinewood Beach",
+      "guideLinks": {
+        "Harold Toye card": "cd-01-10"
       }
     },
     {
@@ -16523,6 +16565,7 @@
     },
     {
       "id": "wl-unidentified-building",
+      "imageURL": "https://leonidalog.app/images/waink/wl-unidentified-building.jpg",
       "title": "Unidentified Building",
       "category": "waink",
       "subgroup": "Landmarks",
@@ -16535,6 +16578,7 @@
     },
     {
       "id": "wl-st-lucia-lighthouse",
+      "imageURL": "https://leonidalog.app/images/waink/wl-st-lucia-lighthouse.jpg",
       "title": "St. Lucia Lighthouse",
       "category": "waink",
       "subgroup": "Landmarks",
@@ -16837,6 +16881,7 @@
     },
     {
       "id": "wc-wreck-of-the-meerwunder",
+      "imageURL": "https://leonidalog.app/images/waink/wc-wreck-of-the-meerwunder.jpg",
       "title": "Wreck of the Meerwunder",
       "category": "waink",
       "subgroup": "Curiosities",
@@ -17041,6 +17086,7 @@
     },
     {
       "id": "wc-c0-b8-fairing",
+      "imageURL": "https://leonidalog.app/images/waink/wc-c0-b8-fairing.jpg",
       "title": "C0-B8 Fairing",
       "category": "waink",
       "subgroup": "Curiosities",
@@ -17078,6 +17124,7 @@
     },
     {
       "id": "wc-c0-b8-debris",
+      "imageURL": "https://leonidalog.app/images/waink/wc-c0-b8-debris.jpg",
       "title": "C0-B8 Debris",
       "category": "waink",
       "subgroup": "Curiosities",
@@ -17117,6 +17164,7 @@
     },
     {
       "id": "ws-mother-rushwood",
+      "imageURL": "https://leonidalog.app/images/waink/ws-mother-rushwood.jpg",
       "title": "Mother Rushwood",
       "category": "waink",
       "subgroup": "Sculptures",
@@ -17561,6 +17609,19 @@
       }
     },
     {
+      "id": "wt-15",
+      "imageURL": "https://leonidalog.app/images/watches/wt-15.jpg",
+      "title": "B&G Ark Royal Quantum",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "nx": 0.7132,
+      "ny": 0.4071,
+      "guide": "In the mansion on Delamore Dr opposite Leaf Links (the house with the front-lawn basketball court): in a room with car posters and model cars, on the red cabinet. Found by Danny; the pin is approximate.",
+      "region": "Vice-Dale County",
+      "area": "Leaf Links"
+    },
+    {
       "id": "sm-01",
       "title": "Sunset Blush Makeup",
       "category": "style-magazines",
@@ -17660,12 +17721,13 @@
     },
     {
       "id": "sm-08",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-08.jpg",
       "title": "Floral Bun with Wavy Framing",
       "category": "style-magazines",
       "subgroup": "Lucia",
       "spoiler": true,
       "nx": 0.6582,
-      "ny": 0.4258,
+      "ny": 0.4256,
       "region": "Vice-Dale County",
       "area": "Decor District",
       "guide": "A hairstyle magazine for Lucia in the Decor District, Vice City: in the garage on the south side of the cluster of buildings under the highway, next to a lamp.",
@@ -17691,15 +17753,16 @@
     },
     {
       "id": "sm-10",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-10.jpg",
       "title": "Van Dyke",
       "category": "style-magazines",
       "subgroup": "Jason",
       "spoiler": true,
-      "nx": 0.657,
+      "nx": 0.6578,
       "ny": 0.4183,
       "region": "Vice-Dale County",
       "area": "Decor District",
-      "guide": "A facial hair magazine for Jason in the middle of the Decor District shopping area in north Vice City, next to the big round structure with stairs.",
+      "guide": "A facial hair magazine for Jason in the middle of the Decor District shopping area in north Vice City: on the marble ledge by the fountains, next to the big round structure with stairs.",
       "areas": [
         {
           "nx": 0.657,
@@ -18016,6 +18079,22 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "A hairstyle magazine for Jason at a run-down beach shack in west Port Gellhorn: up the stairs and round the balcony, on the floor next to the lounge chairs at the end."
+    },
+    {
+      "id": "sm-37",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-37.jpg",
+      "title": "Beached Cargo",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Featherstone Islands",
+      "nx": 0.4064,
+      "ny": 0.1216,
+      "guide": "A tattoo magazine at the Wreck of the Meerwunder in the Featherstone Islands: inside a container among the cargo, on the floor by the folding chair and the garden gnomes.",
+      "guideLinks": {
+        "Wreck of the Meerwunder": "wc-wreck-of-the-meerwunder"
+      }
     },
     {
       "id": "sj-001",
@@ -19268,6 +19347,7 @@
     },
     {
       "id": "sj-dolly-and-darrel-zimmermann-parking",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-dolly-and-darrel-zimmermann-parking.jpg",
       "title": "Dolly and Darrel Zimmermann Parking",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
@@ -19500,6 +19580,7 @@
     },
     {
       "id": "sj-millport-harbor",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-millport-harbor.jpg",
       "title": "Millport Harbor",
       "category": "stunt-jumps",
       "subgroup": "Lummox County",
@@ -23409,6 +23490,7 @@
     },
     {
       "id": "hp-085",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-085.jpg",
       "title": "Delamore Dr court (2)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -23421,6 +23503,7 @@
     },
     {
       "id": "hp-084",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-084.jpg",
       "title": "Delamore Dr court (1)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -23433,6 +23516,7 @@
     },
     {
       "id": "hp-017",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-017.jpg",
       "title": "Delamore Dr mansion",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -23696,6 +23780,7 @@
     },
     {
       "id": "hp-004",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-004.jpg",
       "title": "Chestnut Dr",
       "category": "hoops",
       "subgroup": "Lummox County",
@@ -23785,6 +23870,7 @@
     },
     {
       "id": "hp-055",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-055.jpg",
       "title": "Tanglewood Ln trailer",
       "category": "hoops",
       "subgroup": "Kelly County",
@@ -24094,12 +24180,13 @@
     },
     {
       "id": "hp-053",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-053.jpg",
       "title": "Pink villa court",
       "category": "hoops",
       "subgroup": "Leonard County",
       "spoiler": true,
-      "nx": 0.7105,
-      "ny": 0.3525,
+      "nx": 0.7099,
+      "ny": 0.3526,
       "guide": "Pink court by a gated pink villa on an island, east Waning Sands.",
       "region": "Leonard County",
       "area": "Vinewood Beach"
@@ -46407,6 +46494,21 @@
           "caption": "The clue: the magazine on the whisky barrel up in the barn. Examine it for the issue number, month and year."
         }
       ]
+    },
+    {
+      "id": "sv-87",
+      "title": "Albany Cotton Candy Devanity",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "nx": 0.7105,
+      "ny": 0.352,
+      "region": "Leonard County",
+      "area": "Vinewood Beach",
+      "guide": "In the garage of the pink villa on the island in east Waning Sands, the same house as the Harold Toye card and a Cocaine Flamingo.",
+      "guideLinks": {
+        "Harold Toye card": "cd-01-10"
+      }
     },
     {
       "id": "sv-randy-01",
