@@ -1,5 +1,5 @@
 {
-  "version": 162,
+  "version": 163,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -11221,8 +11221,8 @@
       "category": "cards",
       "subgroup": "Ed Comics Universe",
       "spoiler": true,
-      "nx": 0.3445,
-      "ny": 0.3375,
+      "nx": 0.3443,
+      "ny": 0.3371,
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
