@@ -1,5 +1,5 @@
 {
-  "version": 172,
+  "version": 173,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -455,8 +455,9 @@
       "colorHex": "8FBF5A",
       "verb": "delivered",
       "collectible": true,
-      "intro": "Bret Vogel's hunting orders for Jason, grouped by deck. Each deck names two or three animals: tick them off as you deliver them. Bring carcasses to Bret in pristine or good condition (one clean shot to the head or heart keeps them pristine and pays more). Decks unlock one at a time after Bret's first job, which he texts about in chapter 2. There are 15 decks in all; more are added as guides publish them.",
-      "gameIcon": "target-deck"
+      "intro": "Bret Vogel's hunting orders for Jason, grouped by deck. Each deck names two or three animals: tick them off as you deliver them. Bring carcasses to Bret in pristine or good condition (one clean shot to the head or heart keeps them pristine and pays more). Decks unlock one at a time after Bret's first job, which he texts about in chapter 2. There are 15 decks in all.",
+      "gameIcon": "target-deck",
+      "complete": true
     },
     {
       "id": "vehicles",
@@ -4798,7 +4799,7 @@
       "title": "Bret's target decks",
       "category": "exploration",
       "spoiler": true,
-      "guide": "Complete all 15 of Bret's hunting target decks. Counts itself from the decks you finish in the checklist; step it on by hand for decks not listed yet.",
+      "guide": "Complete all 15 of Bret's hunting target decks. Counts itself from the decks you finish in the checklist.",
       "tallyTarget": 15,
       "countsFrom": {
         "target": 15,
@@ -4808,8 +4809,7 @@
             "per": "subgroup"
           }
         ],
-        "unit": "decks",
-        "byHandToo": true
+        "unit": "decks"
       },
       "linkedCategories": [
         "bret-decks"
@@ -37580,60 +37580,85 @@
     },
     {
       "id": "bd-02-wild-white-tom",
+      "revealedImageURL": "https://leonidalog.app/images/animals/leonida-wild-white-tom-v2.jpg",
       "title": "Leonida wild white tom",
       "category": "bret-decks",
       "subgroup": "Deck 2: Hog Endocrine Glands",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "A white turkey. Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "A white turkey. Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-leonida-wild-white-tom"
+      ]
     },
     {
       "id": "bd-02-eastern-spotted-skunk",
+      "revealedImageURL": "https://leonidalog.app/images/animals/eastern-spotted-skunk.jpg",
       "title": "Eastern spotted skunk",
       "category": "bret-decks",
       "subgroup": "Deck 2: Hog Endocrine Glands",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Comes out at night. Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Comes out at night. Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-eastern-spotted-skunk"
+      ]
     },
     {
       "id": "bd-02-wild-boar",
+      "revealedImageURL": "https://leonidalog.app/images/animals/wild-boar-v2.jpg",
       "title": "Wild boar",
       "category": "bret-decks",
       "subgroup": "Deck 2: Hog Endocrine Glands",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-wild-boar"
+      ]
     },
     {
       "id": "bd-03-cane-toad",
+      "revealedImageURL": "https://leonidalog.app/images/animals/cane-toad-v2.jpg",
       "title": "Cane toad",
       "category": "bret-decks",
       "subgroup": "Deck 3: Cane Toad Venom Glands",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-cane-toad"
+      ]
     },
     {
       "id": "bd-03-nutria",
+      "revealedImageURL": "https://leonidalog.app/images/animals/nutria-v2.jpg",
       "title": "Nutria",
       "category": "bret-decks",
       "subgroup": "Deck 3: Cane Toad Venom Glands",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-nutria"
+      ]
     },
     {
       "id": "bd-03-nile-monitor",
+      "revealedImageURL": "https://leonidalog.app/images/animals/nile-monitor.jpg",
       "title": "Nile monitor",
       "category": "bret-decks",
       "subgroup": "Deck 3: Cane Toad Venom Glands",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 3 target. Hunt it in west and east Buckskin Swamp and Pelican Valley, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-nile-monitor"
+      ]
     },
     {
       "id": "bd-04-golden-fox",
+      "revealedImageURL": "https://leonidalog.app/images/animals/golden-fox-v2.jpg",
       "title": "Golden fox",
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
@@ -37645,6 +37670,7 @@
     },
     {
       "id": "bd-04-eastern-diamondback-rattlesnake",
+      "revealedImageURL": "https://leonidalog.app/images/animals/eastern-diamondback-rattlesnake-v2.jpg",
       "title": "Eastern diamondback rattlesnake",
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
@@ -37656,6 +37682,7 @@
     },
     {
       "id": "bd-04-nine-banded-armadillo",
+      "revealedImageURL": "https://leonidalog.app/images/animals/nine-banded-armadillo-v2.jpg",
       "title": "Nine-banded armadillo",
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
@@ -37667,6 +37694,7 @@
     },
     {
       "id": "bd-05-northern-black-coyote",
+      "revealedImageURL": "https://leonidalog.app/images/animals/northern-black-coyote-v2.jpg",
       "title": "Northern black coyote",
       "category": "bret-decks",
       "subgroup": "Deck 5: Black Fur and Predator Glands",
@@ -37678,6 +37706,7 @@
     },
     {
       "id": "bd-05-black-fox",
+      "revealedImageURL": "https://leonidalog.app/images/animals/black-fox-v2.jpg",
       "title": "Black fox",
       "category": "bret-decks",
       "subgroup": "Deck 5: Black Fur and Predator Glands",
@@ -37700,6 +37729,7 @@
     },
     {
       "id": "bd-06-american-crocodile",
+      "revealedImageURL": "https://leonidalog.app/images/animals/american-crocodile-v2.jpg",
       "title": "American crocodile",
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
@@ -37711,6 +37741,7 @@
     },
     {
       "id": "bd-06-leonida-cottonmouth",
+      "revealedImageURL": "https://leonidalog.app/images/animals/leonida-cottonmouth-v2.jpg",
       "title": "Leonida cottonmouth",
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
@@ -37722,6 +37753,7 @@
     },
     {
       "id": "bd-06-marsh-rabbit",
+      "revealedImageURL": "https://leonidalog.app/images/animals/marsh-rabbit-v2.jpg",
       "title": "Marsh rabbit",
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
@@ -37733,6 +37765,7 @@
     },
     {
       "id": "bd-07-northern-albino-raccoon",
+      "revealedImageURL": "https://leonidalog.app/images/animals/northern-albino-raccoon.jpg",
       "title": "Northern albino raccoon",
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
@@ -37744,6 +37777,7 @@
     },
     {
       "id": "bd-07-canada-goose",
+      "revealedImageURL": "https://leonidalog.app/images/animals/canada-goose-v2.jpg",
       "title": "Canada goose",
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
@@ -37755,6 +37789,7 @@
     },
     {
       "id": "bd-07-white-river-otter",
+      "revealedImageURL": "https://leonidalog.app/images/animals/white-river-otter-v2.jpg",
       "title": "White river otter",
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
@@ -37766,6 +37801,7 @@
     },
     {
       "id": "bd-08-gloriana-opossum",
+      "revealedImageURL": "https://leonidalog.app/images/animals/gloriana-opossum-v2.jpg",
       "title": "Gloriana opossum",
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
@@ -37788,6 +37824,7 @@
     },
     {
       "id": "bd-08-american-black-bear",
+      "revealedImageURL": "https://leonidalog.app/images/animals/american-black-bear-v2.jpg",
       "title": "American black bear",
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
@@ -37810,6 +37847,7 @@
     },
     {
       "id": "bd-09-blue-axanthic-iguana",
+      "revealedImageURL": "https://leonidalog.app/images/animals/blue-axanthic-iguana.jpg",
       "title": "Blue axanthic iguana",
       "category": "bret-decks",
       "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
@@ -37832,6 +37870,7 @@
     },
     {
       "id": "bd-10-round-tailed-muskrat",
+      "revealedImageURL": "https://leonidalog.app/images/animals/round-tailed-muskrat-v2.jpg",
       "title": "Round-tailed muskrat",
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
@@ -37843,6 +37882,7 @@
     },
     {
       "id": "bd-10-albino-american-alligator",
+      "revealedImageURL": "https://leonidalog.app/images/animals/albino-american-alligator-v2.jpg",
       "title": "Albino American alligator",
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
@@ -37854,6 +37894,7 @@
     },
     {
       "id": "bd-10-mosaic-mottled-duck",
+      "revealedImageURL": "https://leonidalog.app/images/animals/mosaic-mottled-duck.jpg",
       "title": "Mosaic mottled duck",
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
@@ -37865,6 +37906,7 @@
     },
     {
       "id": "bd-11-super-red-iguana",
+      "revealedImageURL": "https://leonidalog.app/images/animals/super-red-iguana.jpg",
       "title": "Super red iguana",
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
@@ -37876,6 +37918,7 @@
     },
     {
       "id": "bd-11-softshell-turtle",
+      "revealedImageURL": "https://leonidalog.app/images/animals/softshell-turtle-v2.jpg",
       "title": "Softshell turtle",
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
@@ -37887,6 +37930,7 @@
     },
     {
       "id": "bd-11-piebald-whitetail-buck",
+      "revealedImageURL": "https://leonidalog.app/images/animals/piebald-whitetail-buck.jpg",
       "title": "Piebald whitetail buck",
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
@@ -37898,6 +37942,7 @@
     },
     {
       "id": "bd-12-northern-silver-coyote",
+      "revealedImageURL": "https://leonidalog.app/images/animals/northern-silver-coyote.jpg",
       "title": "Northern silver coyote",
       "category": "bret-decks",
       "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
@@ -37909,6 +37954,7 @@
     },
     {
       "id": "bd-12-soot-spotted-cottontail-rabbit",
+      "revealedImageURL": "https://leonidalog.app/images/animals/soot-spotted-cottontail-rabbit.jpg",
       "title": "Soot-spotted cottontail rabbit",
       "category": "bret-decks",
       "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
