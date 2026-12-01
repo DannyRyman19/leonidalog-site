@@ -1,5 +1,5 @@
 {
-  "version": 174,
+  "version": 175,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -528,7 +528,7 @@
       "collectible": true,
       "extra": true,
       "complete": true,
-      "intro": "13 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. The other 5 come with the story, one of them hidden in chapter 3. Each parking spot lets you register one more vehicle.",
+      "intro": "15 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. 5 more come with the story, one of them hidden in chapter 3, and 2 are rewards for side activities. Each parking spot lets you register one more vehicle.",
       "gameIcon": "garage"
     },
     {
@@ -15948,6 +15948,23 @@
       "guideLinks": {
         "Farmer Scrumpy's Red Apple Orchard": "wl-06"
       }
+    },
+    {
+      "id": "mz-27",
+      "title": "Law and Litigation in Leonida",
+      "category": "magazines",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "Hamlet: in the middle apartment block west of Mariana's Cafeteria. Break into the left-hand apartment on the second floor; it's on a table by the door.",
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
     },
     {
       "id": "bs-1",
@@ -39638,7 +39655,8 @@
           "label": "Category",
           "value": "Muscle cars"
         }
-      ]
+      ],
+      "needs": "preorder"
     },
     {
       "id": "vh-69-bravado-gauntlet-custom",
@@ -42968,7 +42986,8 @@
       "category": "vehicles",
       "subgroup": "Sports cars",
       "spoiler": true,
-      "guide": "Sports car in the game's Vehicles log. The fourth car in Wyman's Classic Car Collection (Ultimate Edition)."
+      "guide": "Sports car in the game's Vehicles log. The fourth car in Wyman's Classic Car Collection (Ultimate Edition).",
+      "needs": "ultimate"
     },
     {
       "id": "vh-more-sports-cars",
@@ -44165,7 +44184,8 @@
           "value": "1 of 9"
         }
       ],
-      "slot": 1
+      "slot": 1,
+      "needs": "ultimate"
     },
     {
       "id": "vh-progen-emerus",
@@ -47785,7 +47805,8 @@
           "value": "25 of 28"
         }
       ],
-      "slot": 25
+      "slot": 25,
+      "needs": "ultimate"
     },
     {
       "id": "vh-calder-yakuruna",
@@ -52321,7 +52342,8 @@
           "ny": 0.578,
           "r": 0.018
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-267",
@@ -52338,7 +52360,8 @@
           "ny": 0.4252,
           "r": 0.0397
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-268",
@@ -52355,7 +52378,8 @@
           "ny": 0.4749,
           "r": 0.0165
         }
-      ]
+      ],
+      "needs": "gtaplus"
     },
     {
       "id": "sv-269",
@@ -52797,7 +52821,8 @@
           "ny": 0.1098,
           "r": 0.0008
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-wyman-02",
@@ -52827,7 +52852,8 @@
           "ny": 0.3918,
           "r": 0.0008
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-wyman-03",
@@ -52854,7 +52880,8 @@
           "ny": 0.7531,
           "r": 0.0008
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-wyman-04",
@@ -52891,7 +52918,8 @@
           "ny": 0.5553,
           "r": 0.0008
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "sv-wyman-05",
@@ -52899,7 +52927,8 @@
       "category": "wyman-classic-cars",
       "subgroup": "Wyman's classic cars",
       "spoiler": true,
-      "guide": "For Wyman's Classic Car Collection: the fifth and last car. No parts to scan: after the Reynolds Kit Car, Wyman calls and asks for a $1,000 mechanic fee through BuckMe. Then collect it at his scrapyard on the edge of Capri (Map > Vehicles > Wyman's Auto Salvage). Register it at a Pay 'n' Spray or park it in a garage to keep it."
+      "guide": "For Wyman's Classic Car Collection: the fifth and last car. No parts to scan: after the Reynolds Kit Car, Wyman calls and asks for a $1,000 mechanic fee through BuckMe. Then collect it at his scrapyard on the edge of Capri (Map > Vehicles > Wyman's Auto Salvage). Register it at a Pay 'n' Spray or park it in a garage to keep it.",
+      "needs": "ultimate"
     },
     {
       "id": "gr-01",
@@ -53011,11 +53040,11 @@
       "ny": 0.3258,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Central Ambrosia, a little south-east of Store n' Bolt. $27,000 in the Vice City Real Estate app, 1 parking spot. Counts towards the Little Boxes trophy.",
+      "guide": "Central Ambrosia, a little south-east of Store n' Bolt. $21,600 in the Vice City Real Estate app, 1 parking spot. Counts towards the Little Boxes trophy.",
       "stats": [
         {
           "label": "Price",
-          "value": "$27,000"
+          "value": "$21,600"
         },
         {
           "label": "Parking spots",
@@ -53250,6 +53279,60 @@
         "Little Boxes": "tr-54",
         "Growler": "vh-pfister-growler"
       }
+    },
+    {
+      "id": "gr-14",
+      "title": "Southside Storage",
+      "category": "garages",
+      "subgroup": "Rewards",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "South tip of Salton, just north of the tow yard. A keypad garage (code 1010) that opens once you've photographed all five 1010 murals; the 1010 Cheetah is inside. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Code",
+          "value": "1010"
+        }
+      ],
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
+    },
+    {
+      "id": "gr-15",
+      "title": "Domestic Timbers",
+      "category": "garages",
+      "subgroup": "Rewards",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "guide": "Balsero. Free once you finish Randy's wish list: the garage marked on the map where his reward car waits. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
     },
     {
       "id": "gy-01",
@@ -55962,7 +56045,8 @@
           "value": "53 of 53"
         }
       ],
-      "slot": 53
+      "slot": 53,
+      "needs": "ultimate"
     },
     {
       "id": "wp-girardi-es18",
@@ -56934,7 +57018,8 @@
           "value": "128 of 130"
         }
       ],
-      "slot": 128
+      "slot": 128,
+      "needs": "ultimate"
     },
     {
       "id": "wp-caminos-signature-k17",
@@ -56986,7 +57071,8 @@
           "value": "129 of 130"
         }
       ],
-      "slot": 129
+      "slot": 129,
+      "needs": "ultimate"
     },
     {
       "id": "wp-the-silver-1922",
@@ -57649,7 +57735,8 @@
           "ny": 0.3334,
           "r": 0.0448
         }
-      ]
+      ],
+      "needs": "ultimate"
     },
     {
       "id": "wp-couch-potato-mustang-357",
@@ -63036,8 +63123,8 @@
       },
       {
         "id": "mp-magazines",
-        "text": "Find all 26 magazines, books and comics",
-        "target": 26,
+        "text": "Find all 27 magazines, books and comics",
+        "target": 27,
         "link": {
           "type": "category",
           "category": "magazines"
@@ -63108,8 +63195,8 @@
       },
       {
         "id": "mp-garages",
-        "text": "Own all 13 garages",
-        "target": 13,
+        "text": "Own all 15 garages",
+        "target": 15,
         "link": {
           "type": "category",
           "category": "garages"
