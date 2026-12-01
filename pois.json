@@ -1,5 +1,5 @@
 {
-  "version": 177,
+  "version": 178,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -9,7 +9,7 @@
   "notice": {
     "id": "early-days-2",
     "title": "Early days",
-    "body": "GTA VI is brand new and we're still mapping it. Some items are missing, and some lists may change as we check them, so you might need to tick a few things again. We'll post here when the guide is complete. Leonida Log is also coming to Android: open News to help test it."
+    "body": "GTA VI is brand new and we're still mapping it. Some items are missing, and some lists may change as we check them, so you might need to tick a few things again. We'll post here when the guide is complete."
   },
   "categories": [
     {
