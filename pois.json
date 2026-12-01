@@ -1,5 +1,5 @@
 {
-  "version": 180,
+  "version": 181,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -226,7 +226,7 @@
       "symbol": "bird.fill",
       "colorHex": "FF6FA8",
       "verb": "found",
-      "intro": "125 Cocaine Flamingos hidden around Leonida; 100% needs 100. Only the ones with a black and white beak count: shoot one to break it open.",
+      "intro": "125 Cocaine Flamingos hidden around Leonida; 100% needs 100. Look for the ones with the white beak.",
       "collectible": true
     },
     {
@@ -7493,8 +7493,8 @@
       "category": "cards",
       "subgroup": "Liberty City Wrath",
       "spoiler": true,
-      "nx": 0.4216,
-      "ny": 0.4067,
+      "nx": 0.4211,
+      "ny": 0.4063,
       "region": "Kelly County",
       "area": "Gellhorn",
       "guide": "One of the 24 cards in the Liberty City Wrath set. On the porch of the farmhouse: on the railing, beside the can and to the right of the radio."
@@ -9328,15 +9328,16 @@
     },
     {
       "id": "cd-14-15",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-15.jpg",
       "title": "Kadisha - Purple",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
       "spoiler": true,
       "nx": 0.3873,
-      "ny": 0.3628,
+      "ny": 0.362,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. In the small derelict building by the road fork: on the windowsill in the corner, by the fallen barrel."
     },
     {
       "id": "cd-14-16",
@@ -10854,8 +10855,8 @@
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
       "spoiler": true,
-      "nx": 0.3738,
-      "ny": 0.4556,
+      "nx": 0.3732,
+      "ny": 0.4552,
       "region": "Kelly County",
       "area": "Gellhorn",
       "guide": "One of the 36 cards in the Right Wing: America's Hero set. On the stone terrace at the top of the spiral stairs: on the floor in the corner of the balustrade, by the bottles and the magazine."
@@ -14955,7 +14956,7 @@
       "spoiler": true,
       "nx": 0.4061,
       "ny": 0.1223,
-      "guide": "Featherstone Islands: on the beach in front of the Wreck of the Meerwunder, among the fallen flamingos (1 of 3 there).",
+      "guide": "Featherstone Islands: on the beach in front of the Wreck of the Meerwunder, among the fallen flamingos (1 of 3 there). Look for the one with the white beak.",
       "region": "Lummox County",
       "area": "Featherstone Islands",
       "guideLinks": {
@@ -15002,7 +15003,7 @@
       "ny": 0.1553,
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
-      "guide": "West Moreau, near the Lawton Co. Paper Mill ruins: on top of a big flat rock by the shack. Shoot it and it drops a half brick of cocaine."
+      "guide": "West Moreau, near the Lawton Co. Paper Mill ruins: on top of a big flat rock by the shack."
     },
     {
       "id": "fl-024",
@@ -15014,7 +15015,7 @@
       "ny": 0.1544,
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
-      "guide": "West Moreau, near the Lawton Co. Paper Mill ruins: on a stand among the breeze blocks, next to a white wooden deckchair. Shoot it and it drops a half brick of cocaine."
+      "guide": "West Moreau, near the Lawton Co. Paper Mill ruins: on a stand among the breeze blocks, next to a white wooden deckchair."
     },
     {
       "id": "fl-025",
@@ -15052,7 +15053,7 @@
       "spoiler": true,
       "nx": 0.5312,
       "ny": 0.8335,
-      "guide": "Key Lento: against the fence of a house on Sunset Dr, mixed in with the garden flamingos. Look for the black and white beak.",
+      "guide": "Key Lento: against the fence of a house on Sunset Dr, mixed in with the garden flamingos. Look for the one with the white beak.",
       "region": "Mariana County",
       "area": "Key Lento",
       "areas": [
@@ -15085,7 +15086,7 @@
       "spoiler": true,
       "nx": 0.7105,
       "ny": 0.352,
-      "guide": "In the pink villa on the island in east Waning Sands: on the counter in the pink room with the Flamingos jacket, among the flamingo ornaments. The Harold Toye card is on the same counter.",
+      "guide": "In the pink villa on the island in east Waning Sands: on the counter in the pink room with the Flamingos jacket, among the flamingo ornaments. The Harold Toye card is on the same counter. Look for the one with the white beak.",
       "region": "Leonard County",
       "area": "Vinewood Beach",
       "guideLinks": {
@@ -15243,7 +15244,7 @@
       "title": "Flamingo 39",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Grassrivers: north of Gullet Marsh, lying in the water among plastic flamingos.",
+      "guide": "Grassrivers: north of Gullet Marsh, lying in the water among plastic flamingos. Look for the one with the white beak.",
       "region": "Mariana County",
       "area": "Grassrivers",
       "nx": 0.4951,
@@ -15261,7 +15262,7 @@
       "title": "Flamingo 40",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Grassrivers: at the same spot north of Gullet Marsh, standing inside a box near the plastic flamingos.",
+      "guide": "Grassrivers: at the same spot north of Gullet Marsh, standing inside a box near the plastic flamingos. Look for the one with the white beak.",
       "region": "Mariana County",
       "area": "Grassrivers",
       "nx": 0.4951,
@@ -15419,37 +15420,27 @@
     },
     {
       "id": "fl-051",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-051.jpg",
       "title": "Flamingo 51",
       "category": "flamingos",
       "spoiler": true,
       "guide": "Port Gellhorn, Gellhorn Ave: on the roof of a yellow bungalow, south-east of the water tower.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3545,
+      "ny": 0.3058
     },
     {
       "id": "fl-052",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-052.jpg",
       "title": "Flamingo 52",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Port Gellhorn, Washburn Ave: in the back garden of the blue house across from the caged basketball court, where a group of flamingos are eating a gnome. Only one of them counts, so shoot them until it registers.",
+      "guide": "Port Gellhorn, Washburn Ave: in the back garden of the blue house across from the caged basketball court, where a group of flamingos are eating a gnome. Look for the one with the white beak.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "nx": 0.3472,
-      "ny": 0.3186,
-      "areas": [
-        {
-          "nx": 0.3472,
-          "ny": 0.3186,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.3188
     },
     {
       "id": "fl-053",
@@ -15469,90 +15460,71 @@
     },
     {
       "id": "fl-054",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-054.jpg",
       "title": "Flamingo 54",
       "category": "flamingos",
       "spoiler": true,
       "guide": "Port Gellhorn, Ignatius Rd: in the drained pool in the back garden beside the house on stilts.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "nx": 0.3229,
-      "ny": 0.3414,
-      "areas": [
-        {
-          "nx": 0.3229,
-          "ny": 0.3414,
-          "r": 0.008
-        }
-      ]
+      "nx": 0.3222,
+      "ny": 0.3413
     },
     {
       "id": "fl-055",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-055.jpg",
       "title": "Flamingo 55",
       "category": "flamingos",
+      "nx": 0.3493,
+      "ny": 0.3258,
       "spoiler": true,
       "guide": "Port Gellhorn Flea Market at the drive-in on US-9: behind a blue tarp at the edge of the cinema.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-056",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-056.jpg",
       "title": "Flamingo 56",
       "category": "flamingos",
+      "nx": 0.3445,
+      "ny": 0.3417,
       "spoiler": true,
       "guide": "Port Gellhorn, Tanglewood Ln: among the potted plants outside a decorated trailer.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-057",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-057.jpg",
       "title": "Flamingo 57",
       "category": "flamingos",
+      "nx": 0.3463,
+      "ny": 0.3597,
       "spoiler": true,
       "guide": "Port Gellhorn, US-9: outside the small green bungalow just north of Burnout Scooters.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-058",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-058.jpg",
       "title": "Flamingo 58",
       "category": "flamingos",
+      "nx": 0.3474,
+      "ny": 0.3862,
       "spoiler": true,
       "guide": "Port Gellhorn, Orchard Ave: by the front door of the last small house before Dirt Merchants.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-059",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-059.jpg",
       "title": "Flamingo 59",
       "category": "flamingos",
+      "nx": 0.3559,
+      "ny": 0.3461,
       "spoiler": true,
       "guide": "Avery Inn on the I-404 by Port Gellhorn: next to the payphone in front of the office.",
       "region": "Kelly County",
@@ -16199,7 +16171,7 @@
       "title": "Flamingo 99",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Buckskin Swamp: next to a fallen tree among some decorative flamingos.",
+      "guide": "Buckskin Swamp: next to a fallen tree among some decorative flamingos. Look for the one with the white beak.",
       "region": "Kelly County",
       "area": "Buckskin Swamp",
       "nx": 0.4741,
@@ -16214,19 +16186,15 @@
     },
     {
       "id": "fl-100",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-100.jpg",
       "title": "Flamingo 100",
       "category": "flamingos",
+      "nx": 0.3807,
+      "ny": 0.284,
       "spoiler": true,
       "guide": "Port Gellhorn: at the north-east tip of town near Manifest Canyon, on muddy ground in the river.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-101",
@@ -16329,7 +16297,7 @@
       "title": "Flamingo 107",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Belville: south of Druthers State Bank, in a back yard next to a plastic pink flamingo.",
+      "guide": "Belville: south of Druthers State Bank, in a back yard next to a plastic pink flamingo. Look for the one with the white beak.",
       "region": "Leonard County",
       "area": "Belville",
       "areas": [
@@ -16573,7 +16541,7 @@
       "title": "Flamingo 122",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Moreau: on the shore east of the ranger station, east of the Buck Creek Country Store gas station, mixed in with plastic flamingos.",
+      "guide": "Moreau: on the shore east of the ranger station, east of the Buck Creek Country Store gas station, mixed in with plastic flamingos. Look for the one with the white beak.",
       "region": "Lummox County",
       "area": "Moreau",
       "areas": [
@@ -16605,7 +16573,7 @@
       "title": "Flamingo 124",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Saint Attaway Islands: further into the same cave on the southern island; it can be hidden under plastic flamingos (2 of 2 there).",
+      "guide": "Saint Attaway Islands: further into the same cave on the southern island; it can be hidden under plastic flamingos (2 of 2 there). Look for the one with the white beak.",
       "region": "Lummox County",
       "area": "Saint Attaway Islands",
       "areas": [
@@ -19332,6 +19300,7 @@
     },
     {
       "id": "ws-monument-of-leonida",
+      "imageURL": "https://leonidalog.app/images/waink/ws-monument-of-leonida.jpg",
       "title": "Monument of Leonida",
       "category": "waink",
       "subgroup": "Sculptures",
@@ -19340,7 +19309,7 @@
       "area": "Gellhorn",
       "nx": 0.3736,
       "ny": 0.3484,
-      "guide": "Sculpture 9. Scan it with WAiNK in Manifest Canyon, north of Port Gellhorn, just west of SR-73: a tall pillar with a globe on top and four stone horses around its base. Guides place it at different points of the canyon, so look along the road that loops around it.",
+      "guide": "Sculpture 9. Scan it with WAiNK east of Port Gellhorn: a stepped brick pillar with the Leonida flag on top, in a round plaza on the outside of the bend in the dirt road.",
       "slot": 9
     },
     {
@@ -20525,6 +20494,7 @@
     },
     {
       "id": "sm-36",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-36.jpg",
       "title": "Platinum Undercut Mullet",
       "category": "style-magazines",
       "subgroup": "Jason",
@@ -20533,14 +20503,7 @@
       "area": "Port Gellhorn",
       "guide": "A hairstyle magazine for Jason at a run-down beach shack in west Port Gellhorn: up the stairs and round the balcony, on the floor next to the lounge chairs at the end.",
       "nx": 0.3214,
-      "ny": 0.3402,
-      "areas": [
-        {
-          "nx": 0.3214,
-          "ny": 0.3402,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.3404
     },
     {
       "id": "sm-38",
@@ -20578,21 +20541,17 @@
     },
     {
       "id": "sm-39",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-39.jpg",
       "title": "Circles of Hell",
       "category": "style-magazines",
+      "nx": 0.3532,
+      "ny": 0.3092,
       "subgroup": "Tattoos",
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A tattoo magazine in Port Gellhorn: listen for metal music near the metal band's house. One guide puts it behind the yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall, next to the back door.",
-      "gameIcon": "tattoo",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "guide": "A tattoo magazine in Port Gellhorn, behind the yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall: on the red ledge next to the back door. Listen for metal music near the metal band's house.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-40",
@@ -53933,7 +53892,7 @@
       "guide": "For Wyman's Classic Car Collection: the third car he rebuilds. Scan all four wrecked parts of this car with WAiNK: in the garage of a grey farmhouse on the east edge of Gellhorn, north of the state prison; sunk in the pond just east of the Thrillbilly Mud Club dirt track; behind a grey garage door on a green building in the alley beside the Xero station in Ambrosia; and in the water under the broken bridge in north Moreau, north of Buck Creek Country Store (you can scan it from the bridge). Wyman then charges $1,500 through BuckMe for the rebuild. Register it at a Pay 'n' Spray or park it in your garage to keep it.",
       "areas": [
         {
-          "nx": 0.4212,
+          "nx": 0.4209,
           "ny": 0.4075,
           "r": 0.0008
         },
@@ -57929,6 +57888,8 @@
       "id": "wp-clunker-556",
       "title": "Clunker 556",
       "category": "weapons",
+      "nx": 0.3421,
+      "ny": 0.3109,
       "subgroup": "Variants",
       "imageURL": "https://leonidalog.app/images/weapons/clunker-556-v2.jpg",
       "spoiler": true,
@@ -57980,9 +57941,9 @@
       "region": "Kelly County",
       "areas": [
         {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
+          "nx": 0.3421,
+          "ny": 0.3109,
+          "r": 0.0018
         }
       ]
     },
@@ -58871,8 +58832,11 @@
     },
     {
       "id": "wp-couch-potato-mustang-357",
+      "imageURL": "https://leonidalog.app/images/weapons/couch-potato-mustang-357.jpg",
       "title": "Couch Potato Mustang .357",
       "category": "weapons",
+      "nx": 0.347,
+      "ny": 0.3434,
       "subgroup": "Variants",
       "spoiler": true,
       "guide": "Mustang .357 variant stuffed in a couch strung up in a tree outside a trailer off Tanglewood Ln, Port Gellhorn; shoot the ropes, then sit on the couch.",
@@ -58883,14 +58847,7 @@
         }
       ],
       "area": "Port Gellhorn",
-      "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "region": "Kelly County"
     },
     {
       "id": "wp-honky-tonk-mustang-357",
@@ -61628,12 +61585,17 @@
     },
     {
       "id": "ee-03",
+      "imageURL": "https://leonidalog.app/images/easter-eggs/ee-03.jpg",
       "title": "Easter egg 3",
       "category": "easter-eggs",
+      "nx": 0.3443,
+      "ny": 0.3798,
       "spoiler": true,
       "guide": "A nod to another Rockstar game, from chapter 2, in Port Gellhorn.",
       "revealedTitle": "Arthur Morgan's hat",
-      "revealedGuide": "At a yard sale outside a house with balloons in south Port Gellhorn, west of Buck's Pawn Shop, the Genuine Cowboy Hat sits on the sofa. Preview it and buy it for $35."
+      "revealedGuide": "At a yard sale outside a house with balloons in south Port Gellhorn, west of Buck's Pawn Shop, the Genuine Cowboy Hat sits on the sofa. Preview it and buy it for $35.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
     },
     {
       "id": "ee-04",
@@ -62986,6 +62948,8 @@
       "id": "ee-38",
       "title": "Easter egg 38",
       "category": "easter-eggs",
+      "nx": 0.3529,
+      "ny": 0.3089,
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
