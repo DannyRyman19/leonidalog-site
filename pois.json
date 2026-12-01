@@ -1,5 +1,5 @@
 {
-  "version": 169,
+  "version": 170,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -103,7 +103,8 @@
       "colorHex": "FF9E4A",
       "verb": "collected",
       "intro": "All 480 trading cards, one row per card, grouped by set. A set counts towards 100% once every card in it is found; 100% needs 15 of the 18 sets, and the [Don't Touch My Deck](poi:tr-30) trophy needs 3.",
-      "collectible": true
+      "collectible": true,
+      "gameIcon": "card"
     },
     {
       "id": "meditation",
@@ -112,7 +113,8 @@
       "colorHex": "8BD17C",
       "verb": "done",
       "intro": "18 meditations at 10 spots: most spots have two. 100% needs 15 of the 18; the [Positive Mental Attitude](poi:tr-28) trophy needs every spot.",
-      "collectible": true
+      "collectible": true,
+      "gameIcon": "meditation"
     },
     {
       "id": "playlists",
@@ -146,7 +148,8 @@
       "symbol": "flag.fill",
       "colorHex": "9AD86B",
       "verb": "played",
-      "intro": "3 mini golf courses. 100% needs 2 of them."
+      "intro": "3 mini golf courses. 100% needs 2 of them.",
+      "gameIcon": "golf"
     },
     {
       "id": "shooting-ranges",
@@ -155,7 +158,8 @@
       "colorHex": "F25F5C",
       "verb": "done",
       "chapterOrdered": true,
-      "intro": "12 courses at two ranges, 42 challenges in all, each with a gold medal to earn. Buy the $5 waiver pass from the range's clerk first. Tick a challenge once you have its gold."
+      "intro": "12 courses at two ranges, 42 challenges in all, each with a gold medal to earn. Buy the $5 waiver pass from the range's clerk first. Tick a challenge once you have its gold.",
+      "gameIcon": "shooting-range"
     },
     {
       "id": "pool",
@@ -172,7 +176,11 @@
       "colorHex": "7BD389",
       "verb": "done",
       "intro": "22 banks to rob: 14 small banks (cash drawer and safe) open up in chapter 3, and 8 large banks with a vault open up in chapter 4. 100% needs every one fully done.",
-      "complete": true
+      "complete": true,
+      "gameIcon": "bank",
+      "gameIcons": {
+        "Large banks": "bank-big"
+      }
     },
     {
       "id": "payday-loans",
@@ -180,7 +188,8 @@
       "symbol": "dollarsign.circle.fill",
       "colorHex": "7BD389",
       "verb": "done",
-      "intro": "7 payday loan stores to rob, open from chapter 3. 100% needs all 7. Watch out for dye packs in the cash."
+      "intro": "7 payday loan stores to rob, open from chapter 3. 100% needs all 7. Watch out for dye packs in the cash.",
+      "gameIcon": "payday"
     },
     {
       "id": "smash-grabs",
@@ -188,7 +197,11 @@
       "symbol": "diamond.fill",
       "colorHex": "7BD389",
       "verb": "done",
-      "intro": "35 pawn shops and jewelry stores. Pawn shops open up in chapter 2, jewelry stores in chapter 3. 100% needs 34 of the 35."
+      "intro": "35 pawn shops and jewelry stores. Pawn shops open up in chapter 2, jewelry stores in chapter 3. 100% needs 34 of the 35.",
+      "gameIcon": "smash-grab",
+      "gameIcons": {
+        "Pawn shops": "smash-pawn"
+      }
     },
     {
       "id": "race-challenges",
@@ -196,7 +209,8 @@
       "symbol": "stopwatch.fill",
       "colorHex": "FF9E4A",
       "verb": "won",
-      "intro": "13 race challenges, each with bronze, silver and gold. 100% needs gold in 10 of them."
+      "intro": "13 race challenges, each with bronze, silver and gold. 100% needs gold in 10 of them.",
+      "gameIcon": "trial"
     },
     {
       "id": "game-challenges",
@@ -259,7 +273,8 @@
       "verb": "collected",
       "intro": "Glowing pink meteorite chunks to pick up around Leonida. They don't count for 100% or a trophy: you sell them at pawn shops or to Kenton, who texts you after your first one. Guides don't agree on how many there are yet, so more are added as they're confirmed.",
       "collectible": true,
-      "extra": true
+      "extra": true,
+      "gameIcon": "meteorite"
     },
     {
       "id": "helipads",
@@ -277,7 +292,8 @@
       "colorHex": "E0B84A",
       "verb": "found",
       "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 30 of 34 so far, more as guides find them.",
-      "collectible": true
+      "collectible": true,
+      "gameIcon": "watch"
     },
     {
       "id": "style-magazines",
@@ -295,7 +311,8 @@
       "colorHex": "FFB547",
       "verb": "landed",
       "intro": "All 130 stunt jumps. They count towards the stunts line of 100% (300 of 397 stunts, with under the bridges, knife flights and base jumps). Stunt jumps also count towards the [Cunning Stunts](poi:tr-15) trophy (250 stunts).",
-      "collectible": true
+      "collectible": true,
+      "gameIcon": "stunt-jump"
     },
     {
       "id": "base-jumps",
@@ -305,7 +322,8 @@
       "verb": "landed",
       "intro": "25 base jumps from towers, masts and cliffs. Land on the target within the par time. They count towards the stunts line of 100% with stunt jumps, knife flights and under the bridges.",
       "collectible": true,
-      "complete": true
+      "complete": true,
+      "gameIcon": "base-jump"
     },
     {
       "id": "knife-flights",
@@ -315,7 +333,8 @@
       "verb": "flown",
       "intro": "40 knife flights: fly a plane on its side through the gap between two buildings. They count towards the stunts line of 100%.",
       "collectible": true,
-      "complete": true
+      "complete": true,
+      "gameIcon": "knife-flight"
     },
     {
       "id": "under-bridges",
@@ -325,7 +344,8 @@
       "verb": "flown",
       "intro": "202 bridges to fly a plane under. They count towards the stunts line of 100%.",
       "collectible": true,
-      "complete": true
+      "complete": true,
+      "gameIcon": "under-bridge"
     },
     {
       "id": "hoops",
@@ -335,7 +355,8 @@
       "verb": "scored",
       "intro": "100 basketball hoops around Leonida; 100% needs a score at 90 different ones. The same hoop twice only counts once.",
       "collectible": true,
-      "complete": true
+      "complete": true,
+      "gameIcon": "hoop"
     },
     {
       "id": "unique-races",
@@ -344,7 +365,17 @@
       "colorHex": "FF9E4A",
       "verb": "won",
       "intro": "40 unique races in 8 groups. 100% needs 30 wins; the [Earn Cash, Not Kudos](poi:tr-19) trophy needs 20.",
-      "complete": true
+      "complete": true,
+      "gameIcon": "race-street",
+      "gameIcons": {
+        "Animal Crackers": "race-offroad",
+        "Gellhorn: Keep It PG": "race-pg",
+        "Gellhorn: Superbikes": "race-superbike",
+        "Gellhorn: Supercars": "race-supercar",
+        "Boone Speedway": "race-elimination",
+        "Ambrosia Raceway": "race-demolition",
+        "Mud Club": "race-mudclub"
+      }
     },
     {
       "id": "drone-trials",
@@ -353,7 +384,8 @@
       "colorHex": "4AD9A0",
       "verb": "won",
       "intro": "[Top Fun](poi:tr-18) drone time trials: 14 locations with 3 trials each, 42 in all, listed south to north. Beat the target time in each. The Top Fun trophy needs a win at every location.",
-      "complete": true
+      "complete": true,
+      "gameIcon": "drone"
     },
     {
       "id": "gang-ops",
@@ -373,7 +405,18 @@
         "Gang 9": "Other criminals"
       },
       "intro": "39 illegal gang operations to clear. They open up through the story as you meet each gang. 100% needs all 39. Names stay hidden until you've done them.",
-      "complete": true
+      "complete": true,
+      "gameIcon": "illegal-op",
+      "gameIcons": {
+        "Gang 1": "gang-kingfishers",
+        "Gang 2": "gang-kolt",
+        "Gang 3": "gang-m7",
+        "Gang 4": "gang-polilla",
+        "Gang 5": "gang-final-chapter",
+        "Gang 6": "gang-san4san",
+        "Gang 7": "gang-ptt",
+        "Gang 8": "gang-guardia"
+      }
     },
     {
       "id": "stick-ups",
@@ -383,7 +426,8 @@
       "verb": "robbed",
       "intro": "The 91 stores you can hold up, the ones on the game's own map list: convenience stores and mini marts (including gas station shops), fast food and liquor stores. 100% needs 50. Take everything for a full take: the registers, the cash machine if there is one, and anything in the back such as a safe.",
       "collectible": true,
-      "complete": true
+      "complete": true,
+      "gameIcon": "stick-up"
     },
     {
       "id": "labs",
@@ -411,7 +455,8 @@
       "colorHex": "8FBF5A",
       "verb": "delivered",
       "collectible": true,
-      "intro": "Bret Vogel's hunting orders for Jason, grouped by deck. Each deck names two or three animals: tick them off as you deliver them. Bring carcasses to Bret in pristine or good condition (one clean shot to the head or heart keeps them pristine and pays more). Decks unlock one at a time after Bret's first job, which he texts about in chapter 2. There are 15 decks in all; more are added as guides publish them."
+      "intro": "Bret Vogel's hunting orders for Jason, grouped by deck. Each deck names two or three animals: tick them off as you deliver them. Bring carcasses to Bret in pristine or good condition (one clean shot to the head or heart keeps them pristine and pays more). Decks unlock one at a time after Bret's first job, which he texts about in chapter 2. There are 15 decks in all; more are added as guides publish them.",
+      "gameIcon": "target-deck"
     },
     {
       "id": "vehicles",
@@ -432,7 +477,7 @@
       "verb": "found",
       "collectible": true,
       "extra": true,
-      "intro": "Unique vehicles parked at set spots around Leonida. Most are pinned on the map. Finding one also ticks its model in the Vehicles log, where that model is listed. The car request lists and Wyman's classic cars are lists of their own."
+      "intro": "Unique vehicles parked at set spots around Leonida. Many are pinned on the map; the rest have a written guide until their spot is pinned. Finding one also ticks its model in the Vehicles log, where that model is listed. The car request lists and Wyman's classic cars are lists of their own."
     },
     {
       "id": "vehicle-requests-randy",
@@ -445,7 +490,8 @@
       "revealedSubgroups": {
         "Vehicle requests (1)": "Randy's Wish List"
       },
-      "intro": "22 cars Randy asks you to steal and deliver, open from chapter 3. Scan high-end cars with WAiNK to see if they're on the list; cars in better shape pay more. A delivered car also ticks its model in the Vehicles log."
+      "intro": "22 cars Randy asks you to steal and deliver, open from chapter 3. Scan high-end cars with WAiNK to see if they're on the list; cars in better shape pay more. A delivered car also ticks its model in the Vehicles log.",
+      "gameIcon": "randy"
     },
     {
       "id": "vehicle-requests-moses",
@@ -458,7 +504,8 @@
       "revealedSubgroups": {
         "Vehicle requests (2)": "Moses's requests"
       },
-      "intro": "7 cars Moses asks you to steal and deliver, open from chapter 2. A delivered car also ticks its model in the Vehicles log."
+      "intro": "7 cars Moses asks you to steal and deliver, open from chapter 2. A delivered car also ticks its model in the Vehicles log.",
+      "gameIcon": "moses"
     },
     {
       "id": "wyman-classic-cars",
@@ -468,7 +515,8 @@
       "verb": "restored",
       "collectible": true,
       "extra": true,
-      "intro": "5 classic cars Wyman rebuilds for his [Classic Car Collection](poi:ac-classic-cars). Scan each car's wrecked parts with WAiNK, then pay him for the rebuild. The fifth needs no parts: it's yours once the other four are done."
+      "intro": "5 classic cars Wyman rebuilds for his [Classic Car Collection](poi:ac-classic-cars). Scan each car's wrecked parts with WAiNK, then pay him for the rebuild. The fifth needs no parts: it's yours once the other four are done.",
+      "gameIcon": "wyman"
     },
     {
       "id": "garages",
@@ -479,7 +527,8 @@
       "collectible": true,
       "extra": true,
       "complete": true,
-      "intro": "13 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. The other 5 come with the story, one of them hidden in chapter 3. Each parking spot lets you register one more vehicle."
+      "intro": "13 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. The other 5 come with the story, one of them hidden in chapter 3. Each parking spot lets you register one more vehicle.",
+      "gameIcon": "garage"
     },
     {
       "id": "gyms",
@@ -490,7 +539,8 @@
       "collectible": true,
       "extra": true,
       "complete": true,
-      "intro": "9 gyms, all in Vice City and Vice Beach. Membership is a one-off fee at the front desk, from $250 to $1,800 ($6,600 for all 8 paid ones; Muscle Sands is free), and Jason and Lucia share it. 100% doesn't need them all: joining any one paid gym does the Gym Member challenge, which ticks itself here. Working out raises Strength and Cardio."
+      "intro": "9 gyms, all in Vice City and Vice Beach. Membership is a one-off fee at the front desk, from $250 to $1,800 ($6,600 for all 8 paid ones; Muscle Sands is free), and Jason and Lucia share it. 100% doesn't need them all: joining any one paid gym does the Gym Member challenge, which ticks itself here. Working out raises Strength and Cardio.",
+      "gameIcon": "gym"
     },
     {
       "id": "weapons",
@@ -520,7 +570,8 @@
       "verb": "turned in",
       "chapterOrdered": true,
       "collectible": true,
-      "intro": "Kenton's treasure: 7 sets, from 5 shipwrecks off Key Lento and the Keys plus 2 dive sites off Belpoint and in Leonida Bay, 41 treasures in all. Wreck 1 is the story mission's wreck: its 10 doubloons are listed here but aren't one of his 7 sets. Kenton marks each site on your map as a purple chest. Equip the metal detector from the weapon wheel, aim it and sweep the seabed slowly until the light turns green, then follow the gold icon to the find. The sites come in batches: clear the first three wrecks, go back to Kenton's shop for the next three, and the two dive sites follow. A site only counts once everything there is found, and you don't need to sell anything for it to count. Single finds sell for around $200, with a bonus for a full set. 100% needs 5 of the 7 sets. He's away for a while after chapter 1 and is back by chapter 3, and everything stays open after the story."
+      "intro": "Kenton's treasure: 7 sets, from 5 shipwrecks off Key Lento and the Keys plus 2 dive sites off Belpoint and in Leonida Bay, 41 treasures in all. Wreck 1 is the story mission's wreck: its 10 doubloons are listed here but aren't one of his 7 sets. Kenton marks each site on your map as a purple chest. Equip the metal detector from the weapon wheel, aim it and sweep the seabed slowly until the light turns green, then follow the gold icon to the find. The sites come in batches: clear the first three wrecks, go back to Kenton's shop for the next three, and the two dive sites follow. A site only counts once everything there is found, and you don't need to sell anything for it to count. Single finds sell for around $200, with a bonus for a full set. 100% needs 5 of the 7 sets. He's away for a while after chapter 1 and is back by chapter 3, and everything stays open after the story.",
+      "gameIcon": "kenton"
     },
     {
       "id": "easter-eggs",
@@ -13182,7 +13233,8 @@
       "ny": 0.4162,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Decor District"
+      "area": "Decor District",
+      "gameIcon": "smash-diamond"
     },
     {
       "id": "sg-23",
@@ -13194,7 +13246,8 @@
       "ny": 0.4146,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "gameIcon": "smash-diamond"
     },
     {
       "id": "sg-24",
@@ -13206,7 +13259,8 @@
       "ny": 0.4124,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "gameIcon": "smash-diamond"
     },
     {
       "id": "sg-25",
@@ -13218,7 +13272,8 @@
       "ny": 0.4603,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "gameIcon": "smash-diamond"
     },
     {
       "id": "sg-26",
@@ -13302,7 +13357,8 @@
       "ny": 0.3245,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Leonard County",
-      "area": "Waning Sands"
+      "area": "Waning Sands",
+      "gameIcon": "smash-diamond"
     },
     {
       "id": "sg-33",
@@ -13388,7 +13444,8 @@
           "label": "Bronze medal",
           "value": "1,000 points"
         }
-      ]
+      ],
+      "gameIcon": "trial"
     },
     {
       "id": "rc-03",
@@ -13516,7 +13573,8 @@
           "value": "400 points"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-07.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-07.jpg",
+      "gameIcon": "trial-mud-stunt"
     },
     {
       "id": "rc-08",
@@ -13542,7 +13600,8 @@
           "value": "0:12"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-08.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-08.jpg",
+      "gameIcon": "trial-mud"
     },
     {
       "id": "rc-09",
@@ -13568,7 +13627,8 @@
           "value": "1:00"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-09.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-09.jpg",
+      "gameIcon": "trial-mud-hill"
     },
     {
       "id": "rc-10",
@@ -13594,7 +13654,8 @@
           "value": "4:00"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-10.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-10.jpg",
+      "gameIcon": "trial-mud"
     },
     {
       "id": "rc-11",
@@ -13620,7 +13681,8 @@
           "value": "0:30"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-11.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-11.jpg",
+      "gameIcon": "trial-mud"
     },
     {
       "id": "rc-12",
@@ -13638,7 +13700,8 @@
           "value": "1st place"
         }
       ],
-      "imageURL": "https://leonidalog.app/images/race-challenges/rc-12.jpg"
+      "imageURL": "https://leonidalog.app/images/race-challenges/rc-12.jpg",
+      "gameIcon": "trial-mud-foot"
     },
     {
       "id": "rc-13",
@@ -13663,7 +13726,8 @@
           "label": "Bronze medal",
           "value": "1,000 points"
         }
-      ]
+      ],
+      "gameIcon": "trial-stunt"
     },
     {
       "id": "ch-01",
@@ -14993,6 +15057,231 @@
         "Aimie - Purple": "cd-15-03"
       },
       "guide": "Capri: in the garden of the same house as the Aimie - Purple card, at the end of the stone counter by the steps."
+    },
+    {
+      "id": "fl-034",
+      "title": "Flamingo 34",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Permit Keys: at the Beach Party Site, in and around the shack with the sunflower sign by the jetty.",
+      "region": "Mariana County",
+      "area": "Permit Keys"
+    },
+    {
+      "id": "fl-035",
+      "title": "Flamingo 35",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Mile Zero Air Station: south-west of the base by the unfinished bridge, inside a small cinderblock shack.",
+      "region": "Mariana County",
+      "area": "Mile Zero Air Station"
+    },
+    {
+      "id": "fl-036",
+      "title": "Flamingo 36",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Mile Zero Air Station: on the shore just south of the cinderblock shack, by the rocks near the unfinished bridge.",
+      "region": "Mariana County",
+      "area": "Mile Zero Air Station"
+    },
+    {
+      "id": "fl-037",
+      "title": "Flamingo 37",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Key Lento: west of Nifty Threads, in the front garden of a waterfront house, by the wooden fence and a stone birdbath.",
+      "region": "Mariana County",
+      "area": "Key Lento"
+    },
+    {
+      "id": "fl-038",
+      "title": "Flamingo 38",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Corsair Key: at the south tip, out in the swamp where the live flamingos stand.",
+      "region": "Mariana County",
+      "area": "Corsair Key"
+    },
+    {
+      "id": "fl-039",
+      "title": "Flamingo 39",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Grassrivers: north of Gullet Marsh, lying in the water among plastic flamingos.",
+      "region": "Mariana County",
+      "area": "Grassrivers"
+    },
+    {
+      "id": "fl-040",
+      "title": "Flamingo 40",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Grassrivers: at the same spot north of Gullet Marsh, standing inside a box near the plastic flamingos.",
+      "region": "Mariana County",
+      "area": "Grassrivers"
+    },
+    {
+      "id": "fl-041",
+      "title": "Flamingo 41",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Watson Bay: south-east of Globe Oil, in a pit behind a boarded-up house.",
+      "region": "Mariana County",
+      "area": "Watson Bay"
+    },
+    {
+      "id": "fl-042",
+      "title": "Flamingo 42",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Watson Bay: west of Pay'n'Spray, on a small deck between two buildings on the waterside road.",
+      "region": "Mariana County",
+      "area": "Watson Bay"
+    },
+    {
+      "id": "fl-043",
+      "title": "Flamingo 43",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Watson Bay: north of Jim's Mini Mart, in front of a house with flags on its balcony.",
+      "region": "Mariana County",
+      "area": "Watson Bay"
+    },
+    {
+      "id": "fl-044",
+      "title": "Flamingo 44",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Watson Bay: north side of the bay, on the deck of a small white house on the north side of the road.",
+      "region": "Mariana County",
+      "area": "Watson Bay"
+    },
+    {
+      "id": "fl-045",
+      "title": "Flamingo 45",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Grassrivers: north-west of the Animal Crackers race start near Big Pine, in a cave between two small ponds.",
+      "region": "Mariana County",
+      "area": "Grassrivers"
+    },
+    {
+      "id": "fl-046",
+      "title": "Flamingo 46",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Capri: west of LTD Gas, in front of a row of closed-down shops.",
+      "region": "Mariana County",
+      "area": "Capri"
+    },
+    {
+      "id": "fl-047",
+      "title": "Flamingo 47",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Capri: west of LTD Gas, under the north-east corner of the bridge.",
+      "region": "Mariana County",
+      "area": "Capri"
+    },
+    {
+      "id": "fl-049",
+      "title": "Flamingo 49",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Belpoint: in the bay north-west of the island's houses, next to an overturned boat.",
+      "region": "Mariana County",
+      "area": "Belpoint"
+    },
+    {
+      "id": "fl-050",
+      "title": "Flamingo 50",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Belpoint: north end of the island, under the dock by the house standing in the water, near the lighthouse.",
+      "region": "Mariana County",
+      "area": "Belpoint"
+    },
+    {
+      "id": "fl-051",
+      "title": "Flamingo 51",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, Gellhorn Ave: on the roof of a yellow bungalow, south-east of the water tower.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-052",
+      "title": "Flamingo 52",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, Washburn Ave: in the back garden of the blue house across from the caged basketball court, where a group of flamingos are eating a gnome. Only one of them counts, so shoot them until it registers.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-053",
+      "title": "Flamingo 53",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn: in the trailer park on Gellhorn Ave opposite La Cascara, in front of the small standalone white building.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-054",
+      "title": "Flamingo 54",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, Ignatius Rd: in the drained pool in the back garden beside the house on stilts.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-055",
+      "title": "Flamingo 55",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn Flea Market at the drive-in on US-9: behind a blue tarp at the edge of the cinema.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-056",
+      "title": "Flamingo 56",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, Tanglewood Ln: among the potted plants outside a decorated trailer.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-057",
+      "title": "Flamingo 57",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, US-9: outside the small green bungalow just north of Burnout Scooters.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-058",
+      "title": "Flamingo 58",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn, Orchard Ave: by the front door of the last small house before Dirt Merchants.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-059",
+      "title": "Flamingo 59",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Avery Inn on the I-404 by Port Gellhorn: next to the payphone in front of the office.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
     },
     {
       "id": "mz-01",
@@ -17759,7 +18048,8 @@
       "category": "waink",
       "subgroup": "Peewees billboards",
       "spoiler": true,
-      "guide": "Vice-Dale County: in Balsero, over the ramp where US-35 meets US-10, north-west of Randy's Leonida Auto World. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its west side."
+      "guide": "Vice-Dale County: in Balsero, over the ramp where US-35 meets US-10, north-west of Randy's Leonida Auto World. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its west side.",
+      "gameIcon": "billboard"
     },
     {
       "id": "wb-02",
@@ -17767,7 +18057,8 @@
       "category": "waink",
       "subgroup": "Peewees billboards",
       "spoiler": true,
-      "guide": "Mariana County: in the US-82 median at the Grassrivers / North Mariana border, west of Richardson Hunting Supplies. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its west side."
+      "guide": "Mariana County: in the US-82 median at the Grassrivers / North Mariana border, west of Richardson Hunting Supplies. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its west side.",
+      "gameIcon": "billboard"
     },
     {
       "id": "wb-03",
@@ -17775,7 +18066,8 @@
       "category": "waink",
       "subgroup": "Peewees billboards",
       "spoiler": true,
-      "guide": "Leonard County: beside SR-27 on the north-west side of Waning Sands, north-east of Lake Leonida. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its north side."
+      "guide": "Leonard County: beside SR-27 on the north-west side of Waning Sands, north-east of Lake Leonida. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its north side.",
+      "gameIcon": "billboard"
     },
     {
       "id": "wb-04",
@@ -17783,7 +18075,8 @@
       "category": "waink",
       "subgroup": "Peewees billboards",
       "spoiler": true,
-      "guide": "Lummox County: beside US-628 on the west side of Mount Kalaga National Park, east of Grayson. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its north side."
+      "guide": "Lummox County: beside US-628 on the west side of Mount Kalaga National Park, east of Grayson. Scan it with WAiNK. Each of the four billboards hides a letter for the Peewees prize puzzle, which starts from a sponsored Snapmatic post. Once all four are scanned, talk to the manager at the Peewees store in Belville for a Mr Enigma x Peewees cap and T-shirt (both characters get it). Scan its north side.",
+      "gameIcon": "billboard"
     },
     {
       "id": "wt-01",
@@ -18373,7 +18666,8 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A tattoo magazine in the woods west of the Starlet Motel, Port Gellhorn: at the camp of shacks, sitting on a stack of stools in front of a trailer."
+      "guide": "A tattoo magazine in the woods west of the Starlet Motel, Port Gellhorn: at the camp of shacks, sitting on a stack of stools in front of a trailer.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-13",
@@ -18386,7 +18680,8 @@
       "ny": 0.3325,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A tattoo magazine northeast of the Starlet Motel, Port Gellhorn: under the graffiti-covered bridge over the river, on the ground by the tents, in front of the yellow one."
+      "guide": "A tattoo magazine northeast of the Starlet Motel, Port Gellhorn: under the graffiti-covered bridge over the river, on the ground by the tents, in front of the yellow one.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-14",
@@ -18401,7 +18696,8 @@
       "guide": "A tattoo magazine at Dino Golf in Frogswater: on a table on the patio behind the main building.",
       "guideLinks": {
         "Dino Golf": "mg-3"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-15",
@@ -18417,7 +18713,8 @@
       "guide": "A tattoo magazine (one design, with a version for Jason and one for Lucia) inside Hoffman Observatory, the domed ruin on the hilltop in the west of North Kelly County: climb up the outside, get in, drop down to the lower floor and pick it up from the mattress.",
       "guideLinks": {
         "Hoffman Observatory": "wl-hoffman-observatory"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-16",
@@ -18430,7 +18727,8 @@
       "guide": "A tattoo magazine for Jason in Grayson: follow the black ghost cat to the locked building north-east of the bait shop, and the magazine is under the table inside. Complete Easter egg 35 first, or the magazine is not there.",
       "guideLinks": {
         "Easter egg 35": "ee-35"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-17",
@@ -18445,7 +18743,8 @@
       "guide": "A tattoo magazine by the deck chairs next to the Hovercraft Crash, on the north part of the southernmost Sandbars island.",
       "guideLinks": {
         "Hovercraft Crash": "wc-hovercraft-crash"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-18",
@@ -18457,7 +18756,8 @@
       "ny": 0.61,
       "region": "Vice-Dale County",
       "area": "Catalan Key",
-      "guide": "A tattoo magazine on the Catalan Key docks: in the storeroom at the far end of the Oceanarium warehouse (where the Mermaid Display is), by the chair."
+      "guide": "A tattoo magazine on the Catalan Key docks: in the storeroom at the far end of the Oceanarium warehouse (where the Mermaid Display is), by the chair.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-19",
@@ -18477,7 +18777,8 @@
           "ny": 0.1994,
           "r": 0.008
         }
-      ]
+      ],
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-20",
@@ -18526,7 +18827,8 @@
       "guide": "A tattoo magazine at the lovers' camp with the pink hearts in Mount Kalaga National Park: on the yellow tarp next to the bedding, by the trading card under the red tarp.",
       "guideLinks": {
         "trading card": "cd-12-17"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-23",
@@ -18692,7 +18994,8 @@
       "guide": "A tattoo magazine at the Wreck of the Meerwunder in the Featherstone Islands: inside a container among the cargo, on the floor by the folding chair and the garden gnomes.",
       "guideLinks": {
         "Wreck of the Meerwunder": "wc-wreck-of-the-meerwunder"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-39",
@@ -18702,7 +19005,8 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A tattoo magazine in Port Gellhorn: listen for metal music near the metal band's house. One guide puts it behind the yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall, next to the back door."
+      "guide": "A tattoo magazine in Port Gellhorn: listen for metal music near the metal band's house. One guide puts it behind the yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall, next to the back door.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-40",
@@ -18715,7 +19019,8 @@
       "guide": "A tattoo magazine on the north side of the Permit Keys: at the Beach Party Site on the largest island, lying on a small raised wooden platform.",
       "guideLinks": {
         "Beach Party Site": "wc-beach-party-site"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-41",
@@ -18725,7 +19030,8 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "A tattoo magazine in Hamlet: in the back yard with the wrestling ring, lying on the black couch beside the ring."
+      "guide": "A tattoo magazine in Hamlet: in the back yard with the wrestling ring, lying on the black couch beside the ring.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-42",
@@ -18738,7 +19044,8 @@
       "guide": "A tattoo magazine in Washington Beach, under the Flamingo Pkwy bridge: at the feet of the Neptune Rises sculpture.",
       "guideLinks": {
         "Neptune Rises": "ws-19"
-      }
+      },
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-43",
@@ -18748,7 +19055,8 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "A tattoo magazine in Ambrosia: in the back yard of the Spaceship House. One guide says it only shows up after midnight."
+      "guide": "A tattoo magazine in Ambrosia: in the back yard of the Spaceship House. One guide says it only shows up after midnight.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-44",
@@ -18758,7 +19066,8 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Bonanza",
-      "guide": "A tattoo magazine in Bonanza. One guide places it near the Bonanza Harbor stunt jump."
+      "guide": "A tattoo magazine in Bonanza. One guide places it near the Bonanza Harbor stunt jump.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-45",
@@ -18768,7 +19077,8 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane."
+      "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sj-001",
@@ -47732,7 +48042,7 @@
     },
     {
       "id": "sv-41",
-      "title": "Nagasaki Hung Carbos RS",
+      "title": "Nagasaki Hung Carbon RS",
       "category": "standout-vehicles",
       "subgroup": "Standout",
       "spoiler": true,
@@ -47930,7 +48240,7 @@
     },
     {
       "id": "sv-59",
-      "title": "Benefactor Nightlight Schafer",
+      "title": "Benefactor Nightlight Schafter",
       "category": "standout-vehicles",
       "subgroup": "Standout",
       "spoiler": true,
@@ -47997,7 +48307,7 @@
     },
     {
       "id": "sv-65",
-      "title": "Western Emerald Zombie Chopper",
+      "title": "Western Emerald Zombie Bobber",
       "category": "standout-vehicles",
       "subgroup": "Standout",
       "spoiler": true,
@@ -48005,7 +48315,7 @@
       "ny": 0.1882,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A one-off Zombie Chopper in emerald paint, parked in Grayson right next to the Third Eye Youga."
+      "guide": "A one-off Zombie Bobber in emerald paint, parked in Grayson right next to the Third Eye Youga."
     },
     {
       "id": "sv-66",
@@ -48285,7 +48595,7 @@
       "nx": 0.6009,
       "ny": 0.1715,
       "region": "Lummox County",
-      "area": "East Lummox County"
+      "area": "Tallaloko"
     },
     {
       "id": "sv-86",
@@ -48319,6 +48629,1196 @@
       "guideLinks": {
         "Harold Toye card": "cd-01-10"
       }
+    },
+    {
+      "id": "sv-88",
+      "title": "Declasse Beer Nuts Yosemite",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: parked outside a house."
+    },
+    {
+      "id": "sv-89",
+      "title": "Del Perro Candyman Scorcher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: outside a convenience store."
+    },
+    {
+      "id": "sv-90",
+      "title": "Karin Cheshire Rebel",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: in a garage."
+    },
+    {
+      "id": "sv-91",
+      "title": "Declasse Mud Crasher Rancher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: in a lock-up."
+    },
+    {
+      "id": "sv-92",
+      "title": "Maibatsu Partytime Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: outside a bargain store."
+    },
+    {
+      "id": "sv-93",
+      "title": "Dinka She's All That Blista",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: outside a beauty supply store."
+    },
+    {
+      "id": "sv-94",
+      "title": "Bravado Revenant Gauntlet",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: in a barn."
+    },
+    {
+      "id": "sv-95",
+      "title": "Pfister Buttermilk Comet Retro",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: at a mansion."
+    },
+    {
+      "id": "sv-96",
+      "title": "Vapid Citrus Ganado",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: at a residence."
+    },
+    {
+      "id": "sv-97",
+      "title": "Buckingham GILF Windsor",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: at a luxury residence."
+    },
+    {
+      "id": "sv-98",
+      "title": "Vapid Jackals Caracara",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: at the stadium."
+    },
+    {
+      "id": "sv-99",
+      "title": "Maibatsu Party Girl Penumbra",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: in a hotel parking lot."
+    },
+    {
+      "id": "sv-100",
+      "title": "Annis Pixel Elegy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: inside a shipping container."
+    },
+    {
+      "id": "sv-101",
+      "title": "Progen Seaspray Emerus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: in a garage."
+    },
+    {
+      "id": "sv-102",
+      "title": "Pegassi Splattered Vitello",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: parked outside a home."
+    },
+    {
+      "id": "sv-103",
+      "title": "Sirius Springtime Sungrazer",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Capri: at an antique store."
+    },
+    {
+      "id": "sv-104",
+      "title": "Vapid DriveShaft Hustler",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: an elderly resident's car, parked at their home."
+    },
+    {
+      "id": "sv-105",
+      "title": "Schyster Flower Child Woodland",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: at the psychic's parlor."
+    },
+    {
+      "id": "sv-106",
+      "title": "Seashark Revolutionary Azure",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: at a house."
+    },
+    {
+      "id": "sv-107",
+      "title": "Invetero Spiderweb Coquette",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: at a house left wrecked after a party."
+    },
+    {
+      "id": "sv-108",
+      "title": "Shitzu Street Art Squalo",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: at a residence."
+    },
+    {
+      "id": "sv-109",
+      "title": "Imponte Turbo Ruiner",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: in a yard."
+    },
+    {
+      "id": "sv-110",
+      "title": "Declasse Twinstripe Vigero",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: at a private club."
+    },
+    {
+      "id": "sv-111",
+      "title": "Lure Cold Case L35P",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Watson Bay",
+      "guide": "Watson Bay: out in the swamps."
+    },
+    {
+      "id": "sv-112",
+      "title": "Osprey DriveShaft Journey",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Watson Bay",
+      "guide": "Watson Bay: at a residence."
+    },
+    {
+      "id": "sv-113",
+      "title": "Osprey Erotic Journey",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Watson Bay",
+      "guide": "Watson Bay: at the RV park."
+    },
+    {
+      "id": "sv-114",
+      "title": "Vapid Rocket Slamvan",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Watson Bay",
+      "guide": "Watson Bay: at the marina."
+    },
+    {
+      "id": "sv-115",
+      "title": "Bravado Acid Youga",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Gellhorn",
+      "guide": "Gellhorn: at a party house."
+    },
+    {
+      "id": "sv-116",
+      "title": "Annis Drifter Elegy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Gellhorn",
+      "guide": "Gellhorn: in the raceway garage."
+    },
+    {
+      "id": "sv-117",
+      "title": "Western Blood Fever Sovereign",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: in a garage."
+    },
+    {
+      "id": "sv-118",
+      "title": "Dinka DIY Chavos",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: at an apartment building."
+    },
+    {
+      "id": "sv-119",
+      "title": "Invetero Oubliette Coquette",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: inside a shipping container."
+    },
+    {
+      "id": "sv-120",
+      "title": "Vapid Peppermint Stanier",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: parked outside a store."
+    },
+    {
+      "id": "sv-121",
+      "title": "Declasse Tap-Tap Walton",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: at a gas station."
+    },
+    {
+      "id": "sv-122",
+      "title": "Albany Cereza Manana",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: at a crime scene."
+    },
+    {
+      "id": "sv-123",
+      "title": "Annis Chameleon Elegy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: behind a block of condos."
+    },
+    {
+      "id": "sv-124",
+      "title": "Pegassi Gold Rush Tempesta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: parked outside a restaurant."
+    },
+    {
+      "id": "sv-125",
+      "title": "Pfister Hornet Growler",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: in a parking garage."
+    },
+    {
+      "id": "sv-126",
+      "title": "Benefactor Lagoon Schafter",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: inside a shipping container."
+    },
+    {
+      "id": "sv-127",
+      "title": "Declasse Seafoam Picador",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: in a parking garage."
+    },
+    {
+      "id": "sv-128",
+      "title": "Pfister Bubblegum Growler",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: in a garage."
+    },
+    {
+      "id": "sv-129",
+      "title": "Grotti Dolce Vita RSX",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: at a luxury villa."
+    },
+    {
+      "id": "sv-130",
+      "title": "Calder Dot Matrix Dibnah",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: moored at a dock."
+    },
+    {
+      "id": "sv-131",
+      "title": "Pegassi Lustrous Toros",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: at a residence."
+    },
+    {
+      "id": "sv-132",
+      "title": "Maibatsu Nugget Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: parked outside a mansion."
+    },
+    {
+      "id": "sv-133",
+      "title": "Buckingham Princess Jubilee",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "Rialto Islands: at a wealthy home."
+    },
+    {
+      "id": "sv-134",
+      "title": "Piccia Big Cat Furia",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "Starfish Island: at a luxury residence."
+    },
+    {
+      "id": "sv-135",
+      "title": "Principe Burnished Alvino",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "Starfish Island: in a garage."
+    },
+    {
+      "id": "sv-136",
+      "title": "Pegassi Dante's Vitello",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "Starfish Island: at Dante Fresh's mansion."
+    },
+    {
+      "id": "sv-137",
+      "title": "Benefactor Fatstaks Dubsta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "Starfish Island: at a luxury residence."
+    },
+    {
+      "id": "sv-138",
+      "title": "Benefactor Gilded Dubsta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "Starfish Island: at a wealthy residence."
+    },
+    {
+      "id": "sv-139",
+      "title": "Buckingham Atlantic Volatus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: in a hangar."
+    },
+    {
+      "id": "sv-140",
+      "title": "Lapwing Booty Bang Nimbus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: in a hangar."
+    },
+    {
+      "id": "sv-141",
+      "title": "Übermacht Booty FCR 1000",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: in a lock-up."
+    },
+    {
+      "id": "sv-142",
+      "title": "Übermacht Dogfight FCR",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: at the flight school."
+    },
+    {
+      "id": "sv-143",
+      "title": "Buckingham Love Fist Shamal",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: in a hangar."
+    },
+    {
+      "id": "sv-144",
+      "title": "Bravado Love Fist Youga",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "VCIA",
+      "guide": "VCIA: in a hangar."
+    },
+    {
+      "id": "sv-145",
+      "title": "Airgator Kowaachobee Airboat",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: at a viewing platform."
+    },
+    {
+      "id": "sv-146",
+      "title": "Bravado DriveShaft Banshee",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "Hamlet: in the junkyard."
+    },
+    {
+      "id": "sv-147",
+      "title": "BF Muckspreader Bandito",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "Hamlet: in a container at the junkyard."
+    },
+    {
+      "id": "sv-148",
+      "title": "Tuff Millionaire BMX",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "guide": "Little Cuba: behind a payday loans store."
+    },
+    {
+      "id": "sv-149",
+      "title": "Declasse Blue Silk Walton",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "guide": "Rockridge: in a parking lot."
+    },
+    {
+      "id": "sv-150",
+      "title": "Dinka Donk Verus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "guide": "Rockridge: inside a shipping container."
+    },
+    {
+      "id": "sv-151",
+      "title": "Principe Emilio's Lectro",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "guide": "Rockridge: at Emilio's Auto Center."
+    },
+    {
+      "id": "sv-152",
+      "title": "Vapid Kinetic Dominator",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "guide": "Rockridge: in a parking garage."
+    },
+    {
+      "id": "sv-153",
+      "title": "Dinka Crushed Velvet Double-T",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Stockyard",
+      "guide": "Stockyard: near a studio."
+    },
+    {
+      "id": "sv-154",
+      "title": "Benefactor DWNPLY's Schutzen",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Stockyard",
+      "guide": "Stockyard: outside a Pay 'n' Spray."
+    },
+    {
+      "id": "sv-155",
+      "title": "Albany Sunrise Emperor",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Stockyard",
+      "guide": "Stockyard: in an alleyway."
+    },
+    {
+      "id": "sv-156",
+      "title": "Invetero Vice Vinyl Coquette",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Stockyard",
+      "guide": "Stockyard: somewhere in the area (no exact spot yet)."
+    },
+    {
+      "id": "sv-157",
+      "title": "Lapwing Blazing Mallard",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Bobcat Key",
+      "guide": "Bobcat Key: at the airport."
+    },
+    {
+      "id": "sv-158",
+      "title": "Western Peacock Sovereign",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "Grassrivers: in the back room of a convenience store."
+    },
+    {
+      "id": "sv-159",
+      "title": "Lapwing Pussycat Mammatus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "Grassrivers: in a hangar."
+    },
+    {
+      "id": "sv-160",
+      "title": "Buckingham Diamond Jubilee",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Leaf Links",
+      "guide": "Leaf Links: by a megamansion."
+    },
+    {
+      "id": "sv-161",
+      "title": "Benefactor Red Queen Dubsta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Leaf Links",
+      "guide": "Leaf Links: in the garage of a large property."
+    },
+    {
+      "id": "sv-162",
+      "title": "Maibatsu Royal Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "North Mariana County",
+      "guide": "North Mariana County: in a container."
+    },
+    {
+      "id": "sv-163",
+      "title": "Western Cultist Nightblade",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "Salton: in a warehouse."
+    },
+    {
+      "id": "sv-164",
+      "title": "Pfister Gentrifier Comet",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "Salton: parked outside a motel."
+    },
+    {
+      "id": "sv-165",
+      "title": "Avalanche Supervolito",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Tequesta",
+      "guide": "Tequesta: on the roof of the Neo Paloma apartments."
+    },
+    {
+      "id": "sv-166",
+      "title": "Pegassi Mojito Tempesta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Tequesta",
+      "guide": "Tequesta: outside the hotel in Tequesta Retreat."
+    },
+    {
+      "id": "sv-167",
+      "title": "Calder Ocean Pearl CB69",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Tequesta",
+      "guide": "Tequesta: at a dock."
+    },
+    {
+      "id": "sv-168",
+      "title": "BF Beer Buggy Bandito",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Wild Hog Point",
+      "guide": "Wild Hog Point: parked outside a home."
+    },
+    {
+      "id": "sv-169",
+      "title": "Maibatsu Pharaoh Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Wild Hog Point",
+      "guide": "Wild Hog Point: by a residence."
+    },
+    {
+      "id": "sv-170",
+      "title": "Lapwing Silver Bullet Mallard",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Wild Hog Point",
+      "guide": "Wild Hog Point: in a hangar."
+    },
+    {
+      "id": "sv-171",
+      "title": "Vapid Anarchist Dominator",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "guide": "Balsero: in a parking garage."
+    },
+    {
+      "id": "sv-172",
+      "title": "Übermacht Bareback Cypher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "Crosstown: in a garage."
+    },
+    {
+      "id": "sv-173",
+      "title": "Buckingham Lacewing Maverick",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "Crosstown: on a rooftop."
+    },
+    {
+      "id": "sv-174",
+      "title": "Buckingham Dragonfly Volatus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Downtown",
+      "guide": "Downtown: on top of New Quay Plaza."
+    },
+    {
+      "id": "sv-175",
+      "title": "Albany Narcos Cavalcade",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Downtown",
+      "guide": "Downtown: in a parking garage."
+    },
+    {
+      "id": "sv-176",
+      "title": "Lapwing Kyle's Mallard",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Frogswater",
+      "guide": "Frogswater: at a farm."
+    },
+    {
+      "id": "sv-177",
+      "title": "Albany Booty Bang Cavalcade",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Peacock Estates",
+      "guide": "Peacock Estates: at the founder's home."
+    },
+    {
+      "id": "sv-178",
+      "title": "Maibatsu Pacific Manchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "South Kelly County",
+      "guide": "South Kelly County: at a gas station."
+    },
+    {
+      "id": "sv-179",
+      "title": "Maibatsu Donk Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Vice Beach",
+      "guide": "Vice Beach: on the coast."
+    },
+    {
+      "id": "sv-180",
+      "title": "Gallivanter Big Shot Baller-STD",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "Washington Beach: at a luxury apartment building."
+    },
+    {
+      "id": "sv-181",
+      "title": "Western Oxygen Zombie Bobber",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "Washington Beach: in a parking lot."
+    },
+    {
+      "id": "sv-182",
+      "title": "Übermacht Pop Art Cypher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Bayside",
+      "guide": "Bayside: in a parking garage."
+    },
+    {
+      "id": "sv-183",
+      "title": "Declasse Flamingo Bobcat",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Belpoint",
+      "guide": "Belpoint: at the ranger station."
+    },
+    {
+      "id": "sv-184",
+      "title": "Bravado Gator Shack Bison",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Big Pine",
+      "guide": "Big Pine: at the gator meat restaurant."
+    },
+    {
+      "id": "sv-185",
+      "title": "Western Sandblasted Cliffhanger",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Breakwater Quarry",
+      "guide": "Breakwater Quarry: inside a shipping container."
+    },
+    {
+      "id": "sv-186",
+      "title": "Calder Mosaic Dibnah",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice Beach",
+      "area": "Dalton Island",
+      "guide": "Dalton Island: moored at a dock."
+    },
+    {
+      "id": "sv-187",
+      "title": "Progen Black Widow Emerus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Port VC",
+      "guide": "Port VC: inside a shipping container at the docks."
+    },
+    {
+      "id": "sv-188",
+      "title": "Principe Thicc Esskey",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Southside",
+      "guide": "Southside: at a convenience store."
+    },
+    {
+      "id": "sv-189",
+      "title": "Pfister Vanessa's Growler",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "guide": "Rockridge: in a lock-up."
+    },
+    {
+      "id": "sv-190",
+      "title": "Del Perro Glacier Erode",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: behind a store."
+    },
+    {
+      "id": "sv-191",
+      "title": "Mer-Can Love Buggy Outlaw",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: in a garage."
+    },
+    {
+      "id": "sv-192",
+      "title": "Shitzu Shining Sea Squalo",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: at a dock."
+    },
+    {
+      "id": "sv-193",
+      "title": "Vapid Murica Dominator",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at Ambrosia Raceway Park."
+    },
+    {
+      "id": "sv-194",
+      "title": "Maibatsu Sweet Land Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at the flea market."
+    },
+    {
+      "id": "sv-195",
+      "title": "Buckingham Gold Scarab Windsor",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: at a large property."
+    },
+    {
+      "id": "sv-196",
+      "title": "Maibatsu Pink Champagne Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: at a suburban home."
+    },
+    {
+      "id": "sv-197",
+      "title": "Ascot Queen Bee Paragon",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: at a huge property."
+    },
+    {
+      "id": "sv-198",
+      "title": "Classique Rampant Stallion",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: in a garage."
+    },
+    {
+      "id": "sv-199",
+      "title": "Übermacht Glitterbomb APOC",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Belville: at a suburban residence."
+    },
+    {
+      "id": "sv-200",
+      "title": "Declasse Gravekeeper Walton",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Grayson",
+      "guide": "Grayson: behind a house."
+    },
+    {
+      "id": "sv-201",
+      "title": "Bravado DriveShaft Youga",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Millport",
+      "guide": "Millport: at Jillian Jones's home."
+    },
+    {
+      "id": "sv-202",
+      "title": "LCC Hellraiser Avarus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Millport",
+      "guide": "Millport: parked outside a bar."
+    },
+    {
+      "id": "sv-203",
+      "title": "Vapid Venomous Marshall",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: in a barn."
+    },
+    {
+      "id": "sv-204",
+      "title": "Nagasaki Bogskimmer Sea Sparrow",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: at a dock."
+    },
+    {
+      "id": "sv-205",
+      "title": "Albany Cuban Hermes",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Draper Island",
+      "guide": "Draper Island: inside a shipping container."
+    },
+    {
+      "id": "sv-206",
+      "title": "Declasse Broken Oak Bobcat",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "North Leonard County",
+      "guide": "North Leonard County: parked outside a ranch."
     },
     {
       "id": "sv-randy-01",
@@ -53277,7 +54777,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "Kelly County, near Leonida State Prison. One guide puts it at the end of the collapsed tunnel under the escaped prisoners' barn: break open the barn's side door, drop through the hole in the floor and it lies by a dead prisoner.",
       "stats": [
         {
           "label": "Category",
