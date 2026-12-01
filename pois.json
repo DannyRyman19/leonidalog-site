@@ -1,5 +1,5 @@
 {
-  "version": 168,
+  "version": 169,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -276,7 +276,7 @@
       "symbol": "watch.analog",
       "colorHex": "E0B84A",
       "verb": "found",
-      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 19 of 34 so far, more as guides find them.",
+      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 30 of 34 so far, more as guides find them.",
       "collectible": true
     },
     {
@@ -16363,6 +16363,15 @@
       "guide": "Bobcat Key, on the beach near the Bobcat Key Experimental Home: in the sand under the driftwood tree."
     },
     {
+      "id": "mt-36",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: about halfway up the trail, in an impact crater beside a wrecked campsite."
+    },
+    {
       "id": "hl-01",
       "title": "Helipad 1",
       "category": "helipads",
@@ -18075,6 +18084,122 @@
       "guide": "In the same house as the Remy Herbert - Navy Blue card: in the bedroom, on the bed by the shopping bags."
     },
     {
+      "id": "wt-20",
+      "title": "Crowex Submerge",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "Inside the Domestobot in the locked warehouse on NW 17th St, Salton: part of the stash you get from it (Easter egg 50).",
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guideLinks": {
+        "Easter egg 50": "ee-50"
+      }
+    },
+    {
+      "id": "wt-21",
+      "title": "Crowex Submerge 'Ratface'",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "In the penthouse of an Ocean Beach hotel: take the west lift up, then go out through the south-west door.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "wt-22",
+      "title": "Crowex Octane 'Plutus'",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "Park Apartments on El Joven Blvd, near the airport: top floor, the second apartment from the right, in the bedroom.",
+      "region": "Vice-Dale County",
+      "area": "VCIA"
+    },
+    {
+      "id": "wt-23",
+      "title": "B&G Ark Royal Ashore (Black Ceramic)",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "In the airport terminal lost-and-found, on the public side before security.",
+      "region": "Vice-Dale County",
+      "area": "VCIA Terminals"
+    },
+    {
+      "id": "wt-24",
+      "title": "B&G Ark Royal Ashore (Silver)",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "A random event on the Vice Beach shore, not a fixed spot: in the morning, playing solo, follow the barking dog.",
+      "region": "Vice-Dale County",
+      "area": "Vice Beach"
+    },
+    {
+      "id": "wt-25",
+      "title": "Crowex Ambassador",
+      "category": "watches",
+      "subgroup": "Mariana County",
+      "spoiler": true,
+      "guide": "Capri, the last house at the end of Coconut Cove Ct: upstairs, on the TV stand.",
+      "region": "Mariana County",
+      "area": "Capri"
+    },
+    {
+      "id": "wt-26",
+      "title": "B&G Ark Royal Ashore",
+      "category": "watches",
+      "subgroup": "Mariana County",
+      "spoiler": true,
+      "guide": "In the safe of a sunken yacht off the tip of Belpoint: dive down and go in from the stern.",
+      "region": "Mariana County",
+      "area": "Belpoint"
+    },
+    {
+      "id": "wt-27",
+      "title": "Novak Laurent Argonaut",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "The mansion on the roundabout at the south tip of Catalan Key: climb onto the roof and drop onto the balcony to get in.",
+      "region": "Vice-Dale County",
+      "area": "Catalan Key"
+    },
+    {
+      "id": "wt-28",
+      "title": "Crowex Ambassador",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "The big mansion in the north of Vespucci Island, the same house as the Endowed magazine.",
+      "region": "Vice-Dale County",
+      "area": "Vespucci Island",
+      "guideLinks": {
+        "Endowed": "mz-24"
+      }
+    },
+    {
+      "id": "wt-29",
+      "title": "B&G Ark Royal Ashore Chrono",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "The residence at the south-east end of Vespucci Island: on a table on an upper floor.",
+      "region": "Vice-Dale County",
+      "area": "Vespucci Island"
+    },
+    {
+      "id": "wt-30",
+      "title": "Crowex Ambassador",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "In the north-west storage area of the port.",
+      "region": "Vice-Dale County",
+      "area": "Port VC"
+    },
+    {
       "id": "sm-01",
       "title": "Sunset Blush Makeup",
       "category": "style-magazines",
@@ -18302,7 +18427,10 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A tattoo magazine for Jason in Grayson: follow the black ghost cat to the locked building north-east of the bait shop, and the magazine is under the table inside."
+      "guide": "A tattoo magazine for Jason in Grayson: follow the black ghost cat to the locked building north-east of the bait shop, and the magazine is under the table inside. Complete Easter egg 35 first, or the magazine is not there.",
+      "guideLinks": {
+        "Easter egg 35": "ee-35"
+      }
     },
     {
       "id": "sm-17",
@@ -18588,6 +18716,59 @@
       "guideLinks": {
         "Beach Party Site": "wc-beach-party-site"
       }
+    },
+    {
+      "id": "sm-41",
+      "title": "Backyard Wrestler Belt & Luchadora",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "A tattoo magazine in Hamlet: in the back yard with the wrestling ring, lying on the black couch beside the ring."
+    },
+    {
+      "id": "sm-42",
+      "title": "Vice City Monster Sculpture",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "A tattoo magazine in Washington Beach, under the Flamingo Pkwy bridge: at the feet of the Neptune Rises sculpture.",
+      "guideLinks": {
+        "Neptune Rises": "ws-19"
+      }
+    },
+    {
+      "id": "sm-43",
+      "title": "Men From Mars & Women From Venus",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "A tattoo magazine in Ambrosia: in the back yard of the Spaceship House. One guide says it only shows up after midnight."
+    },
+    {
+      "id": "sm-44",
+      "title": "Wandering Cowboy & Wandering Cowgirl",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Bonanza",
+      "guide": "A tattoo magazine in Bonanza. One guide places it near the Bonanza Harbor stunt jump."
+    },
+    {
+      "id": "sm-45",
+      "title": "Fairyland Forest Gnome",
+      "category": "style-magazines",
+      "subgroup": "Tattoos",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Grayson",
+      "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane."
     },
     {
       "id": "sj-001",
