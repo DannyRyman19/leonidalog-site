@@ -1,5 +1,5 @@
 {
-  "version": 176,
+  "version": 177,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -48542,7 +48542,7 @@
     },
     {
       "id": "sv-25",
-      "title": "Bravado Bison 1800",
+      "title": "Bravado Alpha Bison",
       "category": "standout-vehicles",
       "subgroup": "Standout",
       "spoiler": true,
@@ -48772,7 +48772,8 @@
       "nx": 0.3893,
       "ny": 0.4827,
       "region": "Kelly County",
-      "area": "South Kelly County"
+      "area": "South Kelly County",
+      "guide": "Parked outside an abandoned juice bar on the Gellhorn side."
     },
     {
       "id": "sv-46",
