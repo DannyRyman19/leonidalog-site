@@ -1,5 +1,5 @@
 {
-  "version": 179,
+  "version": 180,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -7488,6 +7488,7 @@
     },
     {
       "id": "cd-07-24",
+      "imageURL": "https://leonidalog.app/images/cards/cd-07-24.jpg",
       "title": "Thien Trinh - Silver",
       "category": "cards",
       "subgroup": "Liberty City Wrath",
@@ -7496,7 +7497,7 @@
       "ny": 0.4067,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. On the porch of the farmhouse: on the railing, beside the can and to the right of the radio."
     },
     {
       "id": "cd-08-01",
@@ -9673,6 +9674,7 @@
     },
     {
       "id": "cd-15-05",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-05.jpg",
       "title": "Braelynn - Pink",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9681,7 +9683,7 @@
       "ny": 0.4415,
       "region": "Kelly County",
       "area": "Gellhorn International Raceway",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In the rusted spectator stand overlooking the track, on the ledge along the metal wall, beside a glass pipe and some cans."
     },
     {
       "id": "cd-15-06",
@@ -10228,6 +10230,7 @@
     },
     {
       "id": "cd-16-11",
+      "imageURL": "https://leonidalog.app/images/cards/cd-16-11.jpg",
       "title": "Disastrous Duo - Maroon",
       "category": "cards",
       "subgroup": "The Legends of Ratface",
@@ -10236,7 +10239,7 @@
       "ny": 0.482,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "One of the 36 cards in The Legends of Ratface set. Follow the map pin."
+      "guide": "One of the 36 cards in The Legends of Ratface set. On the sand: on the ground between the brown sofa and the blue crate at its left end, by the magazines."
     },
     {
       "id": "cd-16-12",
@@ -10846,6 +10849,7 @@
     },
     {
       "id": "cd-17-22",
+      "imageURL": "https://leonidalog.app/images/cards/cd-17-22.jpg",
       "title": "Right Wing - Blue",
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
@@ -10854,7 +10858,7 @@
       "ny": 0.4556,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
+      "guide": "One of the 36 cards in the Right Wing: America's Hero set. On the stone terrace at the top of the spiral stairs: on the floor in the corner of the balustrade, by the bottles and the magazine."
     },
     {
       "id": "cd-17-23",
@@ -11216,6 +11220,7 @@
     },
     {
       "id": "cd-18-15",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-15.jpg",
       "title": "Fornicator - Pink",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
@@ -11224,7 +11229,7 @@
       "ny": 0.4196,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. In front of the stained sofa on the sand by the road: on the ground by the garden gnome and the magazines."
     },
     {
       "id": "cd-18-16",
@@ -20916,13 +20921,14 @@
     },
     {
       "id": "sj-018",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-018.jpg",
       "title": "Gellhorn International Raceway",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
       "spoiler": true,
       "nx": 0.3547,
       "ny": 0.465,
-      "guide": "Gellhorn International Raceway.",
+      "guide": "Gellhorn International Raceway: the dirt mound by the fence beside the track, riding towards the #STAYWOKE billboard.",
       "region": "Kelly County",
       "area": "Gellhorn"
     },
@@ -21367,6 +21373,7 @@
     },
     {
       "id": "sj-gellhorn-campsite",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-gellhorn-campsite.jpg",
       "title": "Gellhorn Campsite",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -21374,10 +21381,12 @@
       "region": "Kelly County",
       "area": "Gellhorn",
       "nx": 0.3888,
-      "ny": 0.3799
+      "ny": 0.3799,
+      "guide": "The tall wooden ramp on the open grass by the campsite, between the tents and the pickup truck, heading north-west."
     },
     {
       "id": "sj-gellhorn-hilltop",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-gellhorn-hilltop.jpg",
       "title": "Gellhorn Hilltop",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -21385,7 +21394,8 @@
       "region": "Kelly County",
       "area": "Gellhorn",
       "nx": 0.3722,
-      "ny": 0.3775
+      "ny": 0.3775,
+      "guide": "The steep gravel track up to the hilltop, heading west: take off over the crest."
     },
     {
       "id": "sj-county-route-62-roadworks",
@@ -22228,6 +22238,7 @@
     },
     {
       "id": "sj-gellhorn-pylons",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-gellhorn-pylons.jpg",
       "title": "Gellhorn Pylons",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -22235,7 +22246,8 @@
       "region": "Kelly County",
       "area": "South Kelly County",
       "nx": 0.3635,
-      "ny": 0.4684
+      "ny": 0.4684,
+      "guide": "The dirt mound below the power pylon, with the #STAYWOKE billboard in the distance behind it."
     },
     {
       "id": "bx-001",
@@ -61576,6 +61588,7 @@
     },
     {
       "id": "ee-01",
+      "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-ufo.jpg",
       "title": "Easter egg 1",
       "category": "easter-eggs",
       "spoiler": true,
@@ -61584,7 +61597,25 @@
       "revealedGuide": "Go alone to the road north-west of the Starlet Motel in Kelly County after 2 AM and look for a car with flashing lights at the roadside. Follow the path into the woods towards a blue light, agree to help the woman the UFO drops off and walk her back to her car. The UFO then takes you and you wake up three days later. It earns The Truth Is Out There. The car doesn't always spawn: drive away and come back if it isn't there.",
       "guideLinks": {
         "The Truth Is Out There": "tr-50"
-      }
+      },
+      "gallery": [
+        {
+          "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-ufo.jpg",
+          "caption": "The UFO lets the woman down in its beam, in the woods past the car."
+        },
+        {
+          "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-car.jpg",
+          "caption": "What to look for: a red car with its doors open and a handbag on the ground."
+        },
+        {
+          "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-trail.jpg",
+          "caption": "Follow the trail of clothes into the woods."
+        },
+        {
+          "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-beam.jpg",
+          "caption": "Walk her back to her car and the UFO takes you too."
+        }
+      ]
     },
     {
       "id": "ee-02",
