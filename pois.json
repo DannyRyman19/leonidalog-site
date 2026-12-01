@@ -1,5 +1,5 @@
 {
-  "version": 175,
+  "version": 176,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -37579,21 +37579,29 @@
     },
     {
       "id": "bd-01-whitetail-buck",
+      "revealedImageURL": "https://leonidalog.app/images/animals/whitetail-deer-v2.jpg",
       "title": "Whitetail buck",
       "category": "bret-decks",
       "subgroup": "Deck 1: Adrenal Glands and Venison",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-whitetail-deer"
+      ]
     },
     {
       "id": "bd-01-whitetail-doe",
+      "revealedImageURL": "https://leonidalog.app/images/animals/whitetail-deer-v2.jpg",
       "title": "Whitetail doe",
       "category": "bret-decks",
       "subgroup": "Deck 1: Adrenal Glands and Venison",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition."
+      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
+      "linkedMissions": [
+        "an-whitetail-deer"
+      ]
     },
     {
       "id": "bd-02-wild-white-tom",
