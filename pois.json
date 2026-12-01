@@ -1,5 +1,5 @@
 {
-  "version": 167,
+  "version": 168,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -1980,7 +1980,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Gone Fishing",
       "revealedGuide": "A smuggling run falls apart and Jason has to get Donnie away from the Kingfishers in Pelican Valley. Back home in the Keys, Lucia phones with news of her early release.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-002-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-002-v2.jpg",
+      "slot": 2
     },
     {
       "id": "ms-003",
@@ -1992,7 +1993,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Gear Up",
       "revealedGuide": "Jason goes to Ammu-Nation for a long gun.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-003-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-003-v2.jpg",
+      "slot": 3
     },
     {
       "id": "ms-004",
@@ -2007,7 +2009,8 @@
       "revealedImageURL": "https://leonidalog.app/images/missions/ms-004-v2.jpg",
       "guideLinks": {
         "Ganado": "vh-70-vapid-ganado"
-      }
+      },
+      "slot": 4
     },
     {
       "id": "ms-005",
@@ -2019,7 +2022,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Lab Fees",
       "revealedGuide": "Collecting rent for Brian at a gift shop that fronts for an acid lab, Jason leaves with product when there's no cash.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-005-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-005-v2.jpg",
+      "slot": 5
     },
     {
       "id": "ms-006",
@@ -2031,7 +2035,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Unwanted Attention",
       "revealedGuide": "Jason and Cal go to Hamlet after money Brian is owed. It's in the trunk of a car in the police impound, so Jason takes the car, resprays it and delivers it to Brian's storage.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-006-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-006-v2.jpg",
+      "slot": 6
     },
     {
       "id": "ms-007",
@@ -2043,7 +2048,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Pipework",
       "revealedGuide": "Collecting rent from Mandy, one of Brian's tenants, Jason ends up doing some repairs around her place.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-007-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-007-v2.jpg",
+      "slot": 7
     },
     {
       "id": "ms-008",
@@ -2055,7 +2061,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Hey Arnold!",
       "revealedGuide": "After the trouble with the Kingfishers, Brian's broker Arnold stops answering. Jason and Cal track him down and it turns into a confrontation.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-008-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-008-v2.jpg",
+      "slot": 8
     },
     {
       "id": "ms-009",
@@ -2067,7 +2074,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Island Dreams",
       "revealedGuide": "Jason takes a bachelor party diving on a wreck as cover for Kenton's treasure hunt. The dive goes wrong, but he finds treasure and agrees to work with Kenton. Jason comes away with scuba gear, the metal detector and a harpoon gun for sharks, and Kenton calls soon after to start his treasure dives.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-009-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-009-v2.jpg",
+      "slot": 9
     },
     {
       "id": "ms-010",
@@ -2079,7 +2087,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Feng Shui",
       "revealedGuide": "Jason and Cal move the furniture around to get the house ready for Lucia, on what may be Jason's last night single.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-010-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-010-v2.jpg",
+      "slot": 10
     },
     {
       "id": "ms-011",
@@ -2091,7 +2100,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Coming Home",
       "revealedGuide": "Lucia is released and Jason takes her to the Rusty Anchor to celebrate. Her old cellmate Kat turns up with her wealthy boyfriend Mattia, and a fight cuts the night short.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-011-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-011-v2.jpg",
+      "slot": 11
     },
     {
       "id": "ms-012",
@@ -2103,7 +2113,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Buck Me",
       "revealedGuide": "Jason and Lucia try to open a joint bank account, get turned down, and settle for the BuckMe app.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-012-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-012-v2.jpg",
+      "slot": 12
     },
     {
       "id": "ms-013",
@@ -2115,7 +2126,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Clean Up After Donnie",
       "revealedGuide": "Jason goes into the Grassrivers for a package Donnie dropped while drunk.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-013-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-013-v2.jpg",
+      "slot": 13
     },
     {
       "id": "ms-014",
@@ -2127,7 +2139,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Down to Earth",
       "revealedGuide": "Jason takes Lucia along on a smuggling flight in Brian's seaplane and they run into trouble with Brian's new suppliers. Lucia has missed calls from her P.O., and they only just make it home in time.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-014-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-014-v2.jpg",
+      "slot": 14
     },
     {
       "id": "ms-015",
@@ -2139,7 +2152,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Clear Skies",
       "revealedGuide": "After guiding a smuggling plane in under the radar, Donnie talks Jason into a detour to sell stolen product to a biker gang. It goes badly, and Jason gets them out alive.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-015-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-015-v2.jpg",
+      "slot": 15
     },
     {
       "id": "ms-016",
@@ -2151,7 +2165,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Day Release",
       "revealedGuide": "Mattia has Lucia's ankle tag taken off and takes the pair out on a yacht and to a club in Vice City. The next morning he offers them a well-paid job fetching a bag from a locker, and Jason isn't convinced.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-016-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-016-v2.jpg",
+      "slot": 16
     },
     {
       "id": "ms-017",
@@ -2163,7 +2178,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Swamped",
       "revealedGuide": "Jason goes with Brian and Lori to settle Donnie's trouble with the Kingfishers, and it's a setup. Jason finds Donnie dead, Lori is taken, and a chase across the Grassrivers gets her back. Brian says he's done with smuggling.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-017-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-017-v2.jpg",
+      "slot": 17
     },
     {
       "id": "ms-018",
@@ -2175,7 +2191,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Don Gone",
       "revealedGuide": "Brian asks Jason to go to Donnie's trailer and make it look as though he left town.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-018-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-018-v2.jpg",
+      "slot": 18
     },
     {
       "id": "ms-019",
@@ -2187,7 +2204,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Recalibration",
       "revealedGuide": "Cal is taking Donnie's death hard, so Jason and Lucia take him fishing and say their goodbyes.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-019-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-019-v2.jpg",
+      "slot": 19
     },
     {
       "id": "ms-020",
@@ -2199,7 +2217,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Tourist Trap",
       "revealedGuide": "The locker job is on. Jason and Lucia collect the bag in disguise and are arrested, then dirty cops attack and Jason is badly hurt. They get away with the bag and Cal drives Jason to hospital.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-020-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-020-v2.jpg",
+      "slot": 20
     },
     {
       "id": "ms-021",
@@ -2211,7 +2230,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Home Sweet Home",
       "revealedGuide": "With Jason heading to hospital, Lucia goes home for his stash and is attacked by masked men after the bag. She gets away, and the house burns down.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-021-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-021-v2.jpg",
+      "slot": 21
     },
     {
       "id": "ms-022",
@@ -2223,7 +2243,8 @@
       "guide": "A main story mission in chapter 1.",
       "revealedTitle": "Discharge Time",
       "revealedGuide": "Lucia reaches Jason at the hospital in Vice City, where the dirty cops and the masked men are waiting. They fight their way out and run west to Kelly County.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-022-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-022-v2.jpg",
+      "slot": 22
     },
     {
       "id": "ms-023",
@@ -2235,7 +2256,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "What's in the Bag?",
       "revealedGuide": "Jason comes round in a Port Gellhorn motel. The dirty cop from the Visitor Center is on the news blaming them, and the bag turns out to hold an old statue and a hard drive.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-023-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-023-v2.jpg",
+      "slot": 1
     },
     {
       "id": "ms-024",
@@ -2247,7 +2269,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Ambulance Chaser",
       "revealedGuide": "Lucia goes to dump the ambulance she escaped in and walks in on a gang trying to steal it.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-024-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-024-v2.jpg",
+      "slot": 2
     },
     {
       "id": "ms-025",
@@ -2259,7 +2282,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Just Moved In",
       "revealedGuide": "With Jason laid up, Lucia fetches supplies from a gas station near the motel.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-025-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-025-v2.jpg",
+      "slot": 3
     },
     {
       "id": "ms-026",
@@ -2271,7 +2295,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Girls' Trip",
       "revealedGuide": "Jason needs painkillers. Lucia meets Vicki, a dancer who shows her around Port Gellhorn and introduces her to Dunk, a local dealer who says he can help.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-026-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-026-v2.jpg",
+      "slot": 4
     },
     {
       "id": "ms-027",
@@ -2283,7 +2308,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Moses",
       "revealedGuide": "Lucia meets the mechanic Moses Watkins, who hands her a slim jim and offers to fence any untracked cars she brings him.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-027-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-027-v2.jpg",
+      "slot": 5
     },
     {
       "id": "ms-028",
@@ -2298,7 +2324,8 @@
       "revealedImageURL": "https://leonidalog.app/images/missions/ms-028-v2.jpg",
       "guideLinks": {
         "Canis Crawler": "vh-82-canis-crawler"
-      }
+      },
+      "slot": 6
     },
     {
       "id": "ms-029",
@@ -2310,7 +2337,8 @@
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Slam Dunk",
       "revealedGuide": "Dunk and Lucia kidnap a crooked local doctor to get Jason proper painkillers. His meeting with the Kolts turns into a fight and the doctor is killed, but Jason gets his pills and Dunk becomes a contact for selling narcotics.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-029-v2.jpg"
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-029-v2.jpg",
+      "slot": 7
     },
     {
       "id": "ms-030",
@@ -2321,7 +2349,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Breakfast Run",
-      "revealedGuide": "Chapter 2 story mission."
+      "revealedGuide": "Chapter 2 story mission.",
+      "slot": 8
     },
     {
       "id": "ms-031",
@@ -2332,7 +2361,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Coffee Break",
-      "revealedGuide": "Chapter 2 story mission."
+      "revealedGuide": "Chapter 2 story mission.",
+      "slot": 9
     },
     {
       "id": "ms-032",
@@ -2343,7 +2373,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 2.",
       "revealedTitle": "Afternoon Delight",
-      "revealedGuide": "Chapter 2 story mission. The safe in Frankie's back office at Delights in Port Gellhorn opens with 2008."
+      "revealedGuide": "Chapter 2 story mission. The safe in Frankie's back office at Delights in Port Gellhorn opens with 2008.",
+      "slot": 10
     },
     {
       "id": "ms-033",
@@ -2474,8 +2505,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Car Service",
       "revealedGuide": "Raul's next test: Lucia steals a car from a gang chop shop in Salton and delivers it to Randy Kozlov, a high-end car fence in Balsero, who says he'll have work for them.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-042-v2.jpg",
-      "slot": 10
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-042-v2.jpg"
     },
     {
       "id": "ms-043",
@@ -2487,8 +2517,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Top Billing",
       "revealedGuide": "Dre'Quan's artists, the Real Dimez, headline the Jack of Hearts until rival rapper DWNPLY hijacks the set. Jason and Lucia help find Roxy at a house party.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-043-v2.jpg",
-      "slot": 11
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-043-v2.jpg"
     },
     {
       "id": "ms-044",
@@ -2500,8 +2529,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Boobie Time",
       "revealedGuide": "Jason drives Boobie round town collecting payments and meets Yasmani, a Little Cuba businessman who buys stolen goods.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-044-v2.jpg",
-      "slot": 12
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-044-v2.jpg"
     },
     {
       "id": "ms-045",
@@ -2513,8 +2541,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "First Impressions",
       "revealedGuide": "Jason and Lucia finally meet Raul, fresh from a bank robbery, and keep the cops busy as his decoy before he pays them. On Waxman Island, the garage wall panel code is 2404.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-045-v2.jpg",
-      "slot": 13
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-045-v2.jpg"
     },
     {
       "id": "ms-046",
@@ -2526,8 +2553,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Caught Slipping",
       "revealedGuide": "Back at the apartment, Jason and Lucia chase down burglars, and then move the bag from the Visitor Center into a storage unit.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-046-v2.jpg",
-      "slot": 14
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-046-v2.jpg"
     },
     {
       "id": "ms-047",
@@ -2539,8 +2565,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Crosstown Traffic",
       "revealedGuide": "Raul wants a Guardia Brothers shipment from a convoy of boats on the Vice River. Lucia leans on a gang member, and they take the boat and get it back to Raul.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-047-v2.jpg",
-      "slot": 15
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-047-v2.jpg"
     },
     {
       "id": "ms-048",
@@ -2552,8 +2577,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Credit Check",
       "revealedGuide": "Raul shows Jason and Lucia his Stockyard base and his crew (Felipe, Karim and Andrea), and sets them robbing small banks for practice.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-048-v2.jpg",
-      "slot": 16
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-048-v2.jpg"
     },
     {
       "id": "ms-049",
@@ -2565,8 +2589,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Steal the Zorrusso for Randy",
       "revealedGuide": "Randy has a high-end car in Ocean Beach for Jason and Lucia to steal, then gives them a key cloner and his list of specialty cars.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-049-v2.jpg",
-      "slot": 17
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-049-v2.jpg"
     },
     {
       "id": "ms-050",
@@ -2578,8 +2601,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Sinfrontera National Bank",
       "revealedGuide": "Raul's big plan is Sinfrontera National Bank, where the La Polilla Negra cartel cleans its money. Jason and Lucia case it and are sent to find the bank's security expert, Nicole Park.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-050-v2.jpg",
-      "slot": 18
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-050-v2.jpg"
     },
     {
       "id": "ms-051",
@@ -2591,8 +2613,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Security Expert",
       "revealedGuide": "Jason and Lucia snatch Nicole Park from under her cartel bodyguards and bring her to Raul, who persuades her to join the crew.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-051-v2.jpg",
-      "slot": 19
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-051-v2.jpg"
     },
     {
       "id": "ms-052",
@@ -2604,8 +2625,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Ride or Die",
       "revealedGuide": "Dre'Quan's payback on DWNPLY: Jason poses as a fan to steal DWNPLY's car from the Eris store, then the two shake off his bodyguard Bush and Cash City, the gang he pays for protection.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-052-v2.jpg",
-      "slot": 20
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-052-v2.jpg"
     },
     {
       "id": "ms-053",
@@ -2617,8 +2637,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Company Property",
       "revealedGuide": "Brian repays Raul by bringing in a weapons shipment from his old smuggling contact, Pilot Pete. The unloading goes wrong when the IAA and the cops turn up, and everyone has to run.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-053-v2.jpg",
-      "slot": 21
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-053-v2.jpg"
     },
     {
       "id": "ms-054",
@@ -2630,8 +2649,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "The Missing Link",
       "revealedGuide": "Andrea sets up a meet with Monty, a La Polilla Negra enforcer, at a Watson Bay cockfight. After a fight, Jason and Lucia get him back to Vice City, where Raul's crew dangle him over a pool full of alligators for answers.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-054-v2.jpg",
-      "slot": 22
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-054-v2.jpg"
     },
     {
       "id": "ms-055",
@@ -2643,8 +2661,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Safe Word",
       "revealedGuide": "Nicole knows the Sinfrontera National Bank safe, but wants Lucia to practise first: Jason and Lucia steal a smaller one from a porn producer's mansion, rip it out with a truck and drag it across Vice City to Raul's base.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-055-v2.jpg",
-      "slot": 23
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-055-v2.jpg"
     },
     {
       "id": "ms-056",
@@ -2655,8 +2672,7 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Cooties",
-      "revealedGuide": "Chapter 3 story mission.",
-      "slot": 24
+      "revealedGuide": "Chapter 3 story mission."
     },
     {
       "id": "ms-057",
@@ -2668,8 +2684,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Bricked Up",
       "revealedGuide": "Boobie lets them stay if they work for him: they collect bricks of coke San4San owe him in Rockridge, get caught in a raid by Captain Méndez and his crooked cops, and decide it's time to leave Boobie's apartment.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-057-v2.jpg",
-      "slot": 25
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-057-v2.jpg"
     },
     {
       "id": "ms-058",
@@ -2681,8 +2696,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "Hidden Charges",
       "revealedGuide": "Karim needs a distraction for the bank job, so Jason and Lucia plant explosives on cell towers across Vice City to cut the banks' emergency lines. They also tell Raul about Tomás and the hard drive, and he agrees to help after the heist.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-058-v2.jpg",
-      "slot": 26
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-058-v2.jpg"
     },
     {
       "id": "ms-059",
@@ -2694,8 +2708,7 @@
       "guide": "A main story mission in chapter 3.",
       "revealedTitle": "The Cartel Heist",
       "revealedGuide": "Raul's crew hits Sinfrontera National Bank. Later, Raul calls with an advance on their cut and a suite at the Y Hotel.",
-      "revealedImageURL": "https://leonidalog.app/images/missions/ms-059-v2.jpg",
-      "slot": 27
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-059-v2.jpg"
     },
     {
       "id": "ms-060",
@@ -2745,7 +2758,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 4.",
       "revealedTitle": "Lawyer Up",
-      "revealedGuide": "Chapter 4 story mission."
+      "revealedGuide": "Chapter 4 story mission.",
+      "slot": 4
     },
     {
       "id": "ms-064",
@@ -2756,7 +2770,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 4.",
       "revealedTitle": "Party Hard",
-      "revealedGuide": "Chapter 4 story mission."
+      "revealedGuide": "Chapter 4 story mission.",
+      "slot": 5
     },
     {
       "id": "ms-065",
@@ -2767,7 +2782,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 4.",
       "revealedTitle": "Heavy Lifting",
-      "revealedGuide": "Chapter 4 story mission."
+      "revealedGuide": "Chapter 4 story mission.",
+      "slot": 6
     },
     {
       "id": "ms-066",
@@ -2778,7 +2794,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 4.",
       "revealedTitle": "Photo/Shoot",
-      "revealedGuide": "Chapter 4 story mission."
+      "revealedGuide": "Chapter 4 story mission.",
+      "slot": 7
     },
     {
       "id": "ms-067",
@@ -2987,7 +3004,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "Bird in the Hand",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 1
     },
     {
       "id": "ms-086",
@@ -2998,7 +3016,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "Taking Liberties",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 2
     },
     {
       "id": "ms-087",
@@ -3009,7 +3028,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "VC Baby",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 3
     },
     {
       "id": "ms-088",
@@ -3020,7 +3040,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "Doggie Bag",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 4
     },
     {
       "id": "ms-089",
@@ -3031,7 +3052,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "Operation Savage Glory",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 5
     },
     {
       "id": "ms-090",
@@ -3042,7 +3064,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "Protective Custody",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 6
     },
     {
       "id": "ms-091",
@@ -3053,7 +3076,8 @@
       "spoiler": true,
       "guide": "A main story mission in chapter 5.",
       "revealedTitle": "The End of the Road",
-      "revealedGuide": "Chapter 5 story mission."
+      "revealedGuide": "Chapter 5 story mission.",
+      "slot": 7
     },
     {
       "id": "sf-01",
@@ -3659,8 +3683,7 @@
         "Here, Kitty Kitty": "ms-041",
         "Kitty Litter labs": "category:labs"
       },
-      "revealedImageURL": "https://leonidalog.app/images/missions/sf-31-v2.jpg",
-      "slot": 9
+      "revealedImageURL": "https://leonidalog.app/images/missions/sf-31-v2.jpg"
     },
     {
       "id": "sf-32",
@@ -29541,7 +29564,7 @@
           "r": 0.0373
         }
       ],
-      "slot": 25
+      "slot": 24
     },
     {
       "id": "an-leonida-black-panther",
@@ -29559,7 +29582,7 @@
       "ny": 0.7309,
       "region": "Mariana County",
       "area": "Pelican Valley",
-      "slot": 24
+      "slot": 25
     },
     {
       "id": "an-leonida-cottonmouth",
@@ -31085,7 +31108,8 @@
       "nx": 0.4639,
       "ny": 0.3949,
       "region": "Kelly County",
-      "area": "Emerald Springs"
+      "area": "Emerald Springs",
+      "slot": 1
     },
     {
       "id": "an-atlantic-spadefish",
@@ -33383,7 +33407,8 @@
           "ny": 0.1611,
           "r": 0.0338
         }
-      ]
+      ],
+      "slot": 1
     },
     {
       "id": "an-gopher-tortoise",
@@ -33427,7 +33452,8 @@
           "ny": 0.5924,
           "r": 0.035
         }
-      ]
+      ],
+      "slot": 2
     },
     {
       "id": "an-green-tree-frog",
@@ -33461,7 +33487,8 @@
           "ny": 0.7653,
           "r": 0.0233
         }
-      ]
+      ],
+      "slot": 3
     },
     {
       "id": "an-green-sea-turtle",
@@ -33522,7 +33549,8 @@
           "ny": 0.4925,
           "r": 0.0315
         }
-      ]
+      ],
+      "slot": 5
     },
     {
       "id": "an-southern-toad",
@@ -33612,7 +33640,8 @@
           "ny": 0.7355,
           "r": 0.035
         }
-      ]
+      ],
+      "slot": 1
     },
     {
       "id": "an-american-barn-owl",
@@ -33656,7 +33685,8 @@
           "ny": 0.1435,
           "r": 0.0397
         }
-      ]
+      ],
+      "slot": 2
     },
     {
       "id": "an-american-crow",
@@ -34029,7 +34059,8 @@
           "ny": 0.5842,
           "r": 0.0268
         }
-      ]
+      ],
+      "slot": 14
     },
     {
       "id": "an-caspian-tern",
@@ -35534,7 +35565,8 @@
       "nx": 0.6881,
       "ny": 0.5034,
       "region": "Vice-Dale County",
-      "area": "Waxman Island"
+      "area": "Waxman Island",
+      "slot": 60
     },
     {
       "id": "an-atlantic-bluefin-tuna",
