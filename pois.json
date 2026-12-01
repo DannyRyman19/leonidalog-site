@@ -1,5 +1,5 @@
 {
-  "version": 178,
+  "version": 179,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -226,7 +226,7 @@
       "symbol": "bird.fill",
       "colorHex": "FF6FA8",
       "verb": "found",
-      "intro": "125 Cocaine Flamingos hidden around Leonida; 100% needs 100. Only the ones with a black and white beak count: shoot one to break it open. More are added as guides find them.",
+      "intro": "125 Cocaine Flamingos hidden around Leonida; 100% needs 100. Only the ones with a black and white beak count: shoot one to break it open.",
       "collectible": true
     },
     {
@@ -15119,7 +15119,7 @@
       "title": "Flamingo 32",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Port Gellhorn: on the small island just west of town, on top of a rubbish heap under a dumped fridge.",
+      "guide": "Port Gellhorn: on the small rubbish-dump island just west of town, off Draper Island, on top of a rubbish heap under a dumped fridge.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "nx": 0.2662,
@@ -15552,6 +15552,1089 @@
       "guide": "Avery Inn on the I-404 by Port Gellhorn: next to the payphone in front of the office.",
       "region": "Kelly County",
       "area": "Port Gellhorn"
+    },
+    {
+      "id": "fl-060",
+      "title": "Flamingo 60",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "South Vice Dale County: in the swamp west of the T.H. Power Station, at the north tip by a pair of small islands. Watch for gators.",
+      "region": "Vice-Dale County",
+      "area": "South Vice Dale County",
+      "areas": [
+        {
+          "nx": 0.5703,
+          "ny": 0.67,
+          "r": 0.0501
+        }
+      ]
+    },
+    {
+      "id": "fl-061",
+      "title": "Flamingo 61",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Hamlet: west of Hamlet Thrift, in front of the green house west of the police station.",
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
+    },
+    {
+      "id": "fl-062",
+      "title": "Flamingo 62",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Hamlet: west of Ramon's Groceries, at the south-east corner of the eastern L-shaped house.",
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
+    },
+    {
+      "id": "fl-063",
+      "title": "Flamingo 63",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Hamlet: in a rubbish-strewn yard where the BMX Stunt Run starts.",
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "nx": 0.5333,
+      "ny": 0.6813,
+      "areas": [
+        {
+          "nx": 0.5333,
+          "ny": 0.6813,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-064",
+      "title": "Flamingo 64",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Bluegrass: west of Phil's Ammu-Nation, inside a shipping container near the white gazebos.",
+      "region": "Vice-Dale County",
+      "area": "Bluegrass",
+      "areas": [
+        {
+          "nx": 0.5362,
+          "ny": 0.632,
+          "r": 0.0306
+        }
+      ]
+    },
+    {
+      "id": "fl-065",
+      "title": "Flamingo 65",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Peacock Bay: in the yard of the stone church north of the Peacock Estates island.",
+      "region": "Vice-Dale County",
+      "area": "Peacock Bay",
+      "areas": [
+        {
+          "nx": 0.6129,
+          "ny": 0.6318,
+          "r": 0.0283
+        }
+      ]
+    },
+    {
+      "id": "fl-066",
+      "title": "Flamingo 66",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Southside: north-west of Joyeria Empeños, in front of a house on the east side of the road.",
+      "region": "Vice-Dale County",
+      "area": "Southside",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
+      ]
+    },
+    {
+      "id": "fl-067",
+      "title": "Flamingo 67",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Southside: north of Reggie's Family Soul Food, in an empty corner lot.",
+      "region": "Vice-Dale County",
+      "area": "Southside",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
+      ]
+    },
+    {
+      "id": "fl-068",
+      "title": "Flamingo 68",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Southside: just north of the Kamar Devon Community Center.",
+      "region": "Vice-Dale County",
+      "area": "Southside",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
+      ]
+    },
+    {
+      "id": "fl-069",
+      "title": "Flamingo 69",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Peacock Bay: south-east of Los Bollos, in front of a house facing the Colossus scan.",
+      "region": "Vice-Dale County",
+      "area": "Peacock Bay",
+      "areas": [
+        {
+          "nx": 0.6129,
+          "ny": 0.6318,
+          "r": 0.0283
+        }
+      ]
+    },
+    {
+      "id": "fl-070",
+      "title": "Flamingo 70",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Catalan Key: in the aquarium grounds, on the north side of the flamingo pond by a green cart (1 of 2 there).",
+      "region": "Vice-Dale County",
+      "area": "Catalan Key",
+      "areas": [
+        {
+          "nx": 0.6564,
+          "ny": 0.6305,
+          "r": 0.0316
+        }
+      ]
+    },
+    {
+      "id": "fl-071",
+      "title": "Flamingo 71",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Catalan Key: same spot by the aquarium's flamingo pond (2 of 2 there).",
+      "region": "Vice-Dale County",
+      "area": "Catalan Key",
+      "areas": [
+        {
+          "nx": 0.6564,
+          "ny": 0.6305,
+          "r": 0.0316
+        }
+      ]
+    },
+    {
+      "id": "fl-072",
+      "title": "Flamingo 72",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Gloriana Key: on the beach in the bay south of the water treatment plant.",
+      "region": "Vice-Dale County",
+      "area": "Gloriana Key",
+      "areas": [
+        {
+          "nx": 0.7058,
+          "ny": 0.6069,
+          "r": 0.035
+        }
+      ]
+    },
+    {
+      "id": "fl-073",
+      "title": "Flamingo 73",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Tequesta: east of Fleeca, on the rock water feature in front of the square building.",
+      "region": "Vice-Dale County",
+      "area": "Tequesta",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
+      ]
+    },
+    {
+      "id": "fl-074",
+      "title": "Flamingo 74",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Salton: west of Marbles, in front of the yellow house.",
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
+    },
+    {
+      "id": "fl-075",
+      "title": "Flamingo 75",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Salton: east of Vice City Firearms, inside the angular building. Break open the back garage door.",
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "nx": 0.6126,
+      "ny": 0.5569,
+      "areas": [
+        {
+          "nx": 0.6126,
+          "ny": 0.5569,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-076",
+      "title": "Flamingo 76",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "West Vice-Dale County: west of the 24/7, at the corner of the green restroom block.",
+      "region": "Vice-Dale County",
+      "area": "West Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5173,
+          "ny": 0.5525,
+          "r": 0.06
+        }
+      ]
+    },
+    {
+      "id": "fl-077",
+      "title": "Flamingo 77",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "West Vice-Dale County: in the north-east corner of the building site north-east of Pay'n'Spray.",
+      "region": "Vice-Dale County",
+      "area": "West Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5173,
+          "ny": 0.5525,
+          "r": 0.06
+        }
+      ]
+    },
+    {
+      "id": "fl-078",
+      "title": "Flamingo 78",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Little Cuba: south-west of the Little Cuba Souvenir Store, in the front yard of a beige house.",
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
+        }
+      ]
+    },
+    {
+      "id": "fl-079",
+      "title": "Flamingo 79",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Downtown: south of Top Fun Drones, east of the orange tents.",
+      "region": "Vice-Dale County",
+      "area": "Downtown",
+      "areas": [
+        {
+          "nx": 0.643,
+          "ny": 0.5281,
+          "r": 0.0321
+        }
+      ]
+    },
+    {
+      "id": "fl-080",
+      "title": "Flamingo 80",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Balsero: at the flea market, south of the Cuban Food Counter by the electrical box on the south fence.",
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "nx": 0.5322,
+      "ny": 0.4965,
+      "areas": [
+        {
+          "nx": 0.5322,
+          "ny": 0.4965,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-081",
+      "title": "Flamingo 81",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Balsero: at the flea market, west of Crown Jewels on a path between the stalls.",
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "fl-082",
+      "title": "Flamingo 82",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Balsero: west of Crown Jewels, on a shelf in the corridor out to the outer wall.",
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "fl-083",
+      "title": "Flamingo 83",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Balsero: south of Zotico's bar at the flea market, by a concrete barrier next to the road.",
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "fl-084",
+      "title": "Flamingo 84",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Rockridge: west of Salon Belle, along the riverbank.",
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
+    },
+    {
+      "id": "fl-085",
+      "title": "Flamingo 85",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Rockridge: inside Dorado Pawn Shop, in the back corridor.",
+      "region": "Vice-Dale County",
+      "area": "Rockridge",
+      "nx": 0.6104,
+      "ny": 0.493,
+      "areas": [
+        {
+          "nx": 0.6104,
+          "ny": 0.493,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-086",
+      "title": "Flamingo 86",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Bayside: on the 5th floor of the Sumerian Hotel, south of the giant chessboard.",
+      "region": "Vice-Dale County",
+      "area": "Bayside",
+      "areas": [
+        {
+          "nx": 0.6638,
+          "ny": 0.4561,
+          "r": 0.0274
+        }
+      ]
+    },
+    {
+      "id": "fl-087",
+      "title": "Flamingo 87",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Crosstown: east of Cross My Heart Tattoos, in the empty lot behind the building.",
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "nx": 0.6347,
+      "ny": 0.479,
+      "areas": [
+        {
+          "nx": 0.6347,
+          "ny": 0.479,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-088",
+      "title": "Flamingo 88",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Crosstown: south-east of Jack of Hearts, in an empty corner lot by a For Sale sign.",
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
+    },
+    {
+      "id": "fl-089",
+      "title": "Flamingo 89",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "La Perle: south-east of Aunt Zola's Soul Food, in a front yard full of lawn ornaments.",
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
+    },
+    {
+      "id": "fl-090",
+      "title": "Flamingo 90",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Balsero: west of Drip Drops, on the wooden walkway under the Balsero–La Perle bridge.",
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "fl-091",
+      "title": "Flamingo 91",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "La Perle: north-east of Zak's Liquor, along the north wall of the warehouse yard.",
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
+    },
+    {
+      "id": "fl-092",
+      "title": "Flamingo 92",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Decor District: south-west of Nola, on a grassy rooftop. Take the escalator and stairwell east of the store.",
+      "region": "Vice-Dale County",
+      "area": "Decor District",
+      "nx": 0.6562,
+      "ny": 0.4192,
+      "areas": [
+        {
+          "nx": 0.6562,
+          "ny": 0.4192,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-093",
+      "title": "Flamingo 93",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ocean Beach: east of LTD Gas, at the south-west corner of the narrow apartment block.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
+    },
+    {
+      "id": "fl-094",
+      "title": "Flamingo 94",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ocean Beach: west of Callus, on a balcony reached by the stairs on the east side.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
+    },
+    {
+      "id": "fl-095",
+      "title": "Flamingo 95",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ocean Beach: south of WHS, in front of a house that backs onto the park.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
+    },
+    {
+      "id": "fl-096",
+      "title": "Flamingo 96",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Vespucci Island: at the building site on the south end, on the rocks at the water's edge.",
+      "region": "Vice-Dale County",
+      "area": "Vespucci Island",
+      "areas": [
+        {
+          "nx": 0.6954,
+          "ny": 0.4654,
+          "r": 0.0131
+        }
+      ]
+    },
+    {
+      "id": "fl-097",
+      "title": "Flamingo 97",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Washington Island: south-east of Pay'n'Spray, behind a bush in front of a long building.",
+      "region": "Vice-Dale County",
+      "area": "Washington Island",
+      "areas": [
+        {
+          "nx": 0.7375,
+          "ny": 0.4166,
+          "r": 0.0117
+        }
+      ]
+    },
+    {
+      "id": "fl-098",
+      "title": "Flamingo 98",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Buckskin Swamp: north-east of Kowaachobee Cafe & Bar, in a wrecked campsite.",
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
+    },
+    {
+      "id": "fl-099",
+      "title": "Flamingo 99",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Buckskin Swamp: next to a fallen tree among some decorative flamingos.",
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "nx": 0.4741,
+      "ny": 0.4585,
+      "areas": [
+        {
+          "nx": 0.4741,
+          "ny": 0.4585,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-100",
+      "title": "Flamingo 100",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Port Gellhorn: at the north-east tip of town near Manifest Canyon, on muddy ground in the river.",
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "fl-101",
+      "title": "Flamingo 101",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: at the south end past the train yard, under the bridge on a concrete slab.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-102",
+      "title": "Flamingo 102",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: east of Top Fun Drones, at the corner of the blue house on the north side of the farm.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-103",
+      "title": "Flamingo 103",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: west of The Thirsty Wolf, inside the flag-covered building with shop stalls.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-104",
+      "title": "Flamingo 104",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: south-east of Captain Starling's Barber Shop, beside the house flying a Buddy Krever flag.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-105",
+      "title": "Flamingo 105",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: south of Biff's Gun Supply, in a front yard across from the building with the arched roof.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-106",
+      "title": "Flamingo 106",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Ambrosia: south-west of Biff's Gun Supply, in front of a green townhouse on the curving road.",
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "fl-107",
+      "title": "Flamingo 107",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Belville: south of Druthers State Bank, in a back yard next to a plastic pink flamingo.",
+      "region": "Leonard County",
+      "area": "Belville",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
+      ]
+    },
+    {
+      "id": "fl-108",
+      "title": "Flamingo 108",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Belville: north of Empowered Electronics, on the front lawn of a big house you can enter.",
+      "region": "Leonard County",
+      "area": "Belville",
+      "nx": 0.6046,
+      "ny": 0.3783,
+      "areas": [
+        {
+          "nx": 0.6046,
+          "ny": 0.3783,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-109",
+      "title": "Flamingo 109",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: at the south end, on a muddy patch in the river south of the houses.",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-110",
+      "title": "Flamingo 110",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: in the back yard of the house south-west of the covered-pool pond (1 of 2 there).",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-111",
+      "title": "Flamingo 111",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: same back yard south-west of the covered-pool pond (2 of 2 there).",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-112",
+      "title": "Flamingo 112",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: south-east of Alpha Sports, on the east side of the middle house in the top-right row.",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-113",
+      "title": "Flamingo 113",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: at the pink house just south of the open square house, against the back wall of the garage.",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-114",
+      "title": "Flamingo 114",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Waning Sands: same pink house, in the pink flowering bushes at the back.",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "fl-115",
+      "title": "Flamingo 115",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "North Leonard County: on a small round island in Lake Leonida, next to an upturned boat.",
+      "region": "Leonard County",
+      "area": "North Leonard County",
+      "areas": [
+        {
+          "nx": 0.5637,
+          "ny": 0.2497,
+          "r": 0.0321
+        }
+      ]
+    },
+    {
+      "id": "fl-116",
+      "title": "Flamingo 116",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Richard Barebone National Park: on the east shore near the shipwreck, on a rock just north of it.",
+      "region": "Leonard County",
+      "area": "Richard Barebone National Park",
+      "areas": [
+        {
+          "nx": 0.6576,
+          "ny": 0.241,
+          "r": 0.0244
+        }
+      ]
+    },
+    {
+      "id": "fl-117",
+      "title": "Flamingo 117",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Richard Barebone National Park: inside the shipwreck.",
+      "region": "Leonard County",
+      "area": "Richard Barebone National Park",
+      "areas": [
+        {
+          "nx": 0.6576,
+          "ny": 0.241,
+          "r": 0.0244
+        }
+      ]
+    },
+    {
+      "id": "fl-118",
+      "title": "Flamingo 118",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Little Hardin Island: south of the lighthouse at the north tip, in a small rocky hole by the water.",
+      "region": "Leonard County",
+      "area": "Little Hardin Island",
+      "areas": [
+        {
+          "nx": 0.6915,
+          "ny": 0.2322,
+          "r": 0.0241
+        }
+      ]
+    },
+    {
+      "id": "fl-119",
+      "title": "Flamingo 119",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Little Hardin Island: a little north of the rocky hole south of the lighthouse.",
+      "region": "Leonard County",
+      "area": "Little Hardin Island",
+      "areas": [
+        {
+          "nx": 0.6915,
+          "ny": 0.2322,
+          "r": 0.0241
+        }
+      ]
+    },
+    {
+      "id": "fl-120",
+      "title": "Flamingo 120",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Kalaga National Park: jump off the south side of the bridge and swim into the cave; it's in the north-east corner.",
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
+    },
+    {
+      "id": "fl-121",
+      "title": "Flamingo 121",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Grayson: just north-east of Ledford Motorcycle Workshop, in the front yard of the house.",
+      "region": "Lummox County",
+      "area": "Grayson",
+      "nx": 0.3945,
+      "ny": 0.1785,
+      "areas": [
+        {
+          "nx": 0.3945,
+          "ny": 0.1785,
+          "r": 0.008
+        }
+      ]
+    },
+    {
+      "id": "fl-122",
+      "title": "Flamingo 122",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Moreau: on the shore east of the ranger station, east of the Buck Creek Country Store gas station, mixed in with plastic flamingos.",
+      "region": "Lummox County",
+      "area": "Moreau",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
+        }
+      ]
+    },
+    {
+      "id": "fl-123",
+      "title": "Flamingo 123",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Saint Attaway Islands: just inside the cave on the west side of the southern island (1 of 2 there).",
+      "region": "Lummox County",
+      "area": "Saint Attaway Islands",
+      "areas": [
+        {
+          "nx": 0.5101,
+          "ny": 0.0988,
+          "r": 0.0167
+        }
+      ]
+    },
+    {
+      "id": "fl-124",
+      "title": "Flamingo 124",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Saint Attaway Islands: further into the same cave on the southern island; it can be hidden under plastic flamingos (2 of 2 there).",
+      "region": "Lummox County",
+      "area": "Saint Attaway Islands",
+      "areas": [
+        {
+          "nx": 0.5101,
+          "ny": 0.0988,
+          "r": 0.0167
+        }
+      ]
+    },
+    {
+      "id": "fl-125",
+      "title": "Flamingo 125",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Bonanza: north-west of town, on the rocks by the pier across from the robbery spot.",
+      "region": "Lummox County",
+      "area": "Bonanza",
+      "areas": [
+        {
+          "nx": 0.464,
+          "ny": 0.1098,
+          "r": 0.0243
+        }
+      ]
+    },
+    {
+      "id": "fl-126",
+      "title": "Flamingo 126",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Bonanza: on the west tip of the small island south-west of town, on the county border.",
+      "region": "Lummox County",
+      "area": "Bonanza"
     },
     {
       "id": "mz-01",
@@ -52442,6 +53525,33 @@
       ]
     },
     {
+      "id": "sv-272",
+      "title": "Maibatsu Seashell Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Downtown",
+      "guide": "Downtown: parked inside Wildland Zoo, near the main dining area and south of the flamingo enclosure.",
+      "areas": [
+        {
+          "nx": 0.643,
+          "ny": 0.5281,
+          "r": 0.0321
+        }
+      ]
+    },
+    {
+      "id": "sv-273",
+      "title": "Karin Bret's Rebel",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: reward for finishing Bret's last target deck. If you don't register it, it stays parked at his hunting shop in the north of Lummox County."
+    },
+    {
       "id": "sv-randy-01",
       "title": "Bravado Banshee",
       "category": "vehicle-requests-randy",
@@ -58623,7 +59733,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "Raul hands it to you during one of his story missions.",
       "stats": [
         {
           "label": "Category",
@@ -63011,8 +64121,8 @@
       },
       {
         "id": "mp-standouts",
-        "text": "Find all 275 standout vehicles",
-        "target": 275,
+        "text": "Find all 277 standout vehicles",
+        "target": 277,
         "link": {
           "type": "category",
           "category": "standout-vehicles"
