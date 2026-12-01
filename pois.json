@@ -1,5 +1,5 @@
 {
-  "version": 170,
+  "version": 171,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -2393,6 +2393,7 @@
     },
     {
       "id": "ms-030",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-030.jpg",
       "title": "Story mission 30",
       "category": "missions",
       "region": "Chapter 2",
@@ -2405,6 +2406,7 @@
     },
     {
       "id": "ms-031",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-031.jpg",
       "title": "Story mission 31",
       "category": "missions",
       "region": "Chapter 2",
@@ -2417,6 +2419,7 @@
     },
     {
       "id": "ms-032",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-032.jpg",
       "title": "Story mission 32",
       "category": "missions",
       "region": "Chapter 2",
@@ -2429,6 +2432,7 @@
     },
     {
       "id": "ms-033",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-033.jpg",
       "title": "Story mission 33",
       "category": "missions",
       "region": "Chapter 2",
@@ -2716,6 +2720,7 @@
     },
     {
       "id": "ms-056",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-056.jpg",
       "title": "Story mission 56",
       "category": "missions",
       "region": "Chapter 3",
@@ -2802,6 +2807,7 @@
     },
     {
       "id": "ms-063",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-063.jpg",
       "title": "Story mission 63",
       "category": "missions",
       "region": "Chapter 4",
@@ -2814,6 +2820,7 @@
     },
     {
       "id": "ms-064",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-064.jpg",
       "title": "Story mission 64",
       "category": "missions",
       "region": "Chapter 4",
@@ -2826,6 +2833,7 @@
     },
     {
       "id": "ms-065",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-065.jpg",
       "title": "Story mission 65",
       "category": "missions",
       "region": "Chapter 4",
@@ -2838,6 +2846,7 @@
     },
     {
       "id": "ms-066",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-066.jpg",
       "title": "Story mission 66",
       "category": "missions",
       "region": "Chapter 4",
@@ -2850,6 +2859,7 @@
     },
     {
       "id": "ms-067",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-067.jpg",
       "title": "Story mission 67",
       "category": "missions",
       "region": "Chapter 4",
@@ -2861,6 +2871,7 @@
     },
     {
       "id": "ms-068",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-068.jpg",
       "title": "Story mission 68",
       "category": "missions",
       "region": "Chapter 4",
@@ -2872,6 +2883,7 @@
     },
     {
       "id": "ms-069",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-069.jpg",
       "title": "Story mission 69",
       "category": "missions",
       "region": "Chapter 4",
@@ -2883,6 +2895,7 @@
     },
     {
       "id": "ms-070",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-070.jpg",
       "title": "Story mission 70",
       "category": "missions",
       "region": "Chapter 4",
@@ -2894,6 +2907,7 @@
     },
     {
       "id": "ms-071",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-071.jpg",
       "title": "Story mission 71",
       "category": "missions",
       "region": "Chapter 4",
@@ -2905,6 +2919,7 @@
     },
     {
       "id": "ms-072",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-072.jpg",
       "title": "Story mission 72",
       "category": "missions",
       "region": "Chapter 4",
@@ -2916,6 +2931,7 @@
     },
     {
       "id": "ms-073",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-073.jpg",
       "title": "Story mission 73",
       "category": "missions",
       "region": "Chapter 4",
@@ -2927,6 +2943,7 @@
     },
     {
       "id": "ms-074",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-074.jpg",
       "title": "Story mission 74",
       "category": "missions",
       "region": "Chapter 4",
@@ -2938,6 +2955,7 @@
     },
     {
       "id": "ms-075",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-075.jpg",
       "title": "Story mission 75",
       "category": "missions",
       "region": "Chapter 4",
@@ -2949,6 +2967,7 @@
     },
     {
       "id": "ms-076",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-076.jpg",
       "title": "Story mission 76",
       "category": "missions",
       "region": "Chapter 4",
@@ -2960,6 +2979,7 @@
     },
     {
       "id": "ms-077",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-077.jpg",
       "title": "Story mission 77",
       "category": "missions",
       "region": "Chapter 4",
@@ -2971,6 +2991,7 @@
     },
     {
       "id": "ms-078",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-078.jpg",
       "title": "Story mission 78",
       "category": "missions",
       "region": "Chapter 4",
@@ -2982,6 +3003,7 @@
     },
     {
       "id": "ms-079",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-079.jpg",
       "title": "Story mission 79",
       "category": "missions",
       "region": "Chapter 4",
@@ -2993,6 +3015,7 @@
     },
     {
       "id": "ms-080",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-080.jpg",
       "title": "Story mission 80",
       "category": "missions",
       "region": "Chapter 4",
@@ -3004,6 +3027,7 @@
     },
     {
       "id": "ms-081",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-081.jpg",
       "title": "Story mission 81",
       "category": "missions",
       "region": "Chapter 4",
@@ -3015,6 +3039,7 @@
     },
     {
       "id": "ms-082",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-082.jpg",
       "title": "Story mission 82",
       "category": "missions",
       "region": "Chapter 4",
@@ -3026,6 +3051,7 @@
     },
     {
       "id": "ms-083",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-083.jpg",
       "title": "Story mission 83",
       "category": "missions",
       "region": "Chapter 4",
@@ -3037,6 +3063,7 @@
     },
     {
       "id": "ms-084",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-084.jpg",
       "title": "Story mission 84",
       "category": "missions",
       "region": "Chapter 4",
@@ -3048,6 +3075,7 @@
     },
     {
       "id": "ms-085",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-085.jpg",
       "title": "Story mission 85",
       "category": "missions",
       "region": "Chapter 5",
@@ -3060,6 +3088,7 @@
     },
     {
       "id": "ms-086",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-086.jpg",
       "title": "Story mission 86",
       "category": "missions",
       "region": "Chapter 5",
@@ -3072,6 +3101,7 @@
     },
     {
       "id": "ms-087",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-087.jpg",
       "title": "Story mission 87",
       "category": "missions",
       "region": "Chapter 5",
@@ -3084,6 +3114,7 @@
     },
     {
       "id": "ms-088",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-088.jpg",
       "title": "Story mission 88",
       "category": "missions",
       "region": "Chapter 5",
@@ -3096,6 +3127,7 @@
     },
     {
       "id": "ms-089",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-089.jpg",
       "title": "Story mission 89",
       "category": "missions",
       "region": "Chapter 5",
@@ -3108,6 +3140,7 @@
     },
     {
       "id": "ms-090",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-090.jpg",
       "title": "Story mission 90",
       "category": "missions",
       "region": "Chapter 5",
@@ -3120,6 +3153,7 @@
     },
     {
       "id": "ms-091",
+      "revealedImageURL": "https://leonidalog.app/images/missions/ms-091.jpg",
       "title": "Story mission 91",
       "category": "missions",
       "region": "Chapter 5",
@@ -11487,12 +11521,13 @@
     },
     {
       "id": "md-05",
+      "imageURL": "https://leonidalog.app/images/meditation/md-04.jpg",
       "title": "Swamp (2 of 2)",
       "category": "meditation",
       "subgroup": "Kelly County",
       "spoiler": true,
-      "nx": 0.4783,
-      "ny": 0.4454,
+      "nx": 0.4798,
+      "ny": 0.4455,
       "guide": "On a wooden dock by a lookout tower in the middle of Buckskin Swamp. This spot has two meditations.",
       "region": "Kelly County",
       "area": "Buckskin Swamp"
@@ -11515,12 +11550,13 @@
     },
     {
       "id": "md-07",
+      "imageURL": "https://leonidalog.app/images/meditation/md-06.jpg",
       "title": "Worn Stone (2 of 2)",
       "category": "meditation",
       "subgroup": "Kelly County",
       "spoiler": true,
-      "nx": 0.4618,
-      "ny": 0.4333,
+      "nx": 0.4525,
+      "ny": 0.4285,
       "guide": "On the Emerald River bank at Camp Moonflower. This spot has two meditations.",
       "region": "Kelly County",
       "area": "Emerald Springs",
@@ -11543,6 +11579,7 @@
     },
     {
       "id": "md-09",
+      "imageURL": "https://leonidalog.app/images/meditation/md-08.jpg",
       "title": "Red Rocks (2 of 2)",
       "category": "meditation",
       "subgroup": "Kelly County",
@@ -11568,6 +11605,7 @@
     },
     {
       "id": "md-11",
+      "imageURL": "https://leonidalog.app/images/meditation/md-10.jpg",
       "title": "Water Wheel (2 of 2)",
       "category": "meditation",
       "subgroup": "Lummox County",
@@ -11593,6 +11631,7 @@
     },
     {
       "id": "md-13",
+      "imageURL": "https://leonidalog.app/images/meditation/md-12.jpg",
       "title": "Jutting Cliff (2 of 2)",
       "category": "meditation",
       "subgroup": "Lummox County",
@@ -11642,6 +11681,7 @@
     },
     {
       "id": "md-17",
+      "imageURL": "https://leonidalog.app/images/meditation/md-16.jpg",
       "title": "Seaside (2 of 2)",
       "category": "meditation",
       "subgroup": "Leonard County",
@@ -29478,6 +29518,7 @@
     },
     {
       "id": "an-blue-axanthic-iguana",
+      "imageURL": "https://leonidalog.app/images/animals/blue-axanthic-iguana.jpg",
       "title": "Blue Axanthic Iguana",
       "category": "animals",
       "subgroup": "Hunting",
@@ -29810,6 +29851,7 @@
     },
     {
       "id": "an-eastern-spotted-skunk",
+      "imageURL": "https://leonidalog.app/images/animals/eastern-spotted-skunk.jpg",
       "title": "Eastern Spotted Skunk",
       "category": "animals",
       "subgroup": "Hunting",
@@ -29902,6 +29944,7 @@
     },
     {
       "id": "an-gray-fox",
+      "imageURL": "https://leonidalog.app/images/animals/gray-fox.jpg",
       "title": "Gray Fox",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30029,6 +30072,7 @@
     },
     {
       "id": "an-leonida-bobcat",
+      "imageURL": "https://leonidalog.app/images/animals/leonida-bobcat.jpg",
       "title": "Leonida Bobcat",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30189,6 +30233,7 @@
     },
     {
       "id": "an-leonida-panther",
+      "imageURL": "https://leonidalog.app/images/animals/leonida-panther.jpg",
       "title": "Leonida Panther",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30403,6 +30448,7 @@
     },
     {
       "id": "an-mosaic-mottled-duck",
+      "imageURL": "https://leonidalog.app/images/animals/mosaic-mottled-duck.jpg",
       "title": "Mosaic Mottled Duck",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30477,6 +30523,7 @@
     },
     {
       "id": "an-nile-monitor",
+      "imageURL": "https://leonidalog.app/images/animals/nile-monitor.jpg",
       "title": "Nile Monitor",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30626,6 +30673,7 @@
     },
     {
       "id": "an-northern-albino-raccoon",
+      "imageURL": "https://leonidalog.app/images/animals/northern-albino-raccoon.jpg",
       "title": "Northern Albino Raccoon",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30799,6 +30847,7 @@
     },
     {
       "id": "an-northern-silver-coyote",
+      "imageURL": "https://leonidalog.app/images/animals/northern-silver-coyote.jpg",
       "title": "Northern Silver Coyote",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30877,6 +30926,7 @@
     },
     {
       "id": "an-piebald-whitetail-buck",
+      "imageURL": "https://leonidalog.app/images/animals/piebald-whitetail-buck.jpg",
       "title": "Piebald Whitetail Buck",
       "category": "animals",
       "subgroup": "Hunting",
@@ -30965,6 +31015,7 @@
     },
     {
       "id": "an-snapping-turtle",
+      "imageURL": "https://leonidalog.app/images/animals/snapping-turtle.jpg",
       "title": "Snapping Turtle",
       "category": "animals",
       "subgroup": "Hunting",
@@ -31058,6 +31109,7 @@
     },
     {
       "id": "an-soot-spotted-cottontail-rabbit",
+      "imageURL": "https://leonidalog.app/images/animals/soot-spotted-cottontail-rabbit.jpg",
       "title": "Soot-Spotted Cottontail Rabbit",
       "category": "animals",
       "subgroup": "Hunting",
@@ -31183,6 +31235,7 @@
     },
     {
       "id": "an-super-red-iguana",
+      "imageURL": "https://leonidalog.app/images/animals/super-red-iguana.jpg",
       "title": "Super Red Iguana",
       "category": "animals",
       "subgroup": "Hunting",
@@ -31489,6 +31542,7 @@
     },
     {
       "id": "an-unique-buck",
+      "imageURL": "https://leonidalog.app/images/animals/unique-buck.jpg",
       "title": "Unique Buck",
       "category": "animals",
       "subgroup": "Hunting",
@@ -31586,6 +31640,7 @@
     },
     {
       "id": "an-american-eel",
+      "imageURL": "https://leonidalog.app/images/animals/american-eel.jpg",
       "title": "American Eel",
       "category": "animals",
       "subgroup": "Fishing",
@@ -31768,6 +31823,7 @@
     },
     {
       "id": "an-bluegill",
+      "imageURL": "https://leonidalog.app/images/animals/bluegill.jpg",
       "title": "Bluegill",
       "category": "animals",
       "subgroup": "Fishing",
@@ -31838,6 +31894,7 @@
     },
     {
       "id": "an-channel-catfish",
+      "imageURL": "https://leonidalog.app/images/animals/channel-catfish.jpg",
       "title": "Channel Catfish",
       "category": "animals",
       "subgroup": "Fishing",
@@ -31963,6 +32020,7 @@
     },
     {
       "id": "an-greater-amberjack",
+      "imageURL": "https://leonidalog.app/images/animals/greater-amberjack.jpg",
       "title": "Greater Amberjack",
       "category": "animals",
       "subgroup": "Fishing",
@@ -32279,6 +32337,7 @@
     },
     {
       "id": "an-redbreast-sunfish",
+      "imageURL": "https://leonidalog.app/images/animals/redbreast-sunfish.jpg",
       "title": "Redbreast Sunfish",
       "category": "animals",
       "subgroup": "Fishing",
@@ -32323,6 +32382,7 @@
     },
     {
       "id": "an-rock-sea-bass",
+      "imageURL": "https://leonidalog.app/images/animals/rock-sea-bass.jpg",
       "title": "Rock Sea Bass",
       "category": "animals",
       "subgroup": "Fishing",
@@ -32462,6 +32522,7 @@
     },
     {
       "id": "an-striped-bass",
+      "imageURL": "https://leonidalog.app/images/animals/striped-bass.jpg",
       "title": "Striped Bass",
       "category": "animals",
       "subgroup": "Fishing",
@@ -32612,6 +32673,7 @@
     },
     {
       "id": "an-american-quarter-horse",
+      "imageURL": "https://leonidalog.app/images/animals/american-quarter-horse.jpg",
       "title": "American Quarter Horse",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32657,6 +32719,7 @@
     },
     {
       "id": "an-bengal-tiger",
+      "imageURL": "https://leonidalog.app/images/animals/bengal-tiger.jpg",
       "title": "Bengal Tiger",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32744,6 +32807,7 @@
     },
     {
       "id": "an-chimpanzee",
+      "imageURL": "https://leonidalog.app/images/animals/chimpanzee.jpg",
       "title": "Chimpanzee",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32762,6 +32826,7 @@
     },
     {
       "id": "an-gulf-coast-sheep",
+      "imageURL": "https://leonidalog.app/images/animals/gulf-coast-sheep.jpg",
       "title": "Gulf Coast Sheep",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32880,6 +32945,7 @@
     },
     {
       "id": "an-leonida-manatee",
+      "imageURL": "https://leonidalog.app/images/animals/leonida-manatee.jpg",
       "title": "Leonida Manatee",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32920,6 +32986,7 @@
     },
     {
       "id": "an-orca",
+      "imageURL": "https://leonidalog.app/images/animals/orca.jpg",
       "title": "Orca",
       "category": "animals",
       "subgroup": "Mammals",
@@ -32938,6 +33005,7 @@
     },
     {
       "id": "an-american-yorkshire-pig",
+      "imageURL": "https://leonidalog.app/images/animals/american-yorkshire-pig.jpg",
       "title": "American Yorkshire Pig",
       "category": "animals",
       "subgroup": "Mammals",
@@ -33013,6 +33081,7 @@
     },
     {
       "id": "an-white-headed-capuchin",
+      "imageURL": "https://leonidalog.app/images/animals/white-headed-capuchin.jpg",
       "title": "White-Headed Capuchin",
       "category": "animals",
       "subgroup": "Mammals",
@@ -33041,6 +33110,7 @@
     },
     {
       "id": "an-american-shorthair",
+      "imageURL": "https://leonidalog.app/images/animals/american-shorthair.jpg",
       "title": "American Shorthair",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33101,6 +33171,7 @@
     },
     {
       "id": "an-bengal",
+      "imageURL": "https://leonidalog.app/images/animals/bengal.jpg",
       "title": "Bengal",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33120,6 +33191,7 @@
     },
     {
       "id": "an-blotched-tabby",
+      "imageURL": "https://leonidalog.app/images/animals/blotched-tabby.jpg",
       "title": "Blotched Tabby",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33139,6 +33211,7 @@
     },
     {
       "id": "an-bombay",
+      "imageURL": "https://leonidalog.app/images/animals/bombay.jpg",
       "title": "Bombay",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33157,6 +33230,7 @@
     },
     {
       "id": "an-bullworth-longhair",
+      "imageURL": "https://leonidalog.app/images/animals/bullworth-longhair.jpg",
       "title": "Bullworth Longhair",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33196,6 +33270,7 @@
     },
     {
       "id": "an-chocolate-longhair",
+      "imageURL": "https://leonidalog.app/images/animals/chocolate-longhair.jpg",
       "title": "Chocolate Longhair",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33274,6 +33349,7 @@
     },
     {
       "id": "an-mackerel-tabby",
+      "imageURL": "https://leonidalog.app/images/animals/mackerel-tabby.jpg",
       "title": "Mackerel Tabby",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33293,6 +33369,7 @@
     },
     {
       "id": "an-persian",
+      "imageURL": "https://leonidalog.app/images/animals/persian.jpg",
       "title": "Persian",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33350,6 +33427,7 @@
     },
     {
       "id": "an-russian-blue",
+      "imageURL": "https://leonidalog.app/images/animals/russian-blue.jpg",
       "title": "Russian Blue",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33479,6 +33557,7 @@
     },
     {
       "id": "an-belgian-malinois",
+      "imageURL": "https://leonidalog.app/images/animals/belgian-malinois.jpg",
       "title": "Belgian Malinois",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33497,6 +33576,7 @@
     },
     {
       "id": "an-border-collie",
+      "imageURL": "https://leonidalog.app/images/animals/border-collie.jpg",
       "title": "Border Collie",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33515,6 +33595,7 @@
     },
     {
       "id": "an-boxer",
+      "imageURL": "https://leonidalog.app/images/animals/boxer.jpg",
       "title": "Boxer",
       "category": "animals",
       "subgroup": "Cats & dogs",
@@ -33868,6 +33949,7 @@
     },
     {
       "id": "an-american-bullfrog",
+      "imageURL": "https://leonidalog.app/images/animals/american-bullfrog.jpg",
       "title": "American Bullfrog",
       "category": "animals",
       "subgroup": "Reptiles & amphibians",
@@ -33903,6 +33985,7 @@
     },
     {
       "id": "an-gopher-tortoise",
+      "imageURL": "https://leonidalog.app/images/animals/gopher-tortoise.jpg",
       "title": "Gopher Tortoise",
       "category": "animals",
       "subgroup": "Reptiles & amphibians",
@@ -33948,6 +34031,7 @@
     },
     {
       "id": "an-green-tree-frog",
+      "imageURL": "https://leonidalog.app/images/animals/green-tree-frog.jpg",
       "title": "Green Tree Frog",
       "category": "animals",
       "subgroup": "Reptiles & amphibians",
@@ -34005,6 +34089,7 @@
     },
     {
       "id": "an-southern-leopard-frog",
+      "imageURL": "https://leonidalog.app/images/animals/southern-leopard-frog.jpg",
       "title": "Southern Leopard Frog",
       "category": "animals",
       "subgroup": "Reptiles & amphibians",
@@ -34091,6 +34176,7 @@
     },
     {
       "id": "an-american-anhinga",
+      "imageURL": "https://leonidalog.app/images/animals/american-anhinga.jpg",
       "title": "American Anhinga",
       "category": "animals",
       "subgroup": "Birds",
@@ -34205,6 +34291,7 @@
     },
     {
       "id": "an-american-flamingo",
+      "imageURL": "https://leonidalog.app/images/animals/american-flamingo.jpg",
       "title": "American Flamingo",
       "category": "animals",
       "subgroup": "Birds",
@@ -34230,6 +34317,7 @@
     },
     {
       "id": "an-american-goldfinch",
+      "imageURL": "https://leonidalog.app/images/animals/american-goldfinch.jpg",
       "title": "American Goldfinch",
       "category": "animals",
       "subgroup": "Birds",
@@ -34275,6 +34363,7 @@
     },
     {
       "id": "an-american-pekin-duck",
+      "imageURL": "https://leonidalog.app/images/animals/american-pekin-duck.jpg",
       "title": "American Pekin Duck",
       "category": "animals",
       "subgroup": "Birds",
@@ -34415,6 +34504,7 @@
     },
     {
       "id": "an-black-capped-chickadee",
+      "imageURL": "https://leonidalog.app/images/animals/black-capped-chickadee.jpg",
       "title": "Black-Capped Chickadee",
       "category": "animals",
       "subgroup": "Birds",
@@ -34525,6 +34615,7 @@
     },
     {
       "id": "an-blue-and-yellow-macaw",
+      "imageURL": "https://leonidalog.app/images/animals/blue-and-yellow-macaw.jpg",
       "title": "Blue-and-Yellow Macaw",
       "category": "animals",
       "subgroup": "Birds",
@@ -34671,6 +34762,7 @@
     },
     {
       "id": "an-cubalaya-chicken",
+      "imageURL": "https://leonidalog.app/images/animals/cubalaya-chicken.jpg",
       "title": "Cubalaya Chicken",
       "category": "animals",
       "subgroup": "Birds",
@@ -34833,6 +34925,7 @@
     },
     {
       "id": "an-golden-eagle",
+      "imageURL": "https://leonidalog.app/images/animals/golden-eagle.jpg",
       "title": "Golden Eagle",
       "category": "animals",
       "subgroup": "Birds",
@@ -34950,6 +35043,7 @@
     },
     {
       "id": "an-american-herring-gull",
+      "imageURL": "https://leonidalog.app/images/animals/american-herring-gull.jpg",
       "title": "American Herring Gull",
       "category": "animals",
       "subgroup": "Birds",
@@ -34968,6 +35062,7 @@
     },
     {
       "id": "an-house-finch",
+      "imageURL": "https://leonidalog.app/images/animals/house-finch.jpg",
       "title": "House Finch",
       "category": "animals",
       "subgroup": "Birds",
@@ -35027,6 +35122,7 @@
     },
     {
       "id": "an-indian-peacock",
+      "imageURL": "https://leonidalog.app/images/animals/indian-peacock.jpg",
       "title": "Indian Peacock",
       "category": "animals",
       "subgroup": "Birds",
@@ -35265,6 +35361,7 @@
     },
     {
       "id": "an-northern-cardinal",
+      "imageURL": "https://leonidalog.app/images/animals/northern-cardinal.jpg",
       "title": "Northern Cardinal",
       "category": "animals",
       "subgroup": "Birds",
@@ -35283,6 +35380,7 @@
     },
     {
       "id": "an-northern-gannet",
+      "imageURL": "https://leonidalog.app/images/animals/northern-gannet.jpg",
       "title": "Northern Gannet",
       "category": "animals",
       "subgroup": "Birds",
@@ -35308,6 +35406,7 @@
     },
     {
       "id": "an-northern-mockingbird",
+      "imageURL": "https://leonidalog.app/images/animals/northern-mockingbird.jpg",
       "title": "Northern Mockingbird",
       "category": "animals",
       "subgroup": "Birds",
@@ -35338,6 +35437,7 @@
     },
     {
       "id": "an-orchard-oriole",
+      "imageURL": "https://leonidalog.app/images/animals/orchard-oriole.jpg",
       "title": "Orchard Oriole",
       "category": "animals",
       "subgroup": "Birds",
@@ -35383,6 +35483,7 @@
     },
     {
       "id": "an-peregrine-falcon",
+      "imageURL": "https://leonidalog.app/images/animals/peregrine-falcon.jpg",
       "title": "Peregrine Falcon",
       "category": "animals",
       "subgroup": "Birds",
@@ -35418,6 +35519,7 @@
     },
     {
       "id": "an-purple-gallinule",
+      "imageURL": "https://leonidalog.app/images/animals/purple-gallinule.jpg",
       "title": "Purple Gallinule",
       "category": "animals",
       "subgroup": "Birds",
@@ -35692,6 +35794,7 @@
     },
     {
       "id": "an-sanderling",
+      "imageURL": "https://leonidalog.app/images/animals/sanderling.jpg",
       "title": "Sanderling",
       "category": "animals",
       "subgroup": "Birds",
@@ -35722,6 +35825,7 @@
     },
     {
       "id": "an-scarlet-macaw",
+      "imageURL": "https://leonidalog.app/images/animals/scarlet-macaw.jpg",
       "title": "Scarlet Macaw",
       "category": "animals",
       "subgroup": "Birds",
@@ -35740,6 +35844,7 @@
     },
     {
       "id": "an-scrub-jay",
+      "imageURL": "https://leonidalog.app/images/animals/scrub-jay.jpg",
       "title": "Scrub Jay",
       "category": "animals",
       "subgroup": "Birds",
@@ -35770,6 +35875,7 @@
     },
     {
       "id": "an-spot-breasted-oriole",
+      "imageURL": "https://leonidalog.app/images/animals/spot-breasted-oriole.jpg",
       "title": "Spot-Breasted Oriole",
       "category": "animals",
       "subgroup": "Birds",
@@ -35860,6 +35966,7 @@
     },
     {
       "id": "an-trumpeter-swan",
+      "imageURL": "https://leonidalog.app/images/animals/trumpeter-swan.jpg",
       "title": "Trumpeter Swan",
       "category": "animals",
       "subgroup": "Birds",
@@ -36043,6 +36150,7 @@
     },
     {
       "id": "an-yellow-crested-cockatoo",
+      "imageURL": "https://leonidalog.app/images/animals/yellow-crested-cockatoo.jpg",
       "title": "Yellow-Crested Cockatoo",
       "category": "animals",
       "subgroup": "Birds",
@@ -36256,6 +36364,7 @@
     },
     {
       "id": "an-koi",
+      "imageURL": "https://leonidalog.app/images/animals/koi.jpg",
       "title": "Koi",
       "category": "animals",
       "subgroup": "Aquatic",
@@ -36274,6 +36383,7 @@
     },
     {
       "id": "an-leonida-stone-crab",
+      "imageURL": "https://leonidalog.app/images/animals/leonida-stone-crab.jpg",
       "title": "Leonida Stone Crab",
       "category": "animals",
       "subgroup": "Aquatic",
@@ -36517,6 +36627,7 @@
     },
     {
       "id": "an-burmese-python",
+      "imageURL": "https://leonidalog.app/images/animals/burmese-python.jpg",
       "title": "Burmese Python",
       "category": "animals",
       "subgroup": "Other",
@@ -36535,6 +36646,7 @@
     },
     {
       "id": "an-alien-frenchie",
+      "imageURL": "https://leonidalog.app/images/animals/alien-frenchie.jpg",
       "title": "Alien Frenchie",
       "category": "animals",
       "subgroup": "Other",
@@ -36554,6 +36666,7 @@
     },
     {
       "id": "an-cartoon-labrador",
+      "imageURL": "https://leonidalog.app/images/animals/cartoon-labrador.jpg",
       "title": "Cartoon Labrador",
       "category": "animals",
       "subgroup": "Other",
@@ -36592,6 +36705,7 @@
     },
     {
       "id": "an-dodo",
+      "imageURL": "https://leonidalog.app/images/animals/dodo.jpg",
       "title": "Dodo",
       "category": "animals",
       "subgroup": "Other",
@@ -36630,6 +36744,7 @@
     },
     {
       "id": "an-gertrude",
+      "imageURL": "https://leonidalog.app/images/animals/gertrude.jpg",
       "title": "Gertrude",
       "category": "animals",
       "subgroup": "Other",
@@ -36725,6 +36840,7 @@
     },
     {
       "id": "an-baby-bonnet-cat",
+      "imageURL": "https://leonidalog.app/images/animals/baby-bonnet-cat.jpg",
       "title": "Baby Bonnet Cat",
       "category": "animals",
       "subgroup": "Other",
@@ -36824,6 +36940,7 @@
     },
     {
       "id": "an-mutated-mottled-duck",
+      "imageURL": "https://leonidalog.app/images/animals/mutated-mottled-duck.jpg",
       "title": "Mutated Mottled Duck",
       "category": "animals",
       "subgroup": "Other",
@@ -36854,6 +36971,7 @@
     },
     {
       "id": "an-polar-bear",
+      "imageURL": "https://leonidalog.app/images/animals/polar-bear.jpg",
       "title": "Polar Bear",
       "category": "animals",
       "subgroup": "Other",
@@ -48638,7 +48756,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: parked outside a house."
+      "guide": "Port Gellhorn: parked outside a house.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-89",
@@ -48648,7 +48773,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: outside a convenience store."
+      "guide": "Port Gellhorn: outside a convenience store.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-90",
@@ -48658,7 +48790,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage."
+      "guide": "Port Gellhorn: in a garage.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-91",
@@ -48668,7 +48807,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a lock-up."
+      "guide": "Port Gellhorn: in a lock-up.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-92",
@@ -48678,7 +48824,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: outside a bargain store."
+      "guide": "Port Gellhorn: outside a bargain store.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-93",
@@ -48688,7 +48841,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: outside a beauty supply store."
+      "guide": "Port Gellhorn: outside a beauty supply store.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-94",
@@ -48698,7 +48858,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: in a barn."
+      "guide": "Ambrosia: in a barn.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
     },
     {
       "id": "sv-95",
@@ -48708,7 +48875,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at a mansion."
+      "guide": "Capri: at a mansion.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-96",
@@ -48718,7 +48892,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at a residence."
+      "guide": "Capri: at a residence.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-97",
@@ -48728,7 +48909,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at a luxury residence."
+      "guide": "Capri: at a luxury residence.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-98",
@@ -48738,7 +48926,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at the stadium."
+      "guide": "Capri: at the stadium.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-99",
@@ -48748,7 +48943,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: in a hotel parking lot."
+      "guide": "Capri: in a hotel parking lot.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-100",
@@ -48758,7 +48960,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: inside a shipping container."
+      "guide": "Capri: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-101",
@@ -48768,7 +48977,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: in a garage."
+      "guide": "Capri: in a garage.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-102",
@@ -48778,7 +48994,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: parked outside a home."
+      "guide": "Capri: parked outside a home.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-103",
@@ -48788,7 +49011,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at an antique store."
+      "guide": "Capri: at an antique store.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sv-104",
@@ -48798,7 +49028,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: an elderly resident's car, parked at their home."
+      "guide": "Key Lento: an elderly resident's car, parked at their home.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-105",
@@ -48808,7 +49045,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at the psychic's parlor."
+      "guide": "Key Lento: at the psychic's parlor.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-106",
@@ -48818,7 +49062,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a house."
+      "guide": "Key Lento: at a house.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-107",
@@ -48828,7 +49079,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a house left wrecked after a party."
+      "guide": "Key Lento: at a house left wrecked after a party.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-108",
@@ -48838,7 +49096,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a residence."
+      "guide": "Key Lento: at a residence.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-109",
@@ -48848,7 +49113,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: in a yard."
+      "guide": "Key Lento: in a yard.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-110",
@@ -48858,7 +49130,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a private club."
+      "guide": "Key Lento: at a private club.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "sv-111",
@@ -48868,7 +49147,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: out in the swamps."
+      "guide": "Watson Bay: out in the swamps.",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "sv-112",
@@ -48878,7 +49164,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at a residence."
+      "guide": "Watson Bay: at a residence.",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "sv-113",
@@ -48888,7 +49181,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at the RV park."
+      "guide": "Watson Bay: at the RV park.",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "sv-114",
@@ -48898,7 +49198,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at the marina."
+      "guide": "Watson Bay: at the marina.",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "sv-115",
@@ -48908,7 +49215,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "Gellhorn: at a party house."
+      "guide": "Gellhorn: at a party house.",
+      "areas": [
+        {
+          "nx": 0.357,
+          "ny": 0.4115,
+          "r": 0.0773
+        }
+      ]
     },
     {
       "id": "sv-116",
@@ -48918,7 +49232,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "Gellhorn: in the raceway garage."
+      "guide": "Gellhorn: in the raceway garage.",
+      "areas": [
+        {
+          "nx": 0.357,
+          "ny": 0.4115,
+          "r": 0.0773
+        }
+      ]
     },
     {
       "id": "sv-117",
@@ -48928,7 +49249,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: in a garage."
+      "guide": "La Perle: in a garage.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sv-118",
@@ -48938,7 +49266,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: at an apartment building."
+      "guide": "La Perle: at an apartment building.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sv-119",
@@ -48948,7 +49283,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: inside a shipping container."
+      "guide": "La Perle: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sv-120",
@@ -48958,7 +49300,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: parked outside a store."
+      "guide": "La Perle: parked outside a store.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sv-121",
@@ -48968,7 +49317,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: at a gas station."
+      "guide": "La Perle: at a gas station.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sv-122",
@@ -48978,7 +49334,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: at a crime scene."
+      "guide": "Ocean Beach: at a crime scene.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-123",
@@ -48988,7 +49351,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: behind a block of condos."
+      "guide": "Ocean Beach: behind a block of condos.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-124",
@@ -48998,7 +49368,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: parked outside a restaurant."
+      "guide": "Ocean Beach: parked outside a restaurant.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-125",
@@ -49008,7 +49385,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: in a parking garage."
+      "guide": "Ocean Beach: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-126",
@@ -49018,7 +49402,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: inside a shipping container."
+      "guide": "Ocean Beach: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-127",
@@ -49028,7 +49419,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: in a parking garage."
+      "guide": "Ocean Beach: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "sv-128",
@@ -49038,7 +49436,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: in a garage."
+      "guide": "Rialto Islands: in a garage.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-129",
@@ -49048,7 +49453,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: at a luxury villa."
+      "guide": "Rialto Islands: at a luxury villa.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-130",
@@ -49058,7 +49470,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: moored at a dock."
+      "guide": "Rialto Islands: moored at a dock.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-131",
@@ -49068,7 +49487,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: at a residence."
+      "guide": "Rialto Islands: at a residence.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-132",
@@ -49078,7 +49504,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: parked outside a mansion."
+      "guide": "Rialto Islands: parked outside a mansion.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-133",
@@ -49088,7 +49521,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: at a wealthy home."
+      "guide": "Rialto Islands: at a wealthy home.",
+      "areas": [
+        {
+          "nx": 0.6948,
+          "ny": 0.4653,
+          "r": 0.0254
+        }
+      ]
     },
     {
       "id": "sv-134",
@@ -49098,7 +49538,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a luxury residence."
+      "guide": "Starfish Island: at a luxury residence.",
+      "areas": [
+        {
+          "nx": 0.7073,
+          "ny": 0.5004,
+          "r": 0.0155
+        }
+      ]
     },
     {
       "id": "sv-135",
@@ -49108,7 +49555,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: in a garage."
+      "guide": "Starfish Island: in a garage.",
+      "areas": [
+        {
+          "nx": 0.7073,
+          "ny": 0.5004,
+          "r": 0.0155
+        }
+      ]
     },
     {
       "id": "sv-136",
@@ -49118,7 +49572,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at Dante Fresh's mansion."
+      "guide": "Starfish Island: at Dante Fresh's mansion.",
+      "areas": [
+        {
+          "nx": 0.7073,
+          "ny": 0.5004,
+          "r": 0.0155
+        }
+      ]
     },
     {
       "id": "sv-137",
@@ -49128,7 +49589,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a luxury residence."
+      "guide": "Starfish Island: at a luxury residence.",
+      "areas": [
+        {
+          "nx": 0.7073,
+          "ny": 0.5004,
+          "r": 0.0155
+        }
+      ]
     },
     {
       "id": "sv-138",
@@ -49138,7 +49606,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a wealthy residence."
+      "guide": "Starfish Island: at a wealthy residence.",
+      "areas": [
+        {
+          "nx": 0.7073,
+          "ny": 0.5004,
+          "r": 0.0155
+        }
+      ]
     },
     {
       "id": "sv-139",
@@ -49148,7 +49623,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar."
+      "guide": "VCIA: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-140",
@@ -49158,7 +49640,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar."
+      "guide": "VCIA: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-141",
@@ -49168,7 +49657,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a lock-up."
+      "guide": "VCIA: in a lock-up.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-142",
@@ -49178,7 +49674,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: at the flight school."
+      "guide": "VCIA: at the flight school.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-143",
@@ -49188,7 +49691,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar."
+      "guide": "VCIA: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-144",
@@ -49198,7 +49708,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar."
+      "guide": "VCIA: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.5401,
+          "ny": 0.5644,
+          "r": 0.0501
+        }
+      ]
     },
     {
       "id": "sv-145",
@@ -49208,7 +49725,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: at a viewing platform."
+      "guide": "Buckskin Swamp: at a viewing platform.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
     },
     {
       "id": "sv-146",
@@ -49218,7 +49742,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "Hamlet: in the junkyard."
+      "guide": "Hamlet: in the junkyard.",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
     },
     {
       "id": "sv-147",
@@ -49228,7 +49759,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "Hamlet: in a container at the junkyard."
+      "guide": "Hamlet: in a container at the junkyard.",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
     },
     {
       "id": "sv-148",
@@ -49238,7 +49776,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Little Cuba",
-      "guide": "Little Cuba: behind a payday loans store."
+      "guide": "Little Cuba: behind a payday loans store.",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
+        }
+      ]
     },
     {
       "id": "sv-149",
@@ -49248,7 +49793,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: in a parking lot."
+      "guide": "Rockridge: in a parking lot.",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
     },
     {
       "id": "sv-150",
@@ -49258,7 +49810,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: inside a shipping container."
+      "guide": "Rockridge: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
     },
     {
       "id": "sv-151",
@@ -49268,7 +49827,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: at Emilio's Auto Center."
+      "guide": "Rockridge: at Emilio's Auto Center.",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
     },
     {
       "id": "sv-152",
@@ -49278,7 +49844,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: in a parking garage."
+      "guide": "Rockridge: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
     },
     {
       "id": "sv-153",
@@ -49288,7 +49861,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: near a studio."
+      "guide": "Stockyard: near a studio.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "sv-154",
@@ -49298,7 +49878,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: outside a Pay 'n' Spray."
+      "guide": "Stockyard: outside a Pay 'n' Spray.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "sv-155",
@@ -49308,7 +49895,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: in an alleyway."
+      "guide": "Stockyard: in an alleyway.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "sv-156",
@@ -49318,7 +49912,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: somewhere in the area (no exact spot yet)."
+      "guide": "Stockyard: somewhere in the area (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "sv-157",
@@ -49328,7 +49929,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Bobcat Key",
-      "guide": "Bobcat Key: at the airport."
+      "guide": "Bobcat Key: at the airport.",
+      "areas": [
+        {
+          "nx": 0.3498,
+          "ny": 0.6216,
+          "r": 0.0436
+        }
+      ]
     },
     {
       "id": "sv-158",
@@ -49338,7 +49946,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Grassrivers: in the back room of a convenience store."
+      "guide": "Grassrivers: in the back room of a convenience store.",
+      "areas": [
+        {
+          "nx": 0.4505,
+          "ny": 0.6909,
+          "r": 0.0721
+        }
+      ]
     },
     {
       "id": "sv-159",
@@ -49348,7 +49963,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Grassrivers: in a hangar."
+      "guide": "Grassrivers: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.4505,
+          "ny": 0.6909,
+          "r": 0.0721
+        }
+      ]
     },
     {
       "id": "sv-160",
@@ -49358,7 +49980,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "Leaf Links: by a megamansion."
+      "guide": "Leaf Links: by a megamansion.",
+      "areas": [
+        {
+          "nx": 0.6973,
+          "ny": 0.4012,
+          "r": 0.0225
+        }
+      ]
     },
     {
       "id": "sv-161",
@@ -49368,7 +49997,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "Leaf Links: in the garage of a large property."
+      "guide": "Leaf Links: in the garage of a large property.",
+      "areas": [
+        {
+          "nx": 0.6973,
+          "ny": 0.4012,
+          "r": 0.0225
+        }
+      ]
     },
     {
       "id": "sv-162",
@@ -49378,7 +50014,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "North Mariana County",
-      "guide": "North Mariana County: in a container."
+      "guide": "North Mariana County: in a container.",
+      "areas": [
+        {
+          "nx": 0.4419,
+          "ny": 0.5847,
+          "r": 0.0582
+        }
+      ]
     },
     {
       "id": "sv-163",
@@ -49388,7 +50031,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "Salton: in a warehouse."
+      "guide": "Salton: in a warehouse.",
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
     },
     {
       "id": "sv-164",
@@ -49398,7 +50048,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "Salton: parked outside a motel."
+      "guide": "Salton: parked outside a motel.",
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
     },
     {
       "id": "sv-165",
@@ -49408,7 +50065,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "Tequesta: on the roof of the Neo Paloma apartments."
+      "guide": "Tequesta: on the roof of the Neo Paloma apartments.",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
+      ]
     },
     {
       "id": "sv-166",
@@ -49418,7 +50082,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "Tequesta: outside the hotel in Tequesta Retreat."
+      "guide": "Tequesta: outside the hotel in Tequesta Retreat.",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
+      ]
     },
     {
       "id": "sv-167",
@@ -49428,7 +50099,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "Tequesta: at a dock."
+      "guide": "Tequesta: at a dock.",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
+      ]
     },
     {
       "id": "sv-168",
@@ -49438,7 +50116,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: parked outside a home."
+      "guide": "Wild Hog Point: parked outside a home.",
+      "areas": [
+        {
+          "nx": 0.2881,
+          "ny": 0.3696,
+          "r": 0.0346
+        }
+      ]
     },
     {
       "id": "sv-169",
@@ -49448,7 +50133,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: by a residence."
+      "guide": "Wild Hog Point: by a residence.",
+      "areas": [
+        {
+          "nx": 0.2881,
+          "ny": 0.3696,
+          "r": 0.0346
+        }
+      ]
     },
     {
       "id": "sv-170",
@@ -49458,7 +50150,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: in a hangar."
+      "guide": "Wild Hog Point: in a hangar.",
+      "areas": [
+        {
+          "nx": 0.2881,
+          "ny": 0.3696,
+          "r": 0.0346
+        }
+      ]
     },
     {
       "id": "sv-171",
@@ -49468,7 +50167,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "Balsero: in a parking garage."
+      "guide": "Balsero: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
     },
     {
       "id": "sv-172",
@@ -49478,7 +50184,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Crosstown",
-      "guide": "Crosstown: in a garage."
+      "guide": "Crosstown: in a garage.",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
     },
     {
       "id": "sv-173",
@@ -49488,7 +50201,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Crosstown",
-      "guide": "Crosstown: on a rooftop."
+      "guide": "Crosstown: on a rooftop.",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
     },
     {
       "id": "sv-174",
@@ -49498,7 +50218,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Downtown",
-      "guide": "Downtown: on top of New Quay Plaza."
+      "guide": "Downtown: on top of New Quay Plaza.",
+      "areas": [
+        {
+          "nx": 0.643,
+          "ny": 0.5281,
+          "r": 0.0321
+        }
+      ]
     },
     {
       "id": "sv-175",
@@ -49508,7 +50235,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Downtown",
-      "guide": "Downtown: in a parking garage."
+      "guide": "Downtown: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.643,
+          "ny": 0.5281,
+          "r": 0.0321
+        }
+      ]
     },
     {
       "id": "sv-176",
@@ -49518,7 +50252,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Frogswater",
-      "guide": "Frogswater: at a farm."
+      "guide": "Frogswater: at a farm.",
+      "areas": [
+        {
+          "nx": 0.4603,
+          "ny": 0.3179,
+          "r": 0.0408
+        }
+      ]
     },
     {
       "id": "sv-177",
@@ -49528,7 +50269,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Peacock Estates",
-      "guide": "Peacock Estates: at the founder's home."
+      "guide": "Peacock Estates: at the founder's home.",
+      "areas": [
+        {
+          "nx": 0.6122,
+          "ny": 0.6546,
+          "r": 0.0124
+        }
+      ]
     },
     {
       "id": "sv-178",
@@ -49538,7 +50286,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "South Kelly County: at a gas station."
+      "guide": "South Kelly County: at a gas station.",
+      "areas": [
+        {
+          "nx": 0.3855,
+          "ny": 0.4915,
+          "r": 0.037
+        }
+      ]
     },
     {
       "id": "sv-179",
@@ -49548,7 +50303,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Vice Beach",
-      "guide": "Vice Beach: on the coast."
+      "guide": "Vice Beach: on the coast.",
+      "areas": [
+        {
+          "nx": 0.7361,
+          "ny": 0.4812,
+          "r": 0.0821
+        }
+      ]
     },
     {
       "id": "sv-180",
@@ -49558,7 +50320,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "Washington Beach: at a luxury apartment building."
+      "guide": "Washington Beach: at a luxury apartment building.",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
     },
     {
       "id": "sv-181",
@@ -49568,7 +50337,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "Washington Beach: in a parking lot."
+      "guide": "Washington Beach: in a parking lot.",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
     },
     {
       "id": "sv-182",
@@ -49578,7 +50354,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Bayside",
-      "guide": "Bayside: in a parking garage."
+      "guide": "Bayside: in a parking garage.",
+      "areas": [
+        {
+          "nx": 0.6638,
+          "ny": 0.4561,
+          "r": 0.0274
+        }
+      ]
     },
     {
       "id": "sv-183",
@@ -49588,7 +50371,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Belpoint",
-      "guide": "Belpoint: at the ranger station."
+      "guide": "Belpoint: at the ranger station.",
+      "areas": [
+        {
+          "nx": 0.2493,
+          "ny": 0.5193,
+          "r": 0.0451
+        }
+      ]
     },
     {
       "id": "sv-184",
@@ -49598,7 +50388,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Big Pine",
-      "guide": "Big Pine: at the gator meat restaurant."
+      "guide": "Big Pine: at the gator meat restaurant.",
+      "areas": [
+        {
+          "nx": 0.425,
+          "ny": 0.634,
+          "r": 0.0103
+        }
+      ]
     },
     {
       "id": "sv-185",
@@ -49608,7 +50405,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Breakwater Quarry",
-      "guide": "Breakwater Quarry: inside a shipping container."
+      "guide": "Breakwater Quarry: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.4726,
+          "ny": 0.6065,
+          "r": 0.0427
+        }
+      ]
     },
     {
       "id": "sv-186",
@@ -49618,7 +50422,14 @@
       "spoiler": true,
       "region": "Vice Beach",
       "area": "Dalton Island",
-      "guide": "Dalton Island: moored at a dock."
+      "guide": "Dalton Island: moored at a dock.",
+      "areas": [
+        {
+          "nx": 0.7604,
+          "ny": 0.5923,
+          "r": 0.0292
+        }
+      ]
     },
     {
       "id": "sv-187",
@@ -49628,7 +50439,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Port VC",
-      "guide": "Port VC: inside a shipping container at the docks."
+      "guide": "Port VC: inside a shipping container at the docks.",
+      "areas": [
+        {
+          "nx": 0.7047,
+          "ny": 0.5513,
+          "r": 0.0313
+        }
+      ]
     },
     {
       "id": "sv-188",
@@ -49638,7 +50456,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "Southside: at a convenience store."
+      "guide": "Southside: at a convenience store.",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
+      ]
     },
     {
       "id": "sv-189",
@@ -49648,7 +50473,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: in a lock-up."
+      "guide": "Rockridge: in a lock-up.",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
+        }
+      ]
     },
     {
       "id": "sv-190",
@@ -49658,7 +50490,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: behind a store."
+      "guide": "Port Gellhorn: behind a store.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-191",
@@ -49668,7 +50507,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage."
+      "guide": "Port Gellhorn: in a garage.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-192",
@@ -49678,7 +50524,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: at a dock."
+      "guide": "Port Gellhorn: at a dock.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sv-193",
@@ -49688,7 +50541,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at Ambrosia Raceway Park."
+      "guide": "Ambrosia: at Ambrosia Raceway Park.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
     },
     {
       "id": "sv-194",
@@ -49698,7 +50558,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at the flea market."
+      "guide": "Ambrosia: at the flea market.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
     },
     {
       "id": "sv-195",
@@ -49708,7 +50575,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: at a large property."
+      "guide": "Waning Sands: at a large property.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
     },
     {
       "id": "sv-196",
@@ -49718,7 +50592,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: at a suburban home."
+      "guide": "Waning Sands: at a suburban home.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
     },
     {
       "id": "sv-197",
@@ -49728,7 +50609,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: at a huge property."
+      "guide": "Waning Sands: at a huge property.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
     },
     {
       "id": "sv-198",
@@ -49738,7 +50626,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: in a garage."
+      "guide": "Waning Sands: in a garage.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
     },
     {
       "id": "sv-199",
@@ -49748,7 +50643,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: at a suburban residence."
+      "guide": "Belville: at a suburban residence.",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
+      ]
     },
     {
       "id": "sv-200",
@@ -49758,7 +50660,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "Grayson: behind a house."
+      "guide": "Grayson: behind a house.",
+      "areas": [
+        {
+          "nx": 0.393,
+          "ny": 0.1855,
+          "r": 0.0186
+        }
+      ]
     },
     {
       "id": "sv-201",
@@ -49768,7 +50677,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: at Jillian Jones's home."
+      "guide": "Millport: at Jillian Jones's home.",
+      "areas": [
+        {
+          "nx": 0.6091,
+          "ny": 0.1982,
+          "r": 0.0339
+        }
+      ]
     },
     {
       "id": "sv-202",
@@ -49778,7 +50694,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: parked outside a bar."
+      "guide": "Millport: parked outside a bar.",
+      "areas": [
+        {
+          "nx": 0.6091,
+          "ny": 0.1982,
+          "r": 0.0339
+        }
+      ]
     },
     {
       "id": "sv-203",
@@ -49788,7 +50711,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: in a barn."
+      "guide": "Mount Kalaga: in a barn.",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
     },
     {
       "id": "sv-204",
@@ -49798,7 +50728,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: at a dock."
+      "guide": "Buckskin Swamp: at a dock.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
     },
     {
       "id": "sv-205",
@@ -49808,7 +50745,14 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Draper Island",
-      "guide": "Draper Island: inside a shipping container."
+      "guide": "Draper Island: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.2809,
+          "ny": 0.2926,
+          "r": 0.0518
+        }
+      ]
     },
     {
       "id": "sv-206",
@@ -49818,7 +50762,745 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "North Leonard County",
-      "guide": "North Leonard County: parked outside a ranch."
+      "guide": "North Leonard County: parked outside a ranch.",
+      "areas": [
+        {
+          "nx": 0.5637,
+          "ny": 0.2497,
+          "r": 0.0321
+        }
+      ]
+    },
+    {
+      "id": "sv-207",
+      "title": "Vapid DriveShaft Marshall",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: at a local resident's home.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-208",
+      "title": "Western DriveShaft Sovereign",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: at a local resident's home.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-209",
+      "title": "Übermacht Burning Cypher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-210",
+      "title": "Karin Monster Futo",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-211",
+      "title": "Nagasaki Smokescreen Carbon RS",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: inside a shipping container at a construction site.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-212",
+      "title": "Maibatsu Yesteryear Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: behind a thrift store.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-213",
+      "title": "1776 Phantom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at Allied Crystal.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-214",
+      "title": "Vapid Old Glory Caracara",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at Allied Crystal.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-215",
+      "title": "Bravado Allegiance Dorado",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at a car wash.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-216",
+      "title": "Maibatsu Blue Drake Penumbra",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at Ambrosia Raceway.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-217",
+      "title": "LCC Final Chapter Avarus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: parked outside a suburban home.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-218",
+      "title": "Willard Getaway Grouse",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: in a garage.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-219",
+      "title": "Karin Trash Rebel",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: by a trailer.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-220",
+      "title": "Nagasaki Chrome Street Blazer",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Gellhorn",
+      "guide": "Gellhorn: in a roadside crate.",
+      "areas": [
+        {
+          "nx": 0.357,
+          "ny": 0.4115,
+          "r": 0.0773
+        }
+      ]
+    },
+    {
+      "id": "sv-221",
+      "title": "Vapid Darkling Dominator",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Gellhorn International Raceway",
+      "guide": "Gellhorn International Raceway: somewhere at the raceway (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.3268,
+          "ny": 0.4305,
+          "r": 0.0288
+        }
+      ]
+    },
+    {
+      "id": "sv-222",
+      "title": "Calder Ambergris Torlan",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: in a boathouse.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-223",
+      "title": "Maibatsu Jackals Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: at the motocross track.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-224",
+      "title": "Maibatsu Memorial Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: somewhere in the area (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-225",
+      "title": "Maibatsu Cellerica Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Belville: on the Cellerica campus.",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
+      ]
+    },
+    {
+      "id": "sv-226",
+      "title": "Pfister Pink Licorice Astron",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Belville: in a house garage.",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
+      ]
+    },
+    {
+      "id": "sv-227",
+      "title": "Gallivanter Pink Sunset Baller",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Belville: in the garage of a suburban home.",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
+      ]
+    },
+    {
+      "id": "sv-228",
+      "title": "Invetero Raul's Coquette Classic",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Ocean Beach: at the marina.",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
+    },
+    {
+      "id": "sv-229",
+      "title": "Maibatsu Sunset Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Grayson",
+      "guide": "Grayson: at a house on the coast.",
+      "areas": [
+        {
+          "nx": 0.393,
+          "ny": 0.1855,
+          "r": 0.0186
+        }
+      ]
+    },
+    {
+      "id": "sv-230",
+      "title": "Bravado Bullion Gauntlet",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Millport",
+      "guide": "Millport: inside a cargo container.",
+      "areas": [
+        {
+          "nx": 0.6091,
+          "ny": 0.1982,
+          "r": 0.0339
+        }
+      ]
+    },
+    {
+      "id": "sv-231",
+      "title": "Willard Preacher's Moocher",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Moreau",
+      "guide": "Moreau: on a mountain road.",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
+        }
+      ]
+    },
+    {
+      "id": "sv-232",
+      "title": "Maibatsu Tactical Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Moreau",
+      "guide": "Moreau: parked outside a motel.",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
+        }
+      ]
+    },
+    {
+      "id": "sv-233",
+      "title": "Willard Thirsty Grouse",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Moreau",
+      "guide": "Moreau: at a gas station.",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
+        }
+      ]
+    },
+    {
+      "id": "sv-234",
+      "title": "Classique Apocalypse Stallion",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: in a garage.",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
+    },
+    {
+      "id": "sv-235",
+      "title": "Western Dirt Rocket Zombie Bobber",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: parked outside a cabin.",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
+    },
+    {
+      "id": "sv-236",
+      "title": "Dinka Flipside Enduro",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
+    },
+    {
+      "id": "sv-237",
+      "title": "Bravado Interdimensional Youga",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "Mount Kalaga: somewhere in the park (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
+    },
+    {
+      "id": "sv-238",
+      "title": "Maibatsu Camo Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: by a hut.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
+    },
+    {
+      "id": "sv-239",
+      "title": "Airgator Will O' The Wisp Airboat",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: moored at a pier.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
+    },
+    {
+      "id": "sv-240",
+      "title": "Maibatsu Celebration Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Mount Hailes Country Club",
+      "guide": "Mount Hailes Country Club: in the country club garage.",
+      "areas": [
+        {
+          "nx": 0.6154,
+          "ny": 0.2548,
+          "r": 0.0317
+        }
+      ]
+    },
+    {
+      "id": "sv-241",
+      "title": "Maibatsu Glamor Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Mount Hailes Country Club",
+      "guide": "Mount Hailes Country Club: at the country club (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.6154,
+          "ny": 0.2548,
+          "r": 0.0317
+        }
+      ]
+    },
+    {
+      "id": "sv-242",
+      "title": "Maibatsu Punk Putter Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Mount Hailes Country Club",
+      "guide": "Mount Hailes Country Club: at the country club (no exact spot yet).",
+      "areas": [
+        {
+          "nx": 0.6154,
+          "ny": 0.2548,
+          "r": 0.0317
+        }
+      ]
+    },
+    {
+      "id": "sv-243",
+      "title": "Western Obsidian Sovereign",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Draper Island",
+      "guide": "Draper Island: inside a shipping container.",
+      "areas": [
+        {
+          "nx": 0.2809,
+          "ny": 0.2926,
+          "r": 0.0518
+        }
+      ]
+    },
+    {
+      "id": "sv-244",
+      "title": "Declasse Trippin' Picador",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Frogswater",
+      "guide": "Frogswater: at a farm.",
+      "areas": [
+        {
+          "nx": 0.4603,
+          "ny": 0.3179,
+          "r": 0.0408
+        }
+      ]
+    },
+    {
+      "id": "sv-245",
+      "title": "Maibatsu Spec Ops Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Manifest Canyon",
+      "guide": "Manifest Canyon: by a hiking trail.",
+      "areas": [
+        {
+          "nx": 0.3958,
+          "ny": 0.2674,
+          "r": 0.0372
+        }
+      ]
+    },
+    {
+      "id": "sv-246",
+      "title": "Declasse Battler Picador",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "South Kelly County",
+      "guide": "South Kelly County: in a barn.",
+      "areas": [
+        {
+          "nx": 0.3855,
+          "ny": 0.4915,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "sv-247",
+      "title": "Airgator Big Game Airboat",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: in the water outside Swampy Sal's.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
+    },
+    {
+      "id": "sv-248",
+      "title": "Maibatsu Swampy Sal's Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: at Swampy Sal's.",
+      "areas": [
+        {
+          "nx": 0.4772,
+          "ny": 0.4672,
+          "r": 0.0446
+        }
+      ]
+    },
+    {
+      "id": "sv-249",
+      "title": "Piccia Dragon Gate Furia",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "Washington Beach: at the Y Hotel.",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
     },
     {
       "id": "sv-randy-01",
@@ -53806,7 +55488,16 @@
           "value": "13 of 130"
         }
       ],
-      "slot": 13
+      "slot": 13,
+      "area": "Ambrosia",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
     },
     {
       "id": "wp-deadringer-1922",
@@ -53893,7 +55584,16 @@
           "value": "31 of 130"
         }
       ],
-      "slot": 31
+      "slot": 31,
+      "area": "Key Lento",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "wp-dazzler-dw-9",
@@ -53928,7 +55628,16 @@
           "value": "40 of 130"
         }
       ],
-      "slot": 40
+      "slot": 40,
+      "area": "Stockyard",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "wp-scrapper-vf5c",
@@ -53980,7 +55689,16 @@
           "value": "44 of 130"
         }
       ],
-      "slot": 44
+      "slot": 44,
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "wp-gutterball-moreland-850",
@@ -54032,7 +55750,16 @@
           "value": "67 of 130"
         }
       ],
-      "slot": 67
+      "slot": 67,
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "wp-darknite-drifter",
@@ -54127,7 +55854,16 @@
           "value": "94 of 130"
         }
       ],
-      "slot": 94
+      "slot": 94,
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "wp-kolt-associates-556",
@@ -54179,7 +55915,16 @@
           "value": "95 of 130"
         }
       ],
-      "slot": 95
+      "slot": 95,
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "wp-kingfishers-w-22",
@@ -54441,7 +56186,11 @@
       "guideLinks": {
         "Laird 350": "wp-fortune-son-laird-350",
         "Sunrise RV Park": "go-02"
-      }
+      },
+      "nx": 0.496,
+      "ny": 0.752,
+      "region": "Mariana County",
+      "area": "Pelican Valley"
     },
     {
       "id": "wp-assassin-nipper-38",
@@ -54468,6 +56217,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Little Cuba",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
         }
       ]
     },
@@ -54497,7 +56255,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.7605,
+      "ny": 0.4972,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach"
     },
     {
       "id": "wp-quarter-mile-es9",
@@ -54511,7 +56273,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.676,
+      "ny": 0.5095,
+      "region": "Vice-Dale County",
+      "area": "Waxman Island"
     },
     {
       "id": "wp-sand-storm-es9",
@@ -54524,6 +56290,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Hamlet",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
         }
       ]
     },
@@ -54539,7 +56314,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5988,
+      "ny": 0.5185,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba"
     },
     {
       "id": "wp-dwnplys-k17",
@@ -54567,6 +56346,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Manifest Canyon",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3958,
+          "ny": 0.2674,
+          "r": 0.0372
+        }
       ]
     },
     {
@@ -54581,7 +56369,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5856,
+      "ny": 0.626,
+      "region": "Vice-Dale County",
+      "area": "Southside"
     },
     {
       "id": "wp-san4san-k17",
@@ -54595,7 +56387,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.65,
+      "ny": 0.431,
+      "region": "Vice-Dale County",
+      "area": "Stockyard"
     },
     {
       "id": "wp-nite-raptor-k17",
@@ -54608,6 +56404,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
         }
       ]
     },
@@ -54650,6 +56455,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Downtown",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.643,
+          "ny": 0.5281,
+          "r": 0.0321
         }
       ]
     },
@@ -54696,6 +56510,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "East Lummox County",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.587,
+          "ny": 0.157,
+          "r": 0.0335
+        }
       ]
     },
     {
@@ -54709,6 +56532,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Moreau",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
         }
       ]
     },
@@ -54755,7 +56587,16 @@
       ],
       "guideLinks": {
         "Easter egg 47": "ee-47"
-      }
+      },
+      "area": "Sharktooth Island",
+      "region": "Leonard County",
+      "areas": [
+        {
+          "nx": 0.6766,
+          "ny": 0.2638,
+          "r": 0.0049
+        }
+      ]
     },
     {
       "id": "wp-black-eagle-import-kalinga",
@@ -54768,6 +56609,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
         }
       ]
     },
@@ -54797,6 +56647,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Stockyard",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
       ]
     },
     {
@@ -54810,6 +56669,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Port VC",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7047,
+          "ny": 0.5513,
+          "r": 0.0313
         }
       ]
     },
@@ -54825,6 +56693,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Bonanza",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.464,
+          "ny": 0.1098,
+          "r": 0.0243
+        }
       ]
     },
     {
@@ -54839,7 +56716,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5691,
+      "ny": 0.3318,
+      "region": "Leonard County",
+      "area": "Belville"
     },
     {
       "id": "wp-jack-sheepe-h-l-38",
@@ -54852,6 +56733,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Ambrosia",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
         }
       ]
     },
@@ -54867,6 +56757,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
       ]
     },
     {
@@ -54880,6 +56779,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Southside",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
         }
       ]
     },
@@ -54895,7 +56803,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.496,
+      "ny": 0.752,
+      "region": "Mariana County",
+      "area": "Pelican Valley"
     },
     {
       "id": "wp-swamp-bait-akulus",
@@ -54923,6 +56835,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Tequesta",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
       ]
     },
     {
@@ -54937,7 +56858,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.6305,
+      "ny": 0.4421,
+      "region": "Vice-Dale County",
+      "area": "La Perle"
     },
     {
       "id": "wp-little-friend-w-10",
@@ -54950,6 +56875,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Ocean Beach",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
         }
       ]
     },
@@ -54965,6 +56899,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Tequesta",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
       ]
     },
     {
@@ -54978,6 +56921,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "La Perle",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
         }
       ]
     },
@@ -54993,6 +56945,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Tequesta",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
       ]
     },
     {
@@ -55007,7 +56968,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.6019,
+      "ny": 0.1719,
+      "region": "Lummox County",
+      "area": "East Lummox County"
     },
     {
       "id": "wp-neon-sunset-type-9",
@@ -55020,6 +56985,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Salton",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
         }
       ]
     },
@@ -55035,6 +57009,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
       ]
     },
     {
@@ -55048,6 +57031,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Southside",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
         }
       ]
     },
@@ -55063,7 +57055,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.4029,
+      "ny": 0.5862,
+      "region": "Mariana County",
+      "area": "North Mariana County"
     },
     {
       "id": "wp-double-cross-vatra",
@@ -55091,7 +57087,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.345,
+      "ny": 0.349,
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
     },
     {
       "id": "wp-spangled-vatra",
@@ -55104,6 +57104,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
         }
       ]
     },
@@ -55119,6 +57128,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Crosstown",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
       ]
     },
     {
@@ -55132,6 +57150,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Pelican Valley",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.4814,
+          "ny": 0.7194,
+          "r": 0.0306
         }
       ]
     },
@@ -55147,7 +57174,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5928,
+      "ny": 0.4986,
+      "region": "Vice-Dale County",
+      "area": "Balsero"
     },
     {
       "id": "wp-midlife-crisis-vf5",
@@ -55155,7 +57186,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "Kelly County: it turns up in a smuggling run at an airstrip rather than as a fixed pickup. Bring down the plane as it takes off, clear the area, then check the back of the van.",
       "stats": [
         {
           "label": "Category",
@@ -55175,6 +57206,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Belville",
+      "region": "Leonard County",
+      "areas": [
+        {
+          "nx": 0.6111,
+          "ny": 0.3587,
+          "r": 0.0586
+        }
       ]
     },
     {
@@ -55188,6 +57228,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Capri",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
         }
       ]
     },
@@ -55203,7 +57252,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.603,
+      "ny": 0.4926,
+      "region": "Vice-Dale County",
+      "area": "Rockridge"
     },
     {
       "id": "wp-smuggler-gorse-425",
@@ -55231,6 +57284,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Port Gellhorn",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
       ]
     },
     {
@@ -55244,6 +57306,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Bonanza",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.464,
+          "ny": 0.1098,
+          "r": 0.0243
         }
       ]
     },
@@ -55259,6 +57330,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Hamlet",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
       ]
     },
     {
@@ -55272,6 +57352,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "La Perle",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
         }
       ]
     },
@@ -55287,7 +57376,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5315,
+      "ny": 0.3245,
+      "region": "Kelly County",
+      "area": "Ambrosia"
     },
     {
       "id": "wp-woodhatch-longshot",
@@ -55300,6 +57393,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Capri",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
         }
       ]
     },
@@ -55315,6 +57417,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
       ]
     },
     {
@@ -55329,7 +57440,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.61,
+      "ny": 0.341,
+      "region": "Leonard County",
+      "area": "Belville"
     },
     {
       "id": "wp-hostile-super400",
@@ -55343,7 +57458,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.4225,
+      "ny": 0.6551,
+      "region": "Mariana County",
+      "area": "Grassrivers"
     },
     {
       "id": "wp-bruiser-super400",
@@ -55356,6 +57475,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Rockridge",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6007,
+          "ny": 0.4813,
+          "r": 0.0204
         }
       ]
     },
@@ -55371,7 +57499,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.519,
+      "ny": 0.329,
+      "region": "Kelly County",
+      "area": "Ambrosia"
     },
     {
       "id": "wp-hellspawn-comshot-12",
@@ -55384,6 +57516,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "North Kelly County",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.4863,
+          "ny": 0.2624,
+          "r": 0.0408
         }
       ]
     },
@@ -55399,6 +57540,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Key Lento",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
       ]
     },
     {
@@ -55412,6 +57562,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Tequesta",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
         }
       ]
     },
@@ -55427,6 +57586,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Big Pine",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.425,
+          "ny": 0.634,
+          "r": 0.0103
+        }
       ]
     },
     {
@@ -55441,7 +57609,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5527,
+      "ny": 0.4925,
+      "region": "Vice-Dale County",
+      "area": "Balsero"
     },
     {
       "id": "wp-rauls-cqb-556",
@@ -55483,6 +57655,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Southside",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
       ]
     },
     {
@@ -55497,7 +57678,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.6945,
+      "ny": 0.4668,
+      "region": "Vice-Dale County",
+      "area": "Vespucci Island"
     },
     {
       "id": "wp-vice-city-heathen",
@@ -55510,6 +57695,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Ocean Beach",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
         }
       ]
     },
@@ -55525,7 +57719,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.4411,
+      "ny": 0.6745,
+      "region": "Mariana County",
+      "area": "Watson Bay"
     },
     {
       "id": "wp-drug-mule-kz-59",
@@ -55556,7 +57754,11 @@
       ],
       "guideLinks": {
         "Palmer Fishing Warehouse": "go-11"
-      }
+      },
+      "nx": 0.402,
+      "ny": 0.684,
+      "region": "Mariana County",
+      "area": "Bobcat Key"
     },
     {
       "id": "wp-marabunta-grande-kz-59",
@@ -55570,7 +57772,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.546,
+      "ny": 0.698,
+      "region": "Vice-Dale County",
+      "area": "Hamlet"
     },
     {
       "id": "wp-petes-kz-59",
@@ -55583,6 +57789,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Waning Sands",
+      "region": "Leonard County",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
         }
       ]
     },
@@ -55598,7 +57813,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.607,
+      "ny": 0.467,
+      "region": "Vice-Dale County",
+      "area": "La Perle"
     },
     {
       "id": "wp-little-cuba-hind",
@@ -55611,6 +57830,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Little Cuba",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
         }
       ]
     },
@@ -55626,7 +57854,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.6133,
+      "ny": 0.5081,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba"
     },
     {
       "id": "wp-redneck-w-22",
@@ -55639,6 +57871,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Moreau",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.4917,
+          "ny": 0.1397,
+          "r": 0.0388
         }
       ]
     },
@@ -55654,6 +57895,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Southwind",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.3492,
+          "ny": 0.8463,
+          "r": 0.0112
+        }
       ]
     },
     {
@@ -55667,6 +57917,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Millport",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.6091,
+          "ny": 0.1982,
+          "r": 0.0339
         }
       ]
     },
@@ -55682,6 +57941,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
       ]
     },
     {
@@ -55695,6 +57963,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Grassrivers",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.4505,
+          "ny": 0.6909,
+          "r": 0.0721
         }
       ]
     },
@@ -55724,6 +58001,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Pelican Valley",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.4814,
+          "ny": 0.7194,
+          "r": 0.0306
+        }
       ]
     },
     {
@@ -55737,6 +58023,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Watson Bay",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
         }
       ]
     },
@@ -55766,6 +58061,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Key Lento",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
       ]
     },
     {
@@ -55779,6 +58083,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Washington Beach",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
         }
       ]
     },
@@ -55794,6 +58107,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Vice Beach",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7361,
+          "ny": 0.4812,
+          "r": 0.0821
+        }
       ]
     },
     {
@@ -55807,6 +58129,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Washington Beach",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
         }
       ]
     },
@@ -55854,6 +58185,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Port VC",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.7047,
+          "ny": 0.5513,
+          "r": 0.0313
+        }
       ]
     },
     {
@@ -55867,6 +58207,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Frogswater",
+      "region": "Kelly County",
+      "areas": [
+        {
+          "nx": 0.4603,
+          "ny": 0.3179,
+          "r": 0.0408
         }
       ]
     },
@@ -55909,6 +58258,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Tallaloko",
+      "region": "Lummox County",
+      "areas": [
+        {
+          "nx": 0.5681,
+          "ny": 0.165,
+          "r": 0.0194
         }
       ]
     },
@@ -55969,6 +58327,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Balsero",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
         }
       ]
     },
@@ -56042,6 +58409,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Big Pine",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.425,
+          "ny": 0.634,
+          "r": 0.0103
+        }
       ]
     },
     {
@@ -56055,6 +58431,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Big Pine",
+      "region": "Mariana County",
+      "areas": [
+        {
+          "nx": 0.425,
+          "ny": 0.634,
+          "r": 0.0103
         }
       ]
     },
@@ -56084,6 +58469,15 @@
           "label": "Category",
           "value": "Variants"
         }
+      ],
+      "area": "Crosstown",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
       ]
     },
     {
@@ -56097,6 +58491,15 @@
         {
           "label": "Category",
           "value": "Variants"
+        }
+      ],
+      "area": "Peacock Estates",
+      "region": "Vice-Dale County",
+      "areas": [
+        {
+          "nx": 0.6122,
+          "ny": 0.6546,
+          "r": 0.0124
         }
       ]
     },
