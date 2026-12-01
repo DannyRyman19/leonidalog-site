@@ -1,5 +1,5 @@
 {
-  "version": 173,
+  "version": 174,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -48520,7 +48520,8 @@
       "nx": 0.5447,
       "ny": 0.1311,
       "region": "Lummox County",
-      "area": "Moreau"
+      "area": "Moreau",
+      "guide": "Moreau: at the highway patrol station, right by the police station."
     },
     {
       "id": "sv-26",
@@ -52285,6 +52286,125 @@
           "nx": 0.6257,
           "ny": 0.4436,
           "r": 0.0197
+        }
+      ]
+    },
+    {
+      "id": "sv-265",
+      "title": "Pegassi Raul's Tempesta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "guide": "Balsero: reward after finishing Randy's export list, waiting in the garage marked on the map.",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
+    },
+    {
+      "id": "sv-266",
+      "title": "Grotti Preziosa Cheetah",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Tequesta Retreat",
+      "guide": "Tequesta Retreat: in the underground car park of the Pegassi Residences, down the ramp left of the lobby. Ultimate Edition only; turns up from chapter 5.",
+      "areas": [
+        {
+          "nx": 0.661,
+          "ny": 0.578,
+          "r": 0.018
+        }
+      ]
+    },
+    {
+      "id": "sv-267",
+      "title": "Shitzu Typhoon Squalo",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "Washington Beach: pink-and-blue boat at the dock. Ultimate Edition only, and only during chapter 4 (missable).",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
+    },
+    {
+      "id": "sv-268",
+      "title": "Annis Venturas BLVD Elegy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "Crosstown: inside the GTA+ garage on Caledonia Boulevard. Needs GTA+; unlocks from chapter 3.",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
+    },
+    {
+      "id": "sv-269",
+      "title": "Grotti 1010 Cheetah",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "Salton: reward for photographing all five 1010 murals. In the keypad storage garage on the south tip of Salton (code 1010).",
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
+    },
+    {
+      "id": "sv-270",
+      "title": "Emperor Moses' Sultan",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: gift for finishing Moses' car list, in the small garage beside his main one.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-271",
+      "title": "Imponte Blazin' Phoenix",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "Hamlet: on the back of the white tow truck under the awning in the police impound, from chapter 1. Also a later fishing reward.",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
         }
       ]
     },
@@ -62103,22 +62223,22 @@
       {
         "name": "Side missions",
         "tier": "hundredPlus",
-        "color": "FFD166"
+        "color": "FF5C8A"
       },
       {
         "name": "Collections",
         "tier": "hundredPlus",
-        "color": "FF9E4A"
+        "color": "8B5CFF"
       },
       {
         "name": "Stunts",
         "tier": "hundredPlus",
-        "color": "FFB547"
+        "color": "FF8A3D"
       },
       {
         "name": "Vehicles",
         "tier": "hundredPlus",
-        "color": "F08A5D"
+        "color": "4AB3FF"
       }
     ],
     "milestones": [
@@ -62795,8 +62915,8 @@
       },
       {
         "id": "mp-standouts",
-        "text": "Find all 89 standout vehicles",
-        "target": 89,
+        "text": "Find all 275 standout vehicles",
+        "target": 275,
         "link": {
           "type": "category",
           "category": "standout-vehicles"
@@ -62940,8 +63060,8 @@
       },
       {
         "id": "mp-stick-ups",
-        "text": "Do all 107 stick ups",
-        "target": 107,
+        "text": "Do all 91 stick ups",
+        "target": 91,
         "link": {
           "type": "category",
           "category": "stick-ups"
