@@ -1,5 +1,5 @@
 {
-  "version": 171,
+  "version": 172,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5258,7 +5258,18 @@
       "category": "cards",
       "subgroup": "Vice City Flamingos",
       "spoiler": true,
-      "guide": "One of the 24 cards in the Vice City Flamingos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Flamingos set. Follow the map pin.",
+      "nx": 0.414,
+      "ny": 0.8948,
+      "areas": [
+        {
+          "nx": 0.414,
+          "ny": 0.8948,
+          "r": 0.008
+        }
+      ],
+      "region": "Mariana County",
+      "area": "Abismo Key"
     },
     {
       "id": "cd-01-03",
@@ -6468,7 +6479,18 @@
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
       "spoiler": true,
-      "guide": "One of the 30 cards in the Vice City Club De Futbol set. Follow the map pin."
+      "guide": "One of the 30 cards in the Vice City Club De Futbol set. Follow the map pin.",
+      "nx": 0.5613,
+      "ny": 0.7915,
+      "areas": [
+        {
+          "nx": 0.5613,
+          "ny": 0.7915,
+          "r": 0.008
+        }
+      ],
+      "region": "Mariana County",
+      "area": "Key Lento"
     },
     {
       "id": "cd-04-24",
@@ -8583,7 +8605,18 @@
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
       "spoiler": true,
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin.",
+      "nx": 0.206,
+      "ny": 0.3317,
+      "areas": [
+        {
+          "nx": 0.206,
+          "ny": 0.3317,
+          "r": 0.008
+        }
+      ],
+      "region": "Kelly County",
+      "area": "Sandbars"
     },
     {
       "id": "cd-12-02",
@@ -15072,7 +15105,14 @@
       "spoiler": true,
       "guide": "Key Lento: at the north end of the island, on the ground between two trees next to a fire hydrant.",
       "region": "Mariana County",
-      "area": "Key Lento"
+      "area": "Key Lento",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "fl-032",
@@ -15081,7 +15121,16 @@
       "spoiler": true,
       "guide": "Port Gellhorn: on the small island just west of town, on top of a rubbish heap under a dumped fridge.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "nx": 0.2662,
+      "ny": 0.3131,
+      "areas": [
+        {
+          "nx": 0.2662,
+          "ny": 0.3131,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-033",
@@ -15105,7 +15154,16 @@
       "spoiler": true,
       "guide": "Permit Keys: at the Beach Party Site, in and around the shack with the sunflower sign by the jetty.",
       "region": "Mariana County",
-      "area": "Permit Keys"
+      "area": "Permit Keys",
+      "nx": 0.3737,
+      "ny": 0.8364,
+      "areas": [
+        {
+          "nx": 0.3737,
+          "ny": 0.8364,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-035",
@@ -15114,7 +15172,16 @@
       "spoiler": true,
       "guide": "Mile Zero Air Station: south-west of the base by the unfinished bridge, inside a small cinderblock shack.",
       "region": "Mariana County",
-      "area": "Mile Zero Air Station"
+      "area": "Mile Zero Air Station",
+      "nx": 0.3621,
+      "ny": 0.8763,
+      "areas": [
+        {
+          "nx": 0.3621,
+          "ny": 0.8763,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-036",
@@ -15123,7 +15190,16 @@
       "spoiler": true,
       "guide": "Mile Zero Air Station: on the shore just south of the cinderblock shack, by the rocks near the unfinished bridge.",
       "region": "Mariana County",
-      "area": "Mile Zero Air Station"
+      "area": "Mile Zero Air Station",
+      "nx": 0.3612,
+      "ny": 0.8771,
+      "areas": [
+        {
+          "nx": 0.3612,
+          "ny": 0.8771,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-037",
@@ -15132,7 +15208,14 @@
       "spoiler": true,
       "guide": "Key Lento: west of Nifty Threads, in the front garden of a waterfront house, by the wooden fence and a stone birdbath.",
       "region": "Mariana County",
-      "area": "Key Lento"
+      "area": "Key Lento",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "fl-038",
@@ -15141,7 +15224,14 @@
       "spoiler": true,
       "guide": "Corsair Key: at the south tip, out in the swamp where the live flamingos stand.",
       "region": "Mariana County",
-      "area": "Corsair Key"
+      "area": "Corsair Key",
+      "areas": [
+        {
+          "nx": 0.6261,
+          "ny": 0.7193,
+          "r": 0.0326
+        }
+      ]
     },
     {
       "id": "fl-039",
@@ -15150,7 +15240,16 @@
       "spoiler": true,
       "guide": "Grassrivers: north of Gullet Marsh, lying in the water among plastic flamingos.",
       "region": "Mariana County",
-      "area": "Grassrivers"
+      "area": "Grassrivers",
+      "nx": 0.4951,
+      "ny": 0.6966,
+      "areas": [
+        {
+          "nx": 0.4951,
+          "ny": 0.6966,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-040",
@@ -15159,7 +15258,16 @@
       "spoiler": true,
       "guide": "Grassrivers: at the same spot north of Gullet Marsh, standing inside a box near the plastic flamingos.",
       "region": "Mariana County",
-      "area": "Grassrivers"
+      "area": "Grassrivers",
+      "nx": 0.4951,
+      "ny": 0.6966,
+      "areas": [
+        {
+          "nx": 0.4951,
+          "ny": 0.6966,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-041",
@@ -15168,7 +15276,16 @@
       "spoiler": true,
       "guide": "Watson Bay: south-east of Globe Oil, in a pit behind a boarded-up house.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "nx": 0.4315,
+      "ny": 0.6986,
+      "areas": [
+        {
+          "nx": 0.4315,
+          "ny": 0.6986,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-042",
@@ -15177,7 +15294,14 @@
       "spoiler": true,
       "guide": "Watson Bay: west of Pay'n'Spray, on a small deck between two buildings on the waterside road.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "fl-043",
@@ -15186,7 +15310,16 @@
       "spoiler": true,
       "guide": "Watson Bay: north of Jim's Mini Mart, in front of a house with flags on its balcony.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "nx": 0.4154,
+      "ny": 0.679,
+      "areas": [
+        {
+          "nx": 0.4154,
+          "ny": 0.679,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-044",
@@ -15195,7 +15328,14 @@
       "spoiler": true,
       "guide": "Watson Bay: north side of the bay, on the deck of a small white house on the north side of the road.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "areas": [
+        {
+          "nx": 0.4317,
+          "ny": 0.6906,
+          "r": 0.0325
+        }
+      ]
     },
     {
       "id": "fl-045",
@@ -15204,7 +15344,16 @@
       "spoiler": true,
       "guide": "Grassrivers: north-west of the Animal Crackers race start near Big Pine, in a cave between two small ponds.",
       "region": "Mariana County",
-      "area": "Grassrivers"
+      "area": "Grassrivers",
+      "nx": 0.4322,
+      "ny": 0.6479,
+      "areas": [
+        {
+          "nx": 0.4322,
+          "ny": 0.6479,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-046",
@@ -15213,7 +15362,14 @@
       "spoiler": true,
       "guide": "Capri: west of LTD Gas, in front of a row of closed-down shops.",
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "fl-047",
@@ -15222,7 +15378,14 @@
       "spoiler": true,
       "guide": "Capri: west of LTD Gas, under the north-east corner of the bridge.",
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "fl-049",
@@ -15240,7 +15403,14 @@
       "spoiler": true,
       "guide": "Belpoint: north end of the island, under the dock by the house standing in the water, near the lighthouse.",
       "region": "Mariana County",
-      "area": "Belpoint"
+      "area": "Belpoint",
+      "areas": [
+        {
+          "nx": 0.2493,
+          "ny": 0.5193,
+          "r": 0.0451
+        }
+      ]
     },
     {
       "id": "fl-051",
@@ -15249,7 +15419,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn, Gellhorn Ave: on the roof of a yellow bungalow, south-east of the water tower.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-052",
@@ -15258,7 +15435,16 @@
       "spoiler": true,
       "guide": "Port Gellhorn, Washburn Ave: in the back garden of the blue house across from the caged basketball court, where a group of flamingos are eating a gnome. Only one of them counts, so shoot them until it registers.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "nx": 0.3472,
+      "ny": 0.3186,
+      "areas": [
+        {
+          "nx": 0.3472,
+          "ny": 0.3186,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-053",
@@ -15267,7 +15453,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn: in the trailer park on Gellhorn Ave opposite La Cascara, in front of the small standalone white building.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-054",
@@ -15276,7 +15469,16 @@
       "spoiler": true,
       "guide": "Port Gellhorn, Ignatius Rd: in the drained pool in the back garden beside the house on stilts.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "nx": 0.3229,
+      "ny": 0.3414,
+      "areas": [
+        {
+          "nx": 0.3229,
+          "ny": 0.3414,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "fl-055",
@@ -15285,7 +15487,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn Flea Market at the drive-in on US-9: behind a blue tarp at the edge of the cinema.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-056",
@@ -15294,7 +15503,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn, Tanglewood Ln: among the potted plants outside a decorated trailer.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-057",
@@ -15303,7 +15519,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn, US-9: outside the small green bungalow just north of Burnout Scooters.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-058",
@@ -15312,7 +15535,14 @@
       "spoiler": true,
       "guide": "Port Gellhorn, Orchard Ave: by the front door of the last small house before Dirt Merchants.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "fl-059",
@@ -16599,7 +16829,14 @@
       "spoiler": true,
       "region": "Leonard County",
       "guide": "Waning Sands: inside Sands of Time, the retirement home in the middle of the Vinewood Beach strip. Go downstairs, past the pool table, and it's on the desk in the office.",
-      "area": "Waning Sands"
+      "area": "Waning Sands",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
     },
     {
       "id": "mt-26",
@@ -16640,7 +16877,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "guide": "Frampton Islands: on the west coast of the largest island. Guides say there's a second one a little further north, by the cliff.",
-      "area": "Frampton Islands"
+      "area": "Frampton Islands",
+      "areas": [
+        {
+          "nx": 0.5922,
+          "ny": 0.114,
+          "r": 0.029
+        }
+      ]
     },
     {
       "id": "mt-31",
@@ -16676,7 +16920,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Belpoint",
-      "guide": "Belpoint Island, west of Capri: tucked just under the wooden pier, close to the Santa statue. One guide puts it at the pier on the island's north side."
+      "guide": "Belpoint Island, west of Capri: tucked just under the wooden pier, close to the Santa statue. One guide puts it at the pier on the island's north side.",
+      "areas": [
+        {
+          "nx": 0.2493,
+          "ny": 0.5193,
+          "r": 0.0451
+        }
+      ]
     },
     {
       "id": "mt-35",
@@ -16689,7 +16940,14 @@
       "guideLinks": {
         "Bobcat Key Experimental Home": "wl-bobcat-key-experimental-home"
       },
-      "guide": "Bobcat Key, on the beach near the Bobcat Key Experimental Home: in the sand under the driftwood tree."
+      "guide": "Bobcat Key, on the beach near the Bobcat Key Experimental Home: in the sand under the driftwood tree.",
+      "areas": [
+        {
+          "nx": 0.3498,
+          "ny": 0.6216,
+          "r": 0.0436
+        }
+      ]
     },
     {
       "id": "mt-36",
@@ -16698,7 +16956,14 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: about halfway up the trail, in an impact crater beside a wrecked campsite."
+      "guide": "Mount Kalaga: about halfway up the trail, in an impact crater beside a wrecked campsite.",
+      "areas": [
+        {
+          "nx": 0.4906,
+          "ny": 0.1992,
+          "r": 0.0571
+        }
+      ]
     },
     {
       "id": "hl-01",
@@ -18294,7 +18559,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Lucia only. In the house of a man lost in a VR game, just north-west of Manatee's Rest in Key Lento: open the safe; the watch sits on the shelf in front of the bathroom."
+      "guide": "Lucia only. In the house of a man lost in a VR game, just north-west of Manatee's Rest in Key Lento: open the safe; the watch sits on the shelf in front of the bathroom.",
+      "areas": [
+        {
+          "nx": 0.5376,
+          "ny": 0.8395,
+          "r": 0.0482
+        }
+      ]
     },
     {
       "id": "wt-12",
@@ -18427,7 +18699,14 @@
       "area": "Salton",
       "guideLinks": {
         "Easter egg 50": "ee-50"
-      }
+      },
+      "areas": [
+        {
+          "nx": 0.5813,
+          "ny": 0.5423,
+          "r": 0.0291
+        }
+      ]
     },
     {
       "id": "wt-21",
@@ -18437,7 +18716,14 @@
       "spoiler": true,
       "guide": "In the penthouse of an Ocean Beach hotel: take the west lift up, then go out through the south-west door.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "areas": [
+        {
+          "nx": 0.7572,
+          "ny": 0.5092,
+          "r": 0.0455
+        }
+      ]
     },
     {
       "id": "wt-22",
@@ -18457,7 +18743,14 @@
       "spoiler": true,
       "guide": "In the airport terminal lost-and-found, on the public side before security.",
       "region": "Vice-Dale County",
-      "area": "VCIA Terminals"
+      "area": "VCIA Terminals",
+      "areas": [
+        {
+          "nx": 0.5529,
+          "ny": 0.5658,
+          "r": 0.0229
+        }
+      ]
     },
     {
       "id": "wt-24",
@@ -18477,7 +18770,14 @@
       "spoiler": true,
       "guide": "Capri, the last house at the end of Coconut Cove Ct: upstairs, on the TV stand.",
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "wt-26",
@@ -18497,7 +18797,14 @@
       "spoiler": true,
       "guide": "The mansion on the roundabout at the south tip of Catalan Key: climb onto the roof and drop onto the balcony to get in.",
       "region": "Vice-Dale County",
-      "area": "Catalan Key"
+      "area": "Catalan Key",
+      "areas": [
+        {
+          "nx": 0.6564,
+          "ny": 0.6305,
+          "r": 0.0316
+        }
+      ]
     },
     {
       "id": "wt-28",
@@ -18510,7 +18817,9 @@
       "area": "Vespucci Island",
       "guideLinks": {
         "Endowed": "mz-24"
-      }
+      },
+      "nx": 0.6916,
+      "ny": 0.4568
     },
     {
       "id": "wt-29",
@@ -18520,7 +18829,14 @@
       "spoiler": true,
       "guide": "The residence at the south-east end of Vespucci Island: on a table on an upper floor.",
       "region": "Vice-Dale County",
-      "area": "Vespucci Island"
+      "area": "Vespucci Island",
+      "areas": [
+        {
+          "nx": 0.6954,
+          "ny": 0.4654,
+          "r": 0.0131
+        }
+      ]
     },
     {
       "id": "wt-30",
@@ -18530,7 +18846,14 @@
       "spoiler": true,
       "guide": "In the north-west storage area of the port.",
       "region": "Vice-Dale County",
-      "area": "Port VC"
+      "area": "Port VC",
+      "areas": [
+        {
+          "nx": 0.7047,
+          "ny": 0.5513,
+          "r": 0.0313
+        }
+      ]
     },
     {
       "id": "sm-01",
@@ -18707,7 +19030,14 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "A tattoo magazine in the woods west of the Starlet Motel, Port Gellhorn: at the camp of shacks, sitting on a stack of stools in front of a trailer.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sm-13",
@@ -18768,7 +19098,14 @@
       "guideLinks": {
         "Easter egg 35": "ee-35"
       },
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.393,
+          "ny": 0.1855,
+          "r": 0.0186
+        }
+      ]
     },
     {
       "id": "sm-17",
@@ -18878,7 +19215,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "A makeup magazine for Lucia in Stockyard: go in the back entrance of Lot6, take the stairs up to the office, and it's on a table between the desks. Guides disagree on the floor (second or third), so check both. The police may turn up, so grab it quickly."
+      "guide": "A makeup magazine for Lucia in Stockyard: go in the back entrance of Lot6, take the stairs up to the office, and it's on a table between the desks. Guides disagree on the floor (second or third), so check both. The police may turn up, so grab it quickly.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.4328,
+          "r": 0.0091
+        }
+      ]
     },
     {
       "id": "sm-24",
@@ -18898,7 +19242,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "A hairstyle magazine for Lucia on the roof of the Albany Hotel in Washington Beach, next to the small rooftop pool. A helicopter is the easy way up."
+      "guide": "A hairstyle magazine for Lucia on the roof of the Albany Hotel in Washington Beach, next to the small rooftop pool. A helicopter is the easy way up.",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
     },
     {
       "id": "sm-26",
@@ -18908,7 +19259,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "A hairstyle magazine for Lucia in south-west La Perle: in the run-down apartment block behind the clothing store, go into ground-floor room 05; it's on the bed."
+      "guide": "A hairstyle magazine for Lucia in south-west La Perle: in the run-down apartment block behind the clothing store, go into ground-floor room 05; it's on the bed.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
+        }
+      ]
     },
     {
       "id": "sm-27",
@@ -18918,7 +19276,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Little Cuba",
-      "guide": "A makeup magazine for Lucia in Little Cuba: in the long green building with clothes painted on its walls, next to the Ammu-Nation, on a table in the office."
+      "guide": "A makeup magazine for Lucia in Little Cuba: in the long green building with clothes painted on its walls, next to the Ammu-Nation, on a table in the office.",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
+        }
+      ]
     },
     {
       "id": "sm-28",
@@ -18928,7 +19293,16 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A makeup magazine for Lucia at the Easy Inn motel on the north-east edge of Port Gellhorn: on the floor by the chairs at the pool."
+      "guide": "A makeup magazine for Lucia at the Easy Inn motel on the north-east edge of Port Gellhorn: on the floor by the chairs at the pool.",
+      "nx": 0.3634,
+      "ny": 0.3088,
+      "areas": [
+        {
+          "nx": 0.3634,
+          "ny": 0.3088,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "sm-29",
@@ -18938,7 +19312,14 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "A hairstyle magazine for Lucia on the west side of Capri: in the house just south of the radio tower, all the way up the stairs on the top floor. One guide puts it in a house in south-east Capri instead, so check there if it's missing."
+      "guide": "A hairstyle magazine for Lucia on the west side of Capri: in the house just south of the radio tower, all the way up the stairs on the top floor. One guide puts it in a house in south-east Capri instead, so check there if it's missing.",
+      "areas": [
+        {
+          "nx": 0.3215,
+          "ny": 0.5166,
+          "r": 0.0438
+        }
+      ]
     },
     {
       "id": "sm-30",
@@ -18948,7 +19329,16 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "A facial hair magazine for Jason at the Plaza Island Motel, in the middle of the southern Watson Bay island: on a table to the left inside the reception office."
+      "guide": "A facial hair magazine for Jason at the Plaza Island Motel, in the middle of the southern Watson Bay island: on a table to the left inside the reception office.",
+      "nx": 0.4128,
+      "ny": 0.6839,
+      "areas": [
+        {
+          "nx": 0.4128,
+          "ny": 0.6839,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "sm-31",
@@ -18958,7 +19348,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "A hairstyle magazine for Jason at the south end of Southside: in the alley between Mrs. B's and the red building next to it, go up the stairs to a white plastic chair; it's next to the chair."
+      "guide": "A hairstyle magazine for Jason at the south end of Southside: in the alley between Mrs. B's and the red building next to it, go up the stairs to a white plastic chair; it's next to the chair.",
+      "areas": [
+        {
+          "nx": 0.5766,
+          "ny": 0.6325,
+          "r": 0.0182
+        }
+      ]
     },
     {
       "id": "sm-32",
@@ -18968,7 +19365,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "A facial hair magazine for Jason in the hotel at the south end of Tequesta: take the lift to the Terrace floor, and it's on a beige bench in the terrace area."
+      "guide": "A facial hair magazine for Jason in the hotel at the south end of Tequesta: take the lift to the Terrace floor, and it's on a beige bench in the terrace area.",
+      "areas": [
+        {
+          "nx": 0.6266,
+          "ny": 0.5822,
+          "r": 0.0229
+        }
+      ]
     },
     {
       "id": "sm-33",
@@ -18978,7 +19382,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "A facial hair magazine for Jason in Balsero: on the couch just inside a white trailer."
+      "guide": "A facial hair magazine for Jason in Balsero: on the couch just inside a white trailer.",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
     },
     {
       "id": "sm-34",
@@ -18988,7 +19399,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Bayside",
-      "guide": "A hairstyle magazine for Jason in the park between Bayside and Panos Plaza: on one of the chess tables under the green canopy."
+      "guide": "A hairstyle magazine for Jason in the park between Bayside and Panos Plaza: on one of the chess tables under the green canopy.",
+      "areas": [
+        {
+          "nx": 0.6638,
+          "ny": 0.4561,
+          "r": 0.0274
+        }
+      ]
     },
     {
       "id": "sm-35",
@@ -19008,7 +19426,16 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "A hairstyle magazine for Jason at a run-down beach shack in west Port Gellhorn: up the stairs and round the balcony, on the floor next to the lounge chairs at the end."
+      "guide": "A hairstyle magazine for Jason at a run-down beach shack in west Port Gellhorn: up the stairs and round the balcony, on the floor next to the lounge chairs at the end.",
+      "nx": 0.3214,
+      "ny": 0.3402,
+      "areas": [
+        {
+          "nx": 0.3214,
+          "ny": 0.3402,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "sm-38",
@@ -19018,7 +19445,14 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "A hairstyle magazine for Jason in south-west Balsero, a short way south-west of the Lumberjack trailer: break into the blue house and it's on the table to the left of the sliding doors."
+      "guide": "A hairstyle magazine for Jason in south-west Balsero, a short way south-west of the Lumberjack trailer: break into the blue house and it's on the table to the left of the sliding doors.",
+      "areas": [
+        {
+          "nx": 0.555,
+          "ny": 0.4794,
+          "r": 0.037
+        }
+      ]
     },
     {
       "id": "sm-37",
@@ -19046,7 +19480,14 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "A tattoo magazine in Port Gellhorn: listen for metal music near the metal band's house. One guide puts it behind the yellow building on Gellhorn Ave with \"Welcome to Hellhouse\" painted on the wall, next to the back door.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
     },
     {
       "id": "sm-40",
@@ -19060,7 +19501,16 @@
       "guideLinks": {
         "Beach Party Site": "wc-beach-party-site"
       },
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "nx": 0.3737,
+      "ny": 0.8349,
+      "areas": [
+        {
+          "nx": 0.3737,
+          "ny": 0.8349,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "sm-41",
@@ -19071,7 +19521,14 @@
       "region": "Vice-Dale County",
       "area": "Hamlet",
       "guide": "A tattoo magazine in Hamlet: in the back yard with the wrestling ring, lying on the black couch beside the ring.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.5313,
+          "ny": 0.6896,
+          "r": 0.0331
+        }
+      ]
     },
     {
       "id": "sm-42",
@@ -19085,7 +19542,14 @@
       "guideLinks": {
         "Neptune Rises": "ws-19"
       },
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.7464,
+          "ny": 0.4252,
+          "r": 0.0397
+        }
+      ]
     },
     {
       "id": "sm-43",
@@ -19096,7 +19560,14 @@
       "region": "Kelly County",
       "area": "Ambrosia",
       "guide": "A tattoo magazine in Ambrosia: in the back yard of the Spaceship House. One guide says it only shows up after midnight.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
     },
     {
       "id": "sm-44",
@@ -19107,7 +19578,14 @@
       "region": "Lummox County",
       "area": "Bonanza",
       "guide": "A tattoo magazine in Bonanza. One guide places it near the Bonanza Harbor stunt jump.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.464,
+          "ny": 0.1098,
+          "r": 0.0243
+        }
+      ]
     },
     {
       "id": "sm-45",
@@ -19118,7 +19596,14 @@
       "region": "Lummox County",
       "area": "Grayson",
       "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane.",
-      "gameIcon": "tattoo"
+      "gameIcon": "tattoo",
+      "areas": [
+        {
+          "nx": 0.393,
+          "ny": 0.1855,
+          "r": 0.0186
+        }
+      ]
     },
     {
       "id": "sj-001",
@@ -51499,6 +51984,261 @@
           "nx": 0.7464,
           "ny": 0.4252,
           "r": 0.0397
+        }
+      ]
+    },
+    {
+      "id": "sv-250",
+      "title": "Rugger Henshaw Rhode",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: a boat moored on the Lake Leonida shore.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-251",
+      "title": "Maibatsu Independence Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Ambrosia: parked outside a bar on the edge of Lake Leonida.",
+      "areas": [
+        {
+          "nx": 0.5264,
+          "ny": 0.3334,
+          "r": 0.0448
+        }
+      ]
+    },
+    {
+      "id": "sv-252",
+      "title": "Maibatsu Donk Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: at the Dwindle Wood retirement community.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-253",
+      "title": "Maibatsu Lowrider Boomazoom",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: parked in Dwindle Wood.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-254",
+      "title": "Maibatsu Lowrider Caddy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: parked outside a house in Dwindle Wood.",
+      "areas": [
+        {
+          "nx": 0.651,
+          "ny": 0.2972,
+          "r": 0.0584
+        }
+      ]
+    },
+    {
+      "id": "sv-255",
+      "title": "Benefactor Freddie's Dubsta",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "North Leonard County",
+      "guide": "North Leonard County: reward from a side questline, kept in the fenced bunker compound on the west side.",
+      "areas": [
+        {
+          "nx": 0.5637,
+          "ny": 0.2497,
+          "r": 0.0321
+        }
+      ]
+    },
+    {
+      "id": "sv-256",
+      "title": "Progen Honeycomb Emerus",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "Crosstown: in the gated lot of the exotic car rental across the road from the hospital. Needs the Key Cloner.",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
+    },
+    {
+      "id": "sv-257",
+      "title": "Pegassi Lipgloss Vitello",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "Crosstown: same gated exotic car rental lot as the Honeycomb Emerus, across from the hospital.",
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
+    },
+    {
+      "id": "sv-258",
+      "title": "Western Malibu Zombie Bobber",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Tortoise Head Power Plant",
+      "guide": "Tortoise Head Power Plant: reward for the reactor secret at the power station east of Hamlet. Go between 19:00 and 06:00.",
+      "areas": [
+        {
+          "nx": 0.5924,
+          "ny": 0.7037,
+          "r": 0.017
+        }
+      ]
+    },
+    {
+      "id": "sv-259",
+      "title": "Grotti Status RSX",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Gellhorn International Raceway",
+      "guide": "Gellhorn International Raceway: on the back of a recovery truck at the raceway. Needs the Key Cloner.",
+      "areas": [
+        {
+          "nx": 0.3268,
+          "ny": 0.4305,
+          "r": 0.0288
+        }
+      ]
+    },
+    {
+      "id": "sv-260",
+      "title": "Dundreary Beast Chino",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Tallaloko",
+      "guide": "Tallaloko: at the luxury resort by the lake.",
+      "areas": [
+        {
+          "nx": 0.5681,
+          "ny": 0.165,
+          "r": 0.0194
+        }
+      ]
+    },
+    {
+      "id": "sv-261",
+      "title": "Bottcher Meteor Duster",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "North Kelly County",
+      "guide": "North Kelly County: a plane at the airstrip.",
+      "areas": [
+        {
+          "nx": 0.4863,
+          "ny": 0.2624,
+          "r": 0.0408
+        }
+      ]
+    },
+    {
+      "id": "sv-262",
+      "title": "Dundreary Sal's Chino",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: reward from a side encounter that starts near Complete Tools, with the follow-up just south of the Red Raccoon Diner.",
+      "areas": [
+        {
+          "nx": 0.3444,
+          "ny": 0.3311,
+          "r": 0.0386
+        }
+      ]
+    },
+    {
+      "id": "sv-263",
+      "title": "Annis Yago's Elegy",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "guide": "Little Cuba: starts as a battered '90 Elegy behind a family restaurant and is tuned at Euroform Automotive around the corner. Comes from the story.",
+      "areas": [
+        {
+          "nx": 0.6086,
+          "ny": 0.5216,
+          "r": 0.0166
+        }
+      ]
+    },
+    {
+      "id": "sv-264",
+      "title": "Nagasaki KD's SFB 1000",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "La Perle: comes from the story, then left in the alley behind the Pay'n'Spray.",
+      "areas": [
+        {
+          "nx": 0.6257,
+          "ny": 0.4436,
+          "r": 0.0197
         }
       ]
     },
