@@ -1,5 +1,5 @@
 {
-  "version": 183,
+  "version": 184,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -19651,18 +19651,13 @@
       "id": "wt-25",
       "title": "Crowex Ambassador",
       "category": "watches",
+      "nx": 0.2983,
+      "ny": 0.5051,
       "subgroup": "Mariana County",
       "spoiler": true,
       "guide": "Capri, the last house at the end of Coconut Cove Ct: upstairs, on the TV stand.",
       "region": "Mariana County",
-      "area": "Capri",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "area": "Capri"
     },
     {
       "id": "wt-26",
@@ -59034,8 +59029,8 @@
       ],
       "area": "Capri",
       "region": "Mariana County",
-      "nx": 0.3318,
-      "ny": 0.5314
+      "nx": 0.3319,
+      "ny": 0.5324
     },
     {
       "id": "wp-nitepower-az1200",
