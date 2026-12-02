@@ -1,5 +1,5 @@
 {
-  "version": 186,
+  "version": 187,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -11529,6 +11529,7 @@
     },
     {
       "id": "md-02",
+      "imageURL": "https://leonidalog.app/images/meditation/md-02.jpg",
       "title": "Smooth Sand (1 of 2)",
       "category": "meditation",
       "subgroup": "Mariana County",
@@ -11541,6 +11542,7 @@
     },
     {
       "id": "md-03",
+      "imageURL": "https://leonidalog.app/images/meditation/md-02.jpg",
       "title": "Smooth Sand (2 of 2)",
       "category": "meditation",
       "subgroup": "Mariana County",
@@ -14711,6 +14713,7 @@
     },
     {
       "id": "fl-001",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-001.jpg",
       "title": "Flamingo 1",
       "category": "flamingos",
       "spoiler": true,
@@ -14722,6 +14725,7 @@
     },
     {
       "id": "fl-002",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-002.jpg",
       "title": "Flamingo 2",
       "category": "flamingos",
       "spoiler": true,
@@ -14733,6 +14737,7 @@
     },
     {
       "id": "fl-003",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-003.jpg",
       "title": "Flamingo 3",
       "category": "flamingos",
       "spoiler": true,
@@ -14744,6 +14749,7 @@
     },
     {
       "id": "fl-004",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-004.jpg",
       "title": "Flamingo 4",
       "category": "flamingos",
       "spoiler": true,
@@ -14755,6 +14761,7 @@
     },
     {
       "id": "fl-005",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-005.jpg",
       "title": "Flamingo 5",
       "category": "flamingos",
       "spoiler": true,
@@ -14766,6 +14773,7 @@
     },
     {
       "id": "fl-006",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-006.jpg",
       "title": "Flamingo 6",
       "category": "flamingos",
       "spoiler": true,
@@ -14838,12 +14846,13 @@
     },
     {
       "id": "fl-012",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-012.jpg",
       "title": "Flamingo 12",
       "category": "flamingos",
       "spoiler": true,
       "nx": 0.3167,
       "ny": 0.52,
-      "guide": "Capri: outside the La Costa hotel on the beach, a couple of blocks southwest of Hair By Clair.",
+      "guide": "Capri: at the entrance to the La Costa hotel, on the lawn by the La Costa sign among some garden flamingos. Look for the one with the white beak.",
       "region": "Mariana County",
       "area": "Capri"
     },
@@ -15059,6 +15068,7 @@
     },
     {
       "id": "fl-030",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-030.jpg",
       "title": "Flamingo 30",
       "category": "flamingos",
       "spoiler": true,
@@ -15289,28 +15299,27 @@
     },
     {
       "id": "fl-049",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-049.jpg",
       "title": "Flamingo 49",
       "category": "flamingos",
       "spoiler": true,
-      "guide": "Belpoint: in the bay north-west of the island's houses, next to an overturned boat.",
+      "guide": "Belpoint: in the bay north-west of the island's houses, next to an overturned boat. Look for the one with the white beak.",
       "region": "Mariana County",
-      "area": "Belpoint"
+      "area": "Belpoint",
+      "nx": 0.2522,
+      "ny": 0.5434
     },
     {
       "id": "fl-050",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-050.jpg",
       "title": "Flamingo 50",
       "category": "flamingos",
+      "nx": 0.2316,
+      "ny": 0.5022,
       "spoiler": true,
-      "guide": "Belpoint: north end of the island, under the dock by the house standing in the water, near the lighthouse.",
+      "guide": "Belpoint: north end of the island, under the jetty of the shack on stilts, among the wooden crates.",
       "region": "Mariana County",
-      "area": "Belpoint",
-      "areas": [
-        {
-          "nx": 0.2493,
-          "ny": 0.5193,
-          "r": 0.0451
-        }
-      ]
+      "area": "Belpoint"
     },
     {
       "id": "fl-051",
@@ -16974,12 +16983,13 @@
     },
     {
       "id": "wl-17",
+      "imageURL": "https://leonidalog.app/images/waink/wl-17.jpg",
       "title": "Belpoint Lighthouse",
       "category": "waink",
       "subgroup": "Landmarks",
       "spoiler": true,
-      "nx": 0.271,
-      "ny": 0.5529,
+      "nx": 0.2711,
+      "ny": 0.5525,
       "guide": "Landmark 17. Scan it with WAiNK in Belpoint.",
       "region": "Mariana County",
       "area": "Belpoint",
@@ -57952,11 +57962,12 @@
     },
     {
       "id": "wp-turnt-nipper-38",
+      "imageURL": "https://leonidalog.app/images/weapons/turnt-nipper-38.jpg",
       "title": "Turnt Nipper .38",
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Nipper .38 variant sitting in the seat of a crashed paratrike caught in a tree at Bobcat Bight, at the north end of Bobcat Bay west of North Mariana County.",
+      "guide": "Nipper .38 variant sitting in the seat of a crashed paratrike caught in a tree at Bobcat Bight, at the north end of Bobcat Bay west of North Mariana County. Shoot the paratrike to bring it down, then take the pistol from the seat.",
       "stats": [
         {
           "label": "Category",
@@ -57966,7 +57977,17 @@
       "nx": 0.3034,
       "ny": 0.5618,
       "region": "Mariana County",
-      "area": "Bobcat Key"
+      "area": "Bobcat Key",
+      "gallery": [
+        {
+          "imageURL": "https://leonidalog.app/images/weapons/turnt-nipper-38-tree.jpg",
+          "caption": "The paratrike is caught high in a tree: shoot it to bring it down."
+        },
+        {
+          "imageURL": "https://leonidalog.app/images/weapons/turnt-nipper-38-down.jpg",
+          "caption": "Once it falls, the pistol is in the seat."
+        }
+      ]
     },
     {
       "id": "wp-zodiac-nipper-38",
