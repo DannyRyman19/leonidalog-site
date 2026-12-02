@@ -1,5 +1,5 @@
 {
-  "version": 182,
+  "version": 183,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5592,6 +5592,7 @@
     },
     {
       "id": "cd-02-03",
+      "imageURL": "https://leonidalog.app/images/cards/cd-02-03.jpg",
       "title": "Beck R. Heffer - Orange",
       "category": "cards",
       "subgroup": "Vice City Narcos",
@@ -5600,7 +5601,7 @@
       "ny": 0.354,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 24 cards in the Vice City Narcos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Narcos set. In a small office, on the desk by the computer and the cash box, opposite the water cooler."
     },
     {
       "id": "cd-02-04",
@@ -6665,15 +6666,16 @@
     },
     {
       "id": "cd-05-07",
+      "imageURL": "https://leonidalog.app/images/cards/cd-05-07.jpg",
       "title": "Christian Freeman - Silver",
       "category": "cards",
       "subgroup": "Liberty City Swingers",
       "spoiler": true,
-      "nx": 0.3533,
-      "ny": 0.3296,
+      "nx": 0.3519,
+      "ny": 0.3264,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 24 cards in the Liberty City Swingers set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Swingers set. At the Port Gellhorn Flea Market by the drive-in: on the floor under the big FLEA MARKET letters, by the camping chair and the cool box."
     },
     {
       "id": "cd-05-08",
@@ -8986,6 +8988,7 @@
     },
     {
       "id": "cd-13-07",
+      "imageURL": "https://leonidalog.app/images/cards/cd-13-07.jpg",
       "title": "Harley - Standard",
       "category": "cards",
       "subgroup": "Delights Dancers",
@@ -8994,7 +8997,7 @@
       "ny": 0.3489,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 18 cards in the Delights Dancers set. Follow the map pin."
+      "guide": "One of the 18 cards in the Delights Dancers set. In the club's red booth overlooking the dance floor, on the low table by the corner sofa."
     },
     {
       "id": "cd-13-08",
@@ -9341,15 +9344,16 @@
     },
     {
       "id": "cd-14-16",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-16.jpg",
       "title": "Kelly - Deep Red",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
       "spoiler": true,
-      "nx": 0.3485,
-      "ny": 0.3087,
+      "nx": 0.3486,
+      "ny": 0.3084,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. In a back bedroom, on the floor between the laundry basket and the chest of drawers."
     },
     {
       "id": "cd-14-17",
@@ -9900,6 +9904,7 @@
     },
     {
       "id": "cd-15-22",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-22.jpg",
       "title": "Lavinia - Deep Red",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9908,7 +9913,7 @@
       "ny": 0.2582,
       "region": "Kelly County",
       "area": "Draper Island",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In a back office, on the desk by the phone, above the drawers."
     },
     {
       "id": "cd-15-23",
@@ -15080,6 +15085,7 @@
     },
     {
       "id": "fl-032",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-032.jpg",
       "title": "Flamingo 32",
       "category": "flamingos",
       "spoiler": true,
@@ -15339,19 +15345,15 @@
     },
     {
       "id": "fl-053",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-053.jpg",
       "title": "Flamingo 53",
       "category": "flamingos",
+      "nx": 0.332,
+      "ny": 0.3307,
       "spoiler": true,
       "guide": "Port Gellhorn: in the trailer park on Gellhorn Ave opposite La Cascara, in front of the small standalone white building.",
       "region": "Kelly County",
-      "area": "Port Gellhorn",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "area": "Port Gellhorn"
     },
     {
       "id": "fl-054",
@@ -16812,6 +16814,7 @@
     },
     {
       "id": "mz-25",
+      "imageURL": "https://leonidalog.app/images/magazines/mz-25.jpg",
       "title": "Drive Shaft",
       "category": "magazines",
       "subgroup": "Kelly County",
@@ -19905,21 +19908,17 @@
     },
     {
       "id": "sm-12",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-12.jpg",
       "title": "Home Street Home",
       "category": "style-magazines",
+      "nx": 0.37,
+      "ny": 0.3614,
       "subgroup": "Tattoos",
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "A tattoo magazine in the woods west of the Starlet Motel, Port Gellhorn: at the camp of shacks, sitting on a stack of stools in front of a trailer.",
-      "gameIcon": "tattoo",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-13",
@@ -20164,6 +20163,7 @@
     },
     {
       "id": "sm-28",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-28.jpg",
       "title": "Smoky Blue Makeup",
       "category": "style-magazines",
       "subgroup": "Lucia",
@@ -21845,6 +21845,7 @@
     },
     {
       "id": "sj-draper-island",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-draper-island.jpg",
       "title": "Draper Island",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -21902,6 +21903,7 @@
     },
     {
       "id": "sj-axiom-house",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-axiom-house.jpg",
       "title": "Axiom House",
       "category": "stunt-jumps",
       "subgroup": "Kelly County",
@@ -59938,8 +59940,8 @@
           "value": "Variants"
         }
       ],
-      "nx": 0.372,
-      "ny": 0.3014,
+      "nx": 0.3715,
+      "ny": 0.3,
       "region": "Kelly County",
       "area": "Port Gellhorn"
     },
