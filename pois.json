@@ -1,5 +1,5 @@
 {
-  "version": 185,
+  "version": 186,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -14841,8 +14841,8 @@
       "title": "Flamingo 12",
       "category": "flamingos",
       "spoiler": true,
-      "nx": 0.3131,
-      "ny": 0.5272,
+      "nx": 0.3167,
+      "ny": 0.52,
       "guide": "Capri: outside the La Costa hotel on the beach, a couple of blocks southwest of Hair By Clair.",
       "region": "Mariana County",
       "area": "Capri"
