@@ -1,5 +1,5 @@
 {
-  "version": 188,
+  "version": 189,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -16375,8 +16375,8 @@
       "guide": "Grayson: just north-east of Ledford Motorcycle Workshop, in the front yard of the house.",
       "region": "Lummox County",
       "area": "Grayson",
-      "nx": 0.3945,
-      "ny": 0.1785
+      "nx": 0.3949,
+      "ny": 0.1788
     },
     {
       "id": "fl-122",
@@ -20465,19 +20465,14 @@
       "id": "sm-45",
       "title": "Fairyland Forest Gnome",
       "category": "style-magazines",
+      "nx": 0.3983,
+      "ny": 0.202,
       "subgroup": "Tattoos",
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
       "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane.",
-      "gameIcon": "tattoo",
-      "areas": [
-        {
-          "nx": 0.393,
-          "ny": 0.1855,
-          "r": 0.0186
-        }
-      ]
+      "gameIcon": "tattoo"
     },
     {
       "id": "sj-001",
