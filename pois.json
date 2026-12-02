@@ -1,5 +1,5 @@
 {
-  "version": 184,
+  "version": 185,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -8604,11 +8604,12 @@
     },
     {
       "id": "cd-12-01",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-01.jpg",
       "title": "Angel - Bronze",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
       "spoiler": true,
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin.",
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. At the end of the jetty, on the counter of the blue WELCOME hut.",
       "nx": 0.206,
       "ny": 0.3317,
       "areas": [
@@ -15264,35 +15265,27 @@
     },
     {
       "id": "fl-046",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-046.jpg",
       "title": "Flamingo 46",
       "category": "flamingos",
+      "nx": 0.3203,
+      "ny": 0.4977,
       "spoiler": true,
-      "guide": "Capri: west of LTD Gas, in front of a row of closed-down shops.",
+      "guide": "Capri: west of LTD Gas, outside the Grant Ashley Gallery in a row of shops. Look for the one with the white beak.",
       "region": "Mariana County",
-      "area": "Capri",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "area": "Capri"
     },
     {
       "id": "fl-047",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-047.jpg",
       "title": "Flamingo 47",
       "category": "flamingos",
+      "nx": 0.3144,
+      "ny": 0.4985,
       "spoiler": true,
       "guide": "Capri: west of LTD Gas, under the north-east corner of the bridge.",
       "region": "Mariana County",
-      "area": "Capri",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "area": "Capri"
     },
     {
       "id": "fl-049",
@@ -18805,6 +18798,7 @@
     },
     {
       "id": "wc-hovercraft-crash",
+      "imageURL": "https://leonidalog.app/images/waink/wc-hovercraft-crash.jpg",
       "title": "Hovercraft Crash",
       "category": "waink",
       "subgroup": "Curiosities",
@@ -19649,6 +19643,7 @@
     },
     {
       "id": "wt-25",
+      "imageURL": "https://leonidalog.app/images/watches/wt-25.jpg",
       "title": "Crowex Ambassador",
       "category": "watches",
       "nx": 0.2983,
@@ -19980,6 +19975,7 @@
     },
     {
       "id": "sm-17",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-17.jpg",
       "title": "Glide or Die Hovercraft",
       "category": "style-magazines",
       "subgroup": "Tattoos",
@@ -20178,13 +20174,14 @@
     },
     {
       "id": "sm-29",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-29.jpg",
       "title": "High Bun & MyMy Clip",
       "category": "style-magazines",
       "subgroup": "Lucia",
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "A hairstyle magazine for Lucia on the west side of Capri: in the house just south of the radio tower, all the way up the stairs on the top floor. One guide puts it in a house in south-east Capri instead, so check there if it's missing.",
+      "guide": "A hairstyle magazine for Lucia on the west side of Capri: in the house just south of the radio tower, all the way up the stairs on the top floor.",
       "nx": 0.3019,
       "ny": 0.513
     },
