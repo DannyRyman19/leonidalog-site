@@ -1,5 +1,5 @@
 {
-  "version": 187,
+  "version": 188,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -7072,15 +7072,16 @@
     },
     {
       "id": "cd-06-15",
+      "imageURL": "https://leonidalog.app/images/cards/cd-06-15.jpg",
       "title": "Noah Marcus - Gold",
       "category": "cards",
       "subgroup": "Liberty City Penetrators",
       "spoiler": true,
-      "nx": 0.2668,
-      "ny": 0.8589,
+      "nx": 0.2652,
+      "ny": 0.859,
       "region": "Mariana County",
       "area": "Riquezas Keys",
-      "guide": "One of the 24 cards in the Liberty City Penetrators set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Penetrators set. On a metal rooftop platform with railings above the mangroves, by the ladder."
     },
     {
       "id": "cd-06-16",
@@ -8712,6 +8713,7 @@
     },
     {
       "id": "cd-12-09",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-09.jpg",
       "title": "Beverly - Gold",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8720,7 +8722,7 @@
       "ny": 0.7984,
       "region": "Mariana County",
       "area": "Riquezas Keys",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. In a clearing among the mangroves, on the sand by the striped deckchair and the radio."
     },
     {
       "id": "cd-12-10",
@@ -9528,15 +9530,16 @@
     },
     {
       "id": "cd-14-30",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-30.jpg",
       "title": "Pricilla Pace - Silver",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
       "spoiler": true,
-      "nx": 0.3748,
-      "ny": 0.8358,
+      "nx": 0.3749,
+      "ny": 0.8352,
       "region": "Mariana County",
       "area": "Permit Keys",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Under the raised wooden hut on the beach, by the barrel."
     },
     {
       "id": "cd-14-31",
@@ -9856,6 +9859,7 @@
     },
     {
       "id": "cd-15-18",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-18.jpg",
       "title": "Jesenia - Silver",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -9864,7 +9868,7 @@
       "ny": 0.8265,
       "region": "Mariana County",
       "area": "Permit Keys",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. In the shallows by the shore, on the round red table among the bar stools in the water."
     },
     {
       "id": "cd-15-19",
@@ -14884,11 +14888,12 @@
     },
     {
       "id": "fl-015",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-015.jpg",
       "title": "Flamingo 15",
       "category": "flamingos",
       "spoiler": true,
-      "nx": 0.2678,
-      "ny": 0.8649,
+      "nx": 0.2676,
+      "ny": 0.867,
       "guide": "Riquezas Keys: inside a building on the big southwest island, the one with the radome.",
       "region": "Mariana County",
       "area": "Riquezas Keys"
@@ -15123,6 +15128,7 @@
     },
     {
       "id": "fl-034",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-034.jpg",
       "title": "Flamingo 34",
       "category": "flamingos",
       "spoiler": true,
@@ -17095,6 +17101,7 @@
     },
     {
       "id": "wc-fingerpost",
+      "imageURL": "https://leonidalog.app/images/waink/wc-fingerpost.jpg",
       "title": "Fingerpost",
       "category": "waink",
       "subgroup": "Curiosities",
@@ -17457,53 +17464,34 @@
     },
     {
       "id": "mt-06",
+      "imageURL": "https://leonidalog.app/images/meteorites/mt-06.jpg",
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.27,
-      "ny": 0.8875,
-      "guide": "Burg Facility west of Mile Zero Air Station: dive to the hatch under the yellow buoy, then open the safe on the counter with code 80085.",
-      "areas": [
-        {
-          "nx": 0.27,
-          "ny": 0.8875,
-          "r": 0.033
-        }
-      ]
+      "nx": 0.2306,
+      "ny": 0.8664,
+      "guide": "Burg Facility west of Mile Zero Air Station: dive to the hatch under the yellow buoy, then open the safe on the counter with code 80085."
     },
     {
       "id": "mt-07",
+      "imageURL": "https://leonidalog.app/images/meteorites/mt-07.jpg",
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.27,
-      "ny": 0.8875,
-      "guide": "Burg Facility west of Mile Zero Air Station: a second meteorite rests on the seabed under the facility. Reported by one guide so far.",
-      "areas": [
-        {
-          "nx": 0.27,
-          "ny": 0.8875,
-          "r": 0.033
-        }
-      ]
+      "nx": 0.2306,
+      "ny": 0.8664,
+      "guide": "Burg Facility west of Mile Zero Air Station: a second meteorite rests on the seabed under the facility."
     },
     {
       "id": "mt-08",
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.32,
-      "ny": 0.8035,
+      "nx": 0.289,
+      "ny": 0.7683,
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
-      "guide": "Burg Facility north of Mile Zero Air Station: inside the station, lying on the table. Reported by one guide so far.",
-      "areas": [
-        {
-          "nx": 0.32,
-          "ny": 0.8035,
-          "r": 0.033
-        }
-      ]
+      "guide": "Burg Facility north of Mile Zero Air Station: inside the station, lying on the table. Reported by one guide so far."
     },
     {
       "id": "mt-09",
@@ -17784,12 +17772,15 @@
     },
     {
       "id": "mt-32",
+      "imageURL": "https://leonidalog.app/images/meteorites/mt-32.jpg",
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Burg Facility 3, underwater west of Wild Hog Point by the sand bars: inside the station, on the counter next to the action figures. Two guides say the other Burg stations hold meteorites; the exact spot comes from one of them."
+      "guide": "Burg Facility 3, underwater west of Wild Hog Point by the sand bars: inside the station, on the counter next to the action figures.",
+      "nx": 0.1866,
+      "ny": 0.3611
     },
     {
       "id": "mt-33",
@@ -17851,6 +17842,29 @@
           "r": 0.0571
         }
       ]
+    },
+    {
+      "id": "mt-37",
+      "imageURL": "https://leonidalog.app/images/meteorites/mt-37.jpg",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "nx": 0.2306,
+      "ny": 0.8664,
+      "guide": "Burg Facility west of Mile Zero Air Station: on the seabed by the station's entrance, next to a big glowing red rock. It's the third meteorite here, with the one in the safe and the one under the station.",
+      "region": "Mariana County"
+    },
+    {
+      "id": "mt-38",
+      "imageURL": "https://leonidalog.app/images/meteorites/mt-38.jpg",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "nx": 0.3828,
+      "ny": 0.6765,
+      "guide": "Underwater off Bobcat Key: on the seabed right next to the Bobcat Key Carcass, the giant skeleton. Bring scuba gear.",
+      "region": "Mariana County",
+      "area": "Bobcat Key"
     },
     {
       "id": "hl-01",
@@ -18481,14 +18495,15 @@
     },
     {
       "id": "wl-riquezas-keys-radome",
+      "imageURL": "https://leonidalog.app/images/waink/wl-riquezas-keys-radome.jpg",
       "title": "Riquezas Keys Radome",
       "category": "waink",
       "subgroup": "Landmarks",
       "spoiler": true,
       "region": "Mariana County",
       "area": "Riquezas Keys",
-      "nx": 0.2657,
-      "ny": 0.8682,
+      "nx": 0.2659,
+      "ny": 0.8677,
       "guide": "Landmark 10. Scan it with WAiNK: the big dome in a small facility on the south side of the large southwestern Riquezas Keys island.",
       "slot": 10
     },
@@ -18918,14 +18933,15 @@
     },
     {
       "id": "wc-beach-party-site",
+      "imageURL": "https://leonidalog.app/images/waink/wc-beach-party-site.jpg",
       "title": "Beach Party Site",
       "category": "waink",
       "subgroup": "Curiosities",
       "spoiler": true,
       "region": "Mariana County",
       "area": "Permit Keys",
-      "nx": 0.375,
-      "ny": 0.8363,
+      "nx": 0.3752,
+      "ny": 0.8359,
       "guide": "Curiosity 8. Scan it with WAiNK: on the large central island of the Permit Keys, just northeast of the Fingerpost, where people party on the beach by wooden huts. Scan the hut with the orange Fizzazz sign.",
       "slot": 8,
       "guideLinks": {
@@ -20355,6 +20371,7 @@
     },
     {
       "id": "sm-40",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-40.jpg",
       "title": "The Freedom Raft",
       "category": "style-magazines",
       "subgroup": "Tattoos",
@@ -20366,15 +20383,8 @@
         "Beach Party Site": "wc-beach-party-site"
       },
       "gameIcon": "tattoo",
-      "nx": 0.3737,
-      "ny": 0.8349,
-      "areas": [
-        {
-          "nx": 0.3737,
-          "ny": 0.8349,
-          "r": 0.008
-        }
-      ]
+      "nx": 0.3736,
+      "ny": 0.8349
     },
     {
       "id": "sm-41",
@@ -57962,7 +57972,7 @@
     },
     {
       "id": "wp-turnt-nipper-38",
-      "imageURL": "https://leonidalog.app/images/weapons/turnt-nipper-38.jpg",
+      "imageURL": "https://leonidalog.app/images/weapons/turnt-nipper-38-tree.jpg",
       "title": "Turnt Nipper .38",
       "category": "weapons",
       "subgroup": "Variants",
@@ -58472,7 +58482,13 @@
         }
       ],
       "area": "Port Gellhorn",
-      "region": "Kelly County"
+      "region": "Kelly County",
+      "gallery": [
+        {
+          "imageURL": "https://leonidalog.app/images/weapons/couch-potato-mustang-357.jpg",
+          "caption": "Shoot the ropes to drop the couch out of the tree, then sit on it."
+        }
+      ]
     },
     {
       "id": "wp-honky-tonk-mustang-357",
@@ -58921,6 +58937,7 @@
     },
     {
       "id": "wp-smuggler-gorse-425",
+      "imageURL": "https://leonidalog.app/images/weapons/smuggler-gorse-425.jpg",
       "title": "Smuggler Gorse 425",
       "category": "weapons",
       "subgroup": "Variants",
@@ -59337,6 +59354,7 @@
     },
     {
       "id": "wp-drug-mule-kz-59",
+      "imageURL": "https://leonidalog.app/images/weapons/drug-mule-kz-59.jpg",
       "title": "Drug Mule KZ-59",
       "category": "weapons",
       "subgroup": "Variants",
@@ -59351,7 +59369,13 @@
       "nx": 0.3001,
       "ny": 0.794,
       "region": "Mariana County",
-      "area": "Riquezas Keys"
+      "area": "Riquezas Keys",
+      "gallery": [
+        {
+          "imageURL": "https://leonidalog.app/images/weapons/drug-mule-kz-59.jpg",
+          "caption": "Dive down to the sunken speedboat: the rifle is underneath it."
+        }
+      ]
     },
     {
       "id": "wp-la-polilla-negra-kz-59",
@@ -60624,21 +60648,15 @@
     },
     {
       "id": "uw-01",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-01.jpg",
       "title": "Burg Facility 1",
       "category": "underwater",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
       "guide": "One of the 33 underwater discoveries, in Mariana County. West of Mile Zero Air Station, south of the Riquezas Keys. You can go inside through a hatch: the safe there opens with 80085 and holds a meteorite you can sell to Kenton.",
-      "nx": 0.27,
-      "ny": 0.8875,
-      "areas": [
-        {
-          "nx": 0.27,
-          "ny": 0.8875,
-          "r": 0.033
-        }
-      ]
+      "nx": 0.2306,
+      "ny": 0.8664
     },
     {
       "id": "uw-02",
@@ -60928,6 +60946,7 @@
     },
     {
       "id": "uw-25",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-25.jpg",
       "title": "Burg Facility 4",
       "category": "underwater",
       "subgroup": "Mariana County",
@@ -60935,69 +60954,89 @@
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
       "guide": "One of the 33 underwater discoveries, in Mariana County. North of Mile Zero Air Station, off the south-west coast just above the military base.",
-      "nx": 0.32,
-      "ny": 0.8035,
-      "areas": [
+      "nx": 0.289,
+      "ny": 0.7683,
+      "gallery": [
         {
-          "nx": 0.32,
-          "ny": 0.8035,
-          "r": 0.033
+          "imageURL": "https://leonidalog.app/images/underwater/uw-25-inside.jpg",
+          "caption": "Inside the station, through the hatch."
         }
       ]
     },
     {
       "id": "uw-26",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-26.jpg",
       "title": "Leonida Bay Carcass",
       "category": "underwater",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.3765,
+      "ny": 0.7157
     },
     {
       "id": "uw-27",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-27.jpg",
       "title": "Bobcat Key Carcass",
       "category": "underwater",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.3828,
+      "ny": 0.6765,
+      "area": "Bobcat Key"
     },
     {
       "id": "uw-28",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-28.jpg",
       "title": "Aquatic Bones",
       "category": "underwater",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.2944,
+      "ny": 0.662
     },
     {
       "id": "uw-29",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-29.jpg",
       "title": "Capri Sound Carcass",
       "category": "underwater",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.2807,
+      "ny": 0.5542,
+      "area": "Belpoint"
     },
     {
       "id": "uw-30",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-30.jpg",
       "title": "Burg Facility 3",
       "category": "underwater",
       "subgroup": "Kelly County",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "One of the 33 underwater discoveries, in Kelly County. West of Wild Hog Point, out by the sand bars."
+      "guide": "One of the 33 underwater discoveries, in Kelly County. West of Wild Hog Point, out by the sand bars.",
+      "nx": 0.1866,
+      "ny": 0.3611
     },
     {
       "id": "uw-31",
+      "imageURL": "https://leonidalog.app/images/underwater/uw-31.jpg",
       "title": "Selfie Circle",
       "category": "underwater",
       "subgroup": "Kelly County",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "One of the 33 underwater discoveries, in Kelly County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Kelly County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.2714,
+      "ny": 0.4313,
+      "area": "Gellhorn"
     },
     {
       "id": "uw-32",
