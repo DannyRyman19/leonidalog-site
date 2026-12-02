@@ -1,5 +1,5 @@
 {
-  "version": 181,
+  "version": 182,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -14801,14 +14801,7 @@
       "ny": 0.8548,
       "guide": "Key Lento: in the garden of the odd-looking house in the middle of the island.",
       "region": "Mariana County",
-      "area": "Key Lento",
-      "areas": [
-        {
-          "nx": 0.5248,
-          "ny": 0.8548,
-          "r": 0.008
-        }
-      ]
+      "area": "Key Lento"
     },
     {
       "id": "fl-010",
@@ -14872,14 +14865,7 @@
       "ny": 0.8989,
       "guide": "Abismo Key: on the southeast shore.",
       "region": "Mariana County",
-      "area": "Abismo Key",
-      "areas": [
-        {
-          "nx": 0.4625,
-          "ny": 0.8989,
-          "r": 0.008
-        }
-      ]
+      "area": "Abismo Key"
     },
     {
       "id": "fl-015",
@@ -14901,14 +14887,7 @@
       "ny": 0.7758,
       "guide": "Grassrivers: on the sandbar island south of Cottonmouth Lake.",
       "region": "Grassrivers",
-      "area": "Grassrivers",
-      "areas": [
-        {
-          "nx": 0.4775,
-          "ny": 0.7758,
-          "r": 0.008
-        }
-      ]
+      "area": "Grassrivers"
     },
     {
       "id": "fl-017",
@@ -14939,14 +14918,7 @@
       "ny": 0.1164,
       "guide": "Featherstone Islands: on the sandbar off the south shore of the north island, facing the wooded island.",
       "region": "Lummox County",
-      "area": "Featherstone Islands",
-      "areas": [
-        {
-          "nx": 0.3987,
-          "ny": 0.1164,
-          "r": 0.008
-        }
-      ]
+      "area": "Featherstone Islands"
     },
     {
       "id": "fl-020",
@@ -15037,14 +15009,7 @@
       "ny": 0.8175,
       "guide": "Key Lento: behind the mailbox near the Kahuna shop.",
       "region": "Mariana County",
-      "area": "Key Lento",
-      "areas": [
-        {
-          "nx": 0.5608,
-          "ny": 0.8175,
-          "r": 0.008
-        }
-      ]
+      "area": "Key Lento"
     },
     {
       "id": "fl-027",
@@ -15055,14 +15020,7 @@
       "ny": 0.8335,
       "guide": "Key Lento: against the fence of a house on Sunset Dr, mixed in with the garden flamingos. Look for the one with the white beak.",
       "region": "Mariana County",
-      "area": "Key Lento",
-      "areas": [
-        {
-          "nx": 0.5312,
-          "ny": 0.8335,
-          "r": 0.008
-        }
-      ]
+      "area": "Key Lento"
     },
     {
       "id": "fl-028",
@@ -15129,14 +15087,7 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "nx": 0.2662,
-      "ny": 0.3131,
-      "areas": [
-        {
-          "nx": 0.2662,
-          "ny": 0.3131,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.3131
     },
     {
       "id": "fl-033",
@@ -15162,14 +15113,7 @@
       "region": "Mariana County",
       "area": "Permit Keys",
       "nx": 0.3737,
-      "ny": 0.8364,
-      "areas": [
-        {
-          "nx": 0.3737,
-          "ny": 0.8364,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.8364
     },
     {
       "id": "fl-035",
@@ -15180,14 +15124,7 @@
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
       "nx": 0.3621,
-      "ny": 0.8763,
-      "areas": [
-        {
-          "nx": 0.3621,
-          "ny": 0.8763,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.8763
     },
     {
       "id": "fl-036",
@@ -15198,14 +15135,7 @@
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
       "nx": 0.3612,
-      "ny": 0.8771,
-      "areas": [
-        {
-          "nx": 0.3612,
-          "ny": 0.8771,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.8771
     },
     {
       "id": "fl-037",
@@ -15248,14 +15178,7 @@
       "region": "Mariana County",
       "area": "Grassrivers",
       "nx": 0.4951,
-      "ny": 0.6966,
-      "areas": [
-        {
-          "nx": 0.4951,
-          "ny": 0.6966,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.6966
     },
     {
       "id": "fl-040",
@@ -15266,14 +15189,7 @@
       "region": "Mariana County",
       "area": "Grassrivers",
       "nx": 0.4951,
-      "ny": 0.6966,
-      "areas": [
-        {
-          "nx": 0.4951,
-          "ny": 0.6966,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.6966
     },
     {
       "id": "fl-041",
@@ -15284,14 +15200,7 @@
       "region": "Mariana County",
       "area": "Watson Bay",
       "nx": 0.4315,
-      "ny": 0.6986,
-      "areas": [
-        {
-          "nx": 0.4315,
-          "ny": 0.6986,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.6986
     },
     {
       "id": "fl-042",
@@ -15318,14 +15227,7 @@
       "region": "Mariana County",
       "area": "Watson Bay",
       "nx": 0.4154,
-      "ny": 0.679,
-      "areas": [
-        {
-          "nx": 0.4154,
-          "ny": 0.679,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.679
     },
     {
       "id": "fl-044",
@@ -15352,14 +15254,7 @@
       "region": "Mariana County",
       "area": "Grassrivers",
       "nx": 0.4322,
-      "ny": 0.6479,
-      "areas": [
-        {
-          "nx": 0.4322,
-          "ny": 0.6479,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.6479
     },
     {
       "id": "fl-046",
@@ -15587,14 +15482,7 @@
       "region": "Vice-Dale County",
       "area": "Hamlet",
       "nx": 0.5333,
-      "ny": 0.6813,
-      "areas": [
-        {
-          "nx": 0.5333,
-          "ny": 0.6813,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.6813
     },
     {
       "id": "fl-064",
@@ -15781,14 +15669,7 @@
       "region": "Vice-Dale County",
       "area": "Salton",
       "nx": 0.6126,
-      "ny": 0.5569,
-      "areas": [
-        {
-          "nx": 0.6126,
-          "ny": 0.5569,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.5569
     },
     {
       "id": "fl-076",
@@ -15863,14 +15744,7 @@
       "region": "Vice-Dale County",
       "area": "Balsero",
       "nx": 0.5322,
-      "ny": 0.4965,
-      "areas": [
-        {
-          "nx": 0.5322,
-          "ny": 0.4965,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.4965
     },
     {
       "id": "fl-081",
@@ -15945,14 +15819,7 @@
       "region": "Vice-Dale County",
       "area": "Rockridge",
       "nx": 0.6104,
-      "ny": 0.493,
-      "areas": [
-        {
-          "nx": 0.6104,
-          "ny": 0.493,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.493
     },
     {
       "id": "fl-086",
@@ -15979,14 +15846,7 @@
       "region": "Vice-Dale County",
       "area": "Crosstown",
       "nx": 0.6347,
-      "ny": 0.479,
-      "areas": [
-        {
-          "nx": 0.6347,
-          "ny": 0.479,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.479
     },
     {
       "id": "fl-088",
@@ -16061,14 +15921,7 @@
       "region": "Vice-Dale County",
       "area": "Decor District",
       "nx": 0.6562,
-      "ny": 0.4192,
-      "areas": [
-        {
-          "nx": 0.6562,
-          "ny": 0.4192,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.4192
     },
     {
       "id": "fl-093",
@@ -16175,14 +16028,7 @@
       "region": "Kelly County",
       "area": "Buckskin Swamp",
       "nx": 0.4741,
-      "ny": 0.4585,
-      "areas": [
-        {
-          "nx": 0.4741,
-          "ny": 0.4585,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.4585
     },
     {
       "id": "fl-100",
@@ -16317,14 +16163,7 @@
       "region": "Leonard County",
       "area": "Belville",
       "nx": 0.6046,
-      "ny": 0.3783,
-      "areas": [
-        {
-          "nx": 0.6046,
-          "ny": 0.3783,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.3783
     },
     {
       "id": "fl-109",
@@ -16527,14 +16366,7 @@
       "region": "Lummox County",
       "area": "Grayson",
       "nx": 0.3945,
-      "ny": 0.1785,
-      "areas": [
-        {
-          "nx": 0.3945,
-          "ny": 0.1785,
-          "r": 0.008
-        }
-      ]
+      "ny": 0.1785
     },
     {
       "id": "fl-122",
@@ -17588,36 +17420,22 @@
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.339,
-      "ny": 0.818,
+      "nx": 0.3394,
+      "ny": 0.8178,
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
-      "guide": "Goose Key: next to the strange creature carcass in the scrub along the north shore of Mile Zero Air Station. Reported by one guide so far.",
-      "areas": [
-        {
-          "nx": 0.339,
-          "ny": 0.818,
-          "r": 0.033
-        }
-      ]
+      "guide": "Goose Key: next to the strange creature carcass in the scrub along the north shore of Mile Zero Air Station. Reported by one guide so far."
     },
     {
       "id": "mt-04",
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.4427,
-      "ny": 0.758,
+      "nx": 0.4431,
+      "ny": 0.7581,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Wetman Bay: next to the strange creature carcass on the sandy south shore of a central island. Reported by one guide so far.",
-      "areas": [
-        {
-          "nx": 0.4427,
-          "ny": 0.758,
-          "r": 0.033
-        }
-      ]
+      "guide": "Wetman Bay: next to the strange creature carcass on the sandy south shore of a central island. Reported by one guide so far."
     },
     {
       "id": "mt-05",
@@ -17814,18 +17632,11 @@
       "title": "Meteorite",
       "category": "meteorites",
       "spoiler": true,
-      "nx": 0.4061,
-      "ny": 0.121,
+      "nx": 0.4069,
+      "ny": 0.1207,
       "region": "Lummox County",
       "area": "Featherstone Islands",
-      "guide": "Featherstone Islands: right up against the Wreck of the Meerwunder, under the fallen mast. Reported by one guide so far.",
-      "areas": [
-        {
-          "nx": 0.4061,
-          "ny": 0.121,
-          "r": 0.033
-        }
-      ]
+      "guide": "Featherstone Islands: right up against the Wreck of the Meerwunder, under the fallen mast. Reported by one guide so far."
     },
     {
       "id": "mt-17",
@@ -17903,13 +17714,8 @@
       "region": "Leonard County",
       "guide": "Waning Sands: inside Sands of Time, the retirement home in the middle of the Vinewood Beach strip. Go downstairs, past the pool table, and it's on the desk in the office.",
       "area": "Waning Sands",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "nx": 0.6873,
+      "ny": 0.3063
     },
     {
       "id": "mt-26",
@@ -17925,7 +17731,9 @@
       "category": "meteorites",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "Off the coast east of Kenton's, out from the southern tip of the island there (south of the crashed yacht): dive to the helicopter wreck and look under it."
+      "guide": "Off the coast east of Kenton's, out from the southern tip of the island there (south of the crashed yacht): dive to the helicopter wreck and look under it.",
+      "nx": 0.5951,
+      "ny": 0.8294
     },
     {
       "id": "mt-28",
@@ -20173,13 +19981,8 @@
         "Easter egg 35": "ee-35"
       },
       "gameIcon": "tattoo",
-      "areas": [
-        {
-          "nx": 0.393,
-          "ny": 0.1855,
-          "r": 0.0186
-        }
-      ]
+      "nx": 0.3841,
+      "ny": 0.1878
     },
     {
       "id": "sm-17",
@@ -20387,13 +20190,8 @@
       "region": "Mariana County",
       "area": "Capri",
       "guide": "A hairstyle magazine for Lucia on the west side of Capri: in the house just south of the radio tower, all the way up the stairs on the top floor. One guide puts it in a house in south-east Capri instead, so check there if it's missing.",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "nx": 0.3019,
+      "ny": 0.513
     },
     {
       "id": "sm-30",
@@ -50390,13 +50188,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "Port Gellhorn: outside a convenience store.",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3429,
+      "ny": 0.3477
     },
     {
       "id": "sv-90",
@@ -50407,13 +50200,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "Port Gellhorn: in a garage.",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.388,
+      "ny": 0.3031
     },
     {
       "id": "sv-91",
@@ -50424,13 +50212,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "Port Gellhorn: in a lock-up.",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3504,
+      "ny": 0.3063
     },
     {
       "id": "sv-92",
@@ -50441,13 +50224,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "Port Gellhorn: outside a bargain store.",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3423,
+      "ny": 0.3476
     },
     {
       "id": "sv-93",
@@ -50526,13 +50304,8 @@
       "region": "Mariana County",
       "area": "Capri",
       "guide": "Capri: at a luxury residence.",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "nx": 0.2994,
+      "ny": 0.4996
     },
     {
       "id": "sv-98",
@@ -50560,13 +50333,8 @@
       "region": "Mariana County",
       "area": "Capri",
       "guide": "Capri: in a hotel parking lot.",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "nx": 0.3381,
+      "ny": 0.5168
     },
     {
       "id": "sv-100",
@@ -50594,13 +50362,8 @@
       "region": "Mariana County",
       "area": "Capri",
       "guide": "Capri: in a garage.",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "nx": 0.2977,
+      "ny": 0.497
     },
     {
       "id": "sv-102",
@@ -50645,13 +50408,8 @@
       "region": "Mariana County",
       "area": "Key Lento",
       "guide": "Key Lento: an elderly resident's car, parked at their home.",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5696,
+      "ny": 0.8089
     },
     {
       "id": "sv-105",
@@ -50696,13 +50454,8 @@
       "region": "Mariana County",
       "area": "Key Lento",
       "guide": "Key Lento: at a house left wrecked after a party.",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5764,
+      "ny": 0.7946
     },
     {
       "id": "sv-108",
@@ -50730,13 +50483,8 @@
       "region": "Mariana County",
       "area": "Key Lento",
       "guide": "Key Lento: in a yard.",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5586,
+      "ny": 0.8205
     },
     {
       "id": "sv-110",
@@ -50747,13 +50495,8 @@
       "region": "Mariana County",
       "area": "Key Lento",
       "guide": "Key Lento: at a private club.",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5081,
+      "ny": 0.855
     },
     {
       "id": "sv-111",
@@ -50815,13 +50558,8 @@
       "region": "Mariana County",
       "area": "Watson Bay",
       "guide": "Watson Bay: at the marina.",
-      "areas": [
-        {
-          "nx": 0.4317,
-          "ny": 0.6906,
-          "r": 0.0325
-        }
-      ]
+      "nx": 0.4413,
+      "ny": 0.6889
     },
     {
       "id": "sv-115",
@@ -50849,13 +50587,8 @@
       "region": "Kelly County",
       "area": "Gellhorn",
       "guide": "Gellhorn: in the raceway garage.",
-      "areas": [
-        {
-          "nx": 0.357,
-          "ny": 0.4115,
-          "r": 0.0773
-        }
-      ]
+      "nx": 0.333,
+      "ny": 0.402
     },
     {
       "id": "sv-117",
@@ -50900,13 +50633,8 @@
       "region": "Vice-Dale County",
       "area": "La Perle",
       "guide": "La Perle: inside a shipping container.",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "nx": 0.6202,
+      "ny": 0.4612
     },
     {
       "id": "sv-120",
@@ -51053,13 +50781,8 @@
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
       "guide": "Rialto Islands: in a garage.",
-      "areas": [
-        {
-          "nx": 0.6948,
-          "ny": 0.4653,
-          "r": 0.0254
-        }
-      ]
+      "nx": 0.6956,
+      "ny": 0.4693
     },
     {
       "id": "sv-129",
@@ -51070,13 +50793,8 @@
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
       "guide": "Rialto Islands: at a luxury villa.",
-      "areas": [
-        {
-          "nx": 0.6948,
-          "ny": 0.4653,
-          "r": 0.0254
-        }
-      ]
+      "nx": 0.6926,
+      "ny": 0.4587
     },
     {
       "id": "sv-130",
@@ -51104,13 +50822,8 @@
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
       "guide": "Rialto Islands: at a residence.",
-      "areas": [
-        {
-          "nx": 0.6948,
-          "ny": 0.4653,
-          "r": 0.0254
-        }
-      ]
+      "nx": 0.7144,
+      "ny": 0.4631
     },
     {
       "id": "sv-132",
@@ -51138,13 +50851,8 @@
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
       "guide": "Rialto Islands: at a wealthy home.",
-      "areas": [
-        {
-          "nx": 0.6948,
-          "ny": 0.4653,
-          "r": 0.0254
-        }
-      ]
+      "nx": 0.6847,
+      "ny": 0.4644
     },
     {
       "id": "sv-134",
@@ -51155,13 +50863,8 @@
       "region": "Vice-Dale County",
       "area": "Starfish Island",
       "guide": "Starfish Island: at a luxury residence.",
-      "areas": [
-        {
-          "nx": 0.7073,
-          "ny": 0.5004,
-          "r": 0.0155
-        }
-      ]
+      "nx": 0.7146,
+      "ny": 0.4955
     },
     {
       "id": "sv-135",
@@ -51172,13 +50875,8 @@
       "region": "Vice-Dale County",
       "area": "Starfish Island",
       "guide": "Starfish Island: in a garage.",
-      "areas": [
-        {
-          "nx": 0.7073,
-          "ny": 0.5004,
-          "r": 0.0155
-        }
-      ]
+      "nx": 0.7117,
+      "ny": 0.505
     },
     {
       "id": "sv-136",
@@ -51189,13 +50887,8 @@
       "region": "Vice-Dale County",
       "area": "Starfish Island",
       "guide": "Starfish Island: at Dante Fresh's mansion.",
-      "areas": [
-        {
-          "nx": 0.7073,
-          "ny": 0.5004,
-          "r": 0.0155
-        }
-      ]
+      "nx": 0.7004,
+      "ny": 0.5089
     },
     {
       "id": "sv-137",
@@ -51223,13 +50916,8 @@
       "region": "Vice-Dale County",
       "area": "Starfish Island",
       "guide": "Starfish Island: at a wealthy residence.",
-      "areas": [
-        {
-          "nx": 0.7073,
-          "ny": 0.5004,
-          "r": 0.0155
-        }
-      ]
+      "nx": 0.6999,
+      "ny": 0.5044
     },
     {
       "id": "sv-139",
@@ -51359,13 +51047,8 @@
       "region": "Vice-Dale County",
       "area": "Hamlet",
       "guide": "Hamlet: in the junkyard.",
-      "areas": [
-        {
-          "nx": 0.5313,
-          "ny": 0.6896,
-          "r": 0.0331
-        }
-      ]
+      "nx": 0.5232,
+      "ny": 0.7044
     },
     {
       "id": "sv-147",
@@ -51631,13 +51314,8 @@
       "region": "Mariana County",
       "area": "North Mariana County",
       "guide": "North Mariana County: in a container.",
-      "areas": [
-        {
-          "nx": 0.4419,
-          "ny": 0.5847,
-          "r": 0.0582
-        }
-      ]
+      "nx": 0.475,
+      "ny": 0.6304
     },
     {
       "id": "sv-163",
@@ -51699,13 +51377,8 @@
       "region": "Vice-Dale County",
       "area": "Tequesta",
       "guide": "Tequesta: outside the hotel in Tequesta Retreat.",
-      "areas": [
-        {
-          "nx": 0.6266,
-          "ny": 0.5822,
-          "r": 0.0229
-        }
-      ]
+      "nx": 0.6522,
+      "ny": 0.5884
     },
     {
       "id": "sv-167",
@@ -51733,13 +51406,8 @@
       "region": "Kelly County",
       "area": "Wild Hog Point",
       "guide": "Wild Hog Point: parked outside a home.",
-      "areas": [
-        {
-          "nx": 0.2881,
-          "ny": 0.3696,
-          "r": 0.0346
-        }
-      ]
+      "nx": 0.2895,
+      "ny": 0.3557
     },
     {
       "id": "sv-169",
@@ -51767,13 +51435,8 @@
       "region": "Kelly County",
       "area": "Wild Hog Point",
       "guide": "Wild Hog Point: in a hangar.",
-      "areas": [
-        {
-          "nx": 0.2881,
-          "ny": 0.3696,
-          "r": 0.0346
-        }
-      ]
+      "nx": 0.3093,
+      "ny": 0.3535
     },
     {
       "id": "sv-171",
@@ -51835,13 +51498,8 @@
       "region": "Vice-Dale County",
       "area": "Downtown",
       "guide": "Downtown: on top of New Quay Plaza.",
-      "areas": [
-        {
-          "nx": 0.643,
-          "ny": 0.5281,
-          "r": 0.0321
-        }
-      ]
+      "nx": 0.6461,
+      "ny": 0.5398
     },
     {
       "id": "sv-175",
@@ -52396,13 +52054,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guide": "Port Gellhorn: at a local resident's home.",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3519,
+      "ny": 0.3097
     },
     {
       "id": "sv-208",
@@ -53110,13 +52763,8 @@
       "region": "Vice-Dale County",
       "area": "Washington Beach",
       "guide": "Washington Beach: at the Y Hotel.",
-      "areas": [
-        {
-          "nx": 0.7464,
-          "ny": 0.4252,
-          "r": 0.0397
-        }
-      ]
+      "nx": 0.7685,
+      "ny": 0.45
     },
     {
       "id": "sv-250",
@@ -53246,13 +52894,8 @@
       "region": "Vice-Dale County",
       "area": "Crosstown",
       "guide": "Crosstown: same gated exotic car rental lot as the Honeycomb Emerus, across from the hospital.",
-      "areas": [
-        {
-          "nx": 0.6323,
-          "ny": 0.4749,
-          "r": 0.0165
-        }
-      ]
+      "nx": 0.6302,
+      "ny": 0.484
     },
     {
       "id": "sv-258",
@@ -57083,7 +56726,11 @@
           "value": "52 of 53"
         }
       ],
-      "slot": 52
+      "slot": 52,
+      "nx": 0.55,
+      "ny": 0.4686,
+      "region": "Vice-Dale County",
+      "area": "Balsero"
     },
     {
       "id": "wp-hawk-little-morgan",
@@ -57533,7 +57180,11 @@
       "slot": 1,
       "guideLinks": {
         "Nipper .38": "wp-scorpio-nipper-38"
-      }
+      },
+      "nx": 0.563,
+      "ny": 0.8045,
+      "region": "Mariana County",
+      "area": "Key Lento"
     },
     {
       "id": "wp-stoner-k17-mcd",
@@ -57667,13 +57318,8 @@
       "slot": 31,
       "area": "Key Lento",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5367,
+      "ny": 0.8298
     },
     {
       "id": "wp-dazzler-dw-9",
@@ -57772,13 +57418,8 @@
       "slot": 44,
       "area": "Port Gellhorn",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3266,
+      "ny": 0.3292
     },
     {
       "id": "wp-gutterball-moreland-850",
@@ -57833,13 +57474,8 @@
       "slot": 67,
       "area": "Port Gellhorn",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3512,
+      "ny": 0.3661
     },
     {
       "id": "wp-darknite-drifter",
@@ -57882,7 +57518,11 @@
       "slot": 73,
       "guideLinks": {
         "Shrewsbury Drifter": "wp-shrewsbury-drifter"
-      }
+      },
+      "nx": 0.3323,
+      "ny": 0.3259,
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
     },
     {
       "id": "wp-clunker-556",
@@ -58000,13 +57640,8 @@
       "slot": 95,
       "area": "Port Gellhorn",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.3527,
+      "ny": 0.3116
     },
     {
       "id": "wp-kingfishers-w-22",
@@ -58201,7 +57836,11 @@
       ],
       "guideLinks": {
         "Duke 1922": "wp-duke-1922"
-      }
+      },
+      "nx": 0.5524,
+      "ny": 0.6969,
+      "region": "Vice-Dale County",
+      "area": "Hamlet"
     },
     {
       "id": "wp-gils-kalinga-50",
@@ -58288,7 +57927,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.3926,
+      "ny": 0.8628,
+      "region": "Mariana County",
+      "area": "Permit Keys"
     },
     {
       "id": "wp-low-point-nipper-38",
@@ -58325,7 +57968,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.3034,
+      "ny": 0.5618,
+      "region": "Mariana County",
+      "area": "Bobcat Key"
     },
     {
       "id": "wp-zodiac-nipper-38",
@@ -58378,13 +58025,8 @@
       ],
       "area": "Hamlet",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5313,
-          "ny": 0.6896,
-          "r": 0.0331
-        }
-      ]
+      "nx": 0.5524,
+      "ny": 0.6977
     },
     {
       "id": "wp-the-guardian-es18",
@@ -58433,13 +58075,8 @@
       ],
       "area": "Manifest Canyon",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3958,
-          "ny": 0.2674,
-          "r": 0.0372
-        }
-      ]
+      "nx": 0.4318,
+      "ny": 0.2824
     },
     {
       "id": "wp-ptt-youngin-k17",
@@ -58492,13 +58129,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.542,
+      "ny": 0.4586
     },
     {
       "id": "wp-dumpster-k17-mcd",
@@ -58543,13 +58175,8 @@
       ],
       "area": "Downtown",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.643,
-          "ny": 0.5281,
-          "r": 0.0321
-        }
-      ]
+      "nx": 0.6374,
+      "ny": 0.5162
     },
     {
       "id": "wp-brainwasher-1922",
@@ -58597,13 +58224,8 @@
       ],
       "area": "East Lummox County",
       "region": "Lummox County",
-      "areas": [
-        {
-          "nx": 0.587,
-          "ny": 0.157,
-          "r": 0.0335
-        }
-      ]
+      "nx": 0.5599,
+      "ny": 0.1288
     },
     {
       "id": "wp-marthas-1922",
@@ -58620,13 +58242,8 @@
       ],
       "area": "Moreau",
       "region": "Lummox County",
-      "areas": [
-        {
-          "nx": 0.4917,
-          "ny": 0.1397,
-          "r": 0.0388
-        }
-      ]
+      "nx": 0.4926,
+      "ny": 0.1196
     },
     {
       "id": "wp-montys-1922",
@@ -58654,7 +58271,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.6534,
+      "ny": 0.4442,
+      "region": "Vice-Dale County",
+      "area": "Bayside"
     },
     {
       "id": "wp-russos-1922",
@@ -58697,13 +58318,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.5395,
+      "ny": 0.4582
     },
     {
       "id": "wp-convict-kalinga-50",
@@ -58717,7 +58333,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.4213,
+      "ny": 0.4232,
+      "region": "Kelly County",
+      "area": "Gellhorn"
     },
     {
       "id": "wp-iron-oak-wcr-1",
@@ -58780,13 +58400,8 @@
       ],
       "area": "Bonanza",
       "region": "Lummox County",
-      "areas": [
-        {
-          "nx": 0.464,
-          "ny": 0.1098,
-          "r": 0.0243
-        }
-      ]
+      "nx": 0.4698,
+      "ny": 0.1117
     },
     {
       "id": "wp-ride-free-h-l-38",
@@ -58821,14 +58436,9 @@
       ],
       "area": "Ambrosia",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.5264,
-          "ny": 0.3334,
-          "r": 0.0448
-        }
-      ],
-      "needs": "ultimate"
+      "needs": "ultimate",
+      "nx": 0.5055,
+      "ny": 0.3152
     },
     {
       "id": "wp-couch-potato-mustang-357",
@@ -58864,13 +58474,8 @@
       ],
       "area": "Southside",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "nx": 0.5806,
+      "ny": 0.6503
     },
     {
       "id": "wp-kingfishers-akulus",
@@ -58960,13 +58565,8 @@
       ],
       "area": "Ocean Beach",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.7572,
-          "ny": 0.5092,
-          "r": 0.0455
-        }
-      ]
+      "nx": 0.7661,
+      "ny": 0.5066
     },
     {
       "id": "wp-roxys-w-10",
@@ -59029,13 +58629,8 @@
       ],
       "area": "Tequesta",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6266,
-          "ny": 0.5822,
-          "r": 0.0229
-        }
-      ]
+      "nx": 0.6115,
+      "ny": 0.5871
     },
     {
       "id": "wp-marabunta-grande-type-9",
@@ -59070,13 +58665,8 @@
       ],
       "area": "Salton",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5813,
-          "ny": 0.5423,
-          "r": 0.0291
-        }
-      ]
+      "nx": 0.6017,
+      "ny": 0.5576
     },
     {
       "id": "wp-conspiracist-type-9",
@@ -59093,13 +58683,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.5501,
+      "ny": 0.4685
     },
     {
       "id": "wp-eris-fresh-dsg",
@@ -59116,13 +58701,8 @@
       ],
       "area": "Southside",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "nx": 0.5855,
+      "ny": 0.6183
     },
     {
       "id": "wp-chronic-vatra",
@@ -59189,13 +58769,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.5839,
+      "ny": 0.5063
     },
     {
       "id": "wp-furry-dw-9",
@@ -59235,13 +58810,8 @@
       ],
       "area": "Pelican Valley",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.4814,
-          "ny": 0.7194,
-          "r": 0.0306
-        }
-      ]
+      "nx": 0.4699,
+      "ny": 0.734
     },
     {
       "id": "wp-guardia-brothers-vf5",
@@ -59290,13 +58860,8 @@
       ],
       "area": "Belville",
       "region": "Leonard County",
-      "areas": [
-        {
-          "nx": 0.6111,
-          "ny": 0.3587,
-          "r": 0.0586
-        }
-      ]
+      "nx": 0.5745,
+      "ny": 0.3868
     },
     {
       "id": "wp-cpd-moreland-850",
@@ -59351,7 +58916,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.3642,
+      "ny": 0.8216,
+      "region": "Mariana County",
+      "area": "Permit Keys"
     },
     {
       "id": "wp-basher-gorse-425",
@@ -59368,13 +58937,8 @@
       ],
       "area": "Port Gellhorn",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.3444,
-          "ny": 0.3311,
-          "r": 0.0386
-        }
-      ]
+      "nx": 0.353,
+      "ny": 0.3588
     },
     {
       "id": "wp-dirty-drifter",
@@ -59414,13 +58978,8 @@
       ],
       "area": "Hamlet",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5313,
-          "ny": 0.6896,
-          "r": 0.0331
-        }
-      ]
+      "nx": 0.5446,
+      "ny": 0.7084
     },
     {
       "id": "wp-backdoor-hobo",
@@ -59437,13 +58996,8 @@
       ],
       "area": "La Perle",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "nx": 0.614,
+      "ny": 0.4612
     },
     {
       "id": "wp-final-chapter-shortstraw",
@@ -59478,13 +59032,8 @@
       ],
       "area": "Capri",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.3215,
-          "ny": 0.5166,
-          "r": 0.0438
-        }
-      ]
+      "nx": 0.3318,
+      "ny": 0.5314
     },
     {
       "id": "wp-nitepower-az1200",
@@ -59501,13 +59050,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.5408,
+      "ny": 0.4591
     },
     {
       "id": "wp-throttler-verro",
@@ -59560,13 +59104,8 @@
       ],
       "area": "Rockridge",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6007,
-          "ny": 0.4813,
-          "r": 0.0204
-        }
-      ]
+      "nx": 0.6077,
+      "ny": 0.495
     },
     {
       "id": "wp-final-chapter-kvga-12",
@@ -59624,13 +59163,8 @@
       ],
       "area": "Key Lento",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5275,
+      "ny": 0.8395
     },
     {
       "id": "wp-cockroach-xtreme-556",
@@ -59647,13 +59181,8 @@
       ],
       "area": "Tequesta",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6266,
-          "ny": 0.5822,
-          "r": 0.0229
-        }
-      ]
+      "nx": 0.622,
+      "ny": 0.5745
     },
     {
       "id": "wp-cold-war-556",
@@ -59670,13 +59199,8 @@
       ],
       "area": "Big Pine",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.425,
-          "ny": 0.634,
-          "r": 0.0103
-        }
-      ]
+      "nx": 0.3845,
+      "ny": 0.6084
     },
     {
       "id": "wp-grx-556",
@@ -59739,13 +59263,8 @@
       ],
       "area": "Southside",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "nx": 0.5806,
+      "ny": 0.651
     },
     {
       "id": "wp-kingpin-heathen",
@@ -59780,13 +59299,8 @@
       ],
       "area": "Ocean Beach",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.7572,
-          "ny": 0.5092,
-          "r": 0.0455
-        }
-      ]
+      "nx": 0.754,
+      "ny": 0.4587
     },
     {
       "id": "wp-la-polilla-negra-vf-g1",
@@ -59818,7 +59332,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.3001,
+      "ny": 0.794,
+      "region": "Mariana County",
+      "area": "Riquezas Keys"
     },
     {
       "id": "wp-la-polilla-negra-kz-59",
@@ -59874,13 +59392,8 @@
       ],
       "area": "Waning Sands",
       "region": "Leonard County",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "nx": 0.6321,
+      "ny": 0.3091
     },
     {
       "id": "wp-san4san-kz-59",
@@ -59915,13 +59428,8 @@
       ],
       "area": "Little Cuba",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6086,
-          "ny": 0.5216,
-          "r": 0.0166
-        }
-      ]
+      "nx": 0.6086,
+      "ny": 0.5201
     },
     {
       "id": "wp-guardia-brothers-fra",
@@ -59956,13 +59464,8 @@
       ],
       "area": "Moreau",
       "region": "Lummox County",
-      "areas": [
-        {
-          "nx": 0.4917,
-          "ny": 0.1397,
-          "r": 0.0388
-        }
-      ]
+      "nx": 0.4793,
+      "ny": 0.154
     },
     {
       "id": "wp-mossy-mediator",
@@ -59979,13 +59482,8 @@
       ],
       "area": "Southwind",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.3492,
-          "ny": 0.8463,
-          "r": 0.0112
-        }
-      ]
+      "nx": 0.3493,
+      "ny": 0.8447
     },
     {
       "id": "wp-copperheads-w-14",
@@ -60025,13 +59523,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "nx": 0.5387,
+      "ny": 0.4591
     },
     {
       "id": "wp-hunters-laird-350",
@@ -60048,13 +59541,8 @@
       ],
       "area": "Grassrivers",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.4505,
-          "ny": 0.6909,
-          "r": 0.0721
-        }
-      ]
+      "nx": 0.4395,
+      "ny": 0.712
     },
     {
       "id": "wp-twins-laird-350",
@@ -60068,7 +59556,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5392,
+      "ny": 0.1874,
+      "region": "Lummox County",
+      "area": "Dawson Dam"
     },
     {
       "id": "wp-cruel-huntsmans-sm-69",
@@ -60085,13 +59577,8 @@
       ],
       "area": "Pelican Valley",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.4814,
-          "ny": 0.7194,
-          "r": 0.0306
-        }
-      ]
+      "nx": 0.4914,
+      "ny": 0.7316
     },
     {
       "id": "wp-fincredible-laird-350",
@@ -60108,13 +59595,8 @@
       ],
       "area": "Watson Bay",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.4317,
-          "ny": 0.6906,
-          "r": 0.0325
-        }
-      ]
+      "nx": 0.4276,
+      "ny": 0.6957
     },
     {
       "id": "wp-firebreak-sm-69",
@@ -60128,7 +59610,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.5127,
+      "ny": 0.1784,
+      "region": "Lummox County",
+      "area": "Dawson Dam"
     },
     {
       "id": "wp-gun-nut-sms-01",
@@ -60145,13 +59631,8 @@
       ],
       "area": "Key Lento",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.5376,
-          "ny": 0.8395,
-          "r": 0.0482
-        }
-      ]
+      "nx": 0.5314,
+      "ny": 0.8522
     },
     {
       "id": "wp-iaa-sms-01",
@@ -60168,13 +59649,8 @@
       ],
       "area": "Washington Beach",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.7464,
-          "ny": 0.4252,
-          "r": 0.0397
-        }
-      ]
+      "nx": 0.7433,
+      "ny": 0.3951
     },
     {
       "id": "wp-fib-sm-69",
@@ -60191,13 +59667,8 @@
       ],
       "area": "Vice Beach",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.7361,
-          "ny": 0.4812,
-          "r": 0.0821
-        }
-      ]
+      "nx": 0.755,
+      "ny": 0.4118
     },
     {
       "id": "wp-internal-affairs-ff-sr",
@@ -60238,7 +59709,11 @@
       "guideLinks": {
         "Fairview FF-50": "wp-fairview-ff-50",
         "Easter egg 18": "ee-18"
-      }
+      },
+      "nx": 0.5383,
+      "ny": 0.0896,
+      "region": "Lummox County",
+      "area": "Hyde Island"
     },
     {
       "id": "wp-franciscos-lmg-6",
@@ -60269,13 +59744,8 @@
       ],
       "area": "Port VC",
       "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.7047,
-          "ny": 0.5513,
-          "r": 0.0313
-        }
-      ]
+      "nx": 0.7185,
+      "ny": 0.5383
     },
     {
       "id": "wp-brontasaurus-bat",
@@ -60292,13 +59762,8 @@
       ],
       "area": "Frogswater",
       "region": "Kelly County",
-      "areas": [
-        {
-          "nx": 0.4603,
-          "ny": 0.3179,
-          "r": 0.0408
-        }
-      ]
+      "nx": 0.4474,
+      "ny": 0.3326
     },
     {
       "id": "wp-shark-knife",
@@ -60326,7 +59791,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.441,
+      "ny": 0.3933,
+      "region": "Kelly County",
+      "area": "Emerald Springs"
     },
     {
       "id": "wp-tallaloko-knife",
@@ -60363,7 +59832,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.3381,
+      "ny": 0.6132,
+      "region": "Mariana County",
+      "area": "Bobcat Key"
     },
     {
       "id": "wp-pocketblast-dsg",
@@ -60464,7 +59937,11 @@
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "nx": 0.372,
+      "ny": 0.3014,
+      "region": "Kelly County",
+      "area": "Port Gellhorn"
     },
     {
       "id": "wp-shack-attack-w-14",
@@ -60493,13 +59970,8 @@
       ],
       "area": "Big Pine",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.425,
-          "ny": 0.634,
-          "r": 0.0103
-        }
-      ]
+      "nx": 0.3917,
+      "ny": 0.5999
     },
     {
       "id": "wp-donnies-knife",
@@ -60516,13 +59988,8 @@
       ],
       "area": "Big Pine",
       "region": "Mariana County",
-      "areas": [
-        {
-          "nx": 0.425,
-          "ny": 0.634,
-          "r": 0.0103
-        }
-      ]
+      "nx": 0.4128,
+      "ny": 0.618
     },
     {
       "id": "wp-cursed-knife",
@@ -61293,7 +60760,9 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
+      "nx": 0.5934,
+      "ny": 0.8812
     },
     {
       "id": "uw-11",
@@ -61524,15 +60993,8 @@
       "region": "Vice-Dale County",
       "guide": "One of the 33 underwater discoveries, in Vice-Dale County. Take a boat out and dive down to it; scuba gear helps on the deeper ones.",
       "revealedTitle": "Kraken Sculpture",
-      "nx": 0.738,
-      "ny": 0.63,
-      "areas": [
-        {
-          "nx": 0.738,
-          "ny": 0.63,
-          "r": 0.033
-        }
-      ]
+      "nx": 0.7194,
+      "ny": 0.6635
     },
     {
       "id": "uw-33",
@@ -61572,7 +61034,11 @@
           "imageURL": "https://leonidalog.app/images/easter-eggs/ee-01-beam.jpg",
           "caption": "Walk her back to her car and the UFO takes you too."
         }
-      ]
+      ],
+      "nx": 0.3888,
+      "ny": 0.3475,
+      "region": "Kelly County",
+      "area": "Gellhorn"
     },
     {
       "id": "ee-02",
@@ -61581,7 +61047,11 @@
       "spoiler": true,
       "guide": "A creature sighting on a road south of Hamlet.",
       "revealedTitle": "Bigfoot",
-      "revealedGuide": "Drive the road south of Hamlet and look for Bigfoot feeding on a deer on the road. Follow him on foot into the swamp to an effigy in green mist and stand in the mist until you black out; he comes to look at you and you wake up nearby. It works without Kirk's missions."
+      "revealedGuide": "Drive the road south of Hamlet and look for Bigfoot feeding on a deer on the road. Follow him on foot into the swamp to an effigy in green mist and stand in the mist until you black out; he comes to look at you and you wake up nearby. It works without Kirk's missions.",
+      "nx": 0.5221,
+      "ny": 0.717,
+      "region": "Mariana County",
+      "area": "Grassrivers"
     },
     {
       "id": "ee-03",
@@ -62566,7 +62036,11 @@
       "spoiler": true,
       "guide": "A puzzle at an abandoned building deep in the swamp, open as soon as you can roam freely.",
       "revealedTitle": "The giant crab research station",
-      "revealedGuide": "Take a boat to the abandoned research station with tall antennas in Pelican Valley, Gullet Marsh. Turn the power on at the breaker box out back, find the password CLEAVES carved into the bedroom floor and use it on the computer. Clues around the station give the safe code ($1,100 inside) and then the keypad code for a shack on the water, where the scientist's crab experiments ended badly. Inside are $10,000 in marked bills and the Crabshack VF5 SMG."
+      "revealedGuide": "Take a boat to the abandoned research station with tall antennas in Pelican Valley, Gullet Marsh. Turn the power on at the breaker box out back, find the password CLEAVES carved into the bedroom floor and use it on the computer. Clues around the station give the safe code ($1,100 inside) and then the keypad code for a shack on the water, where the scientist's crab experiments ended badly. Inside are $10,000 in marked bills and the Crabshack VF5 SMG.",
+      "nx": 0.4723,
+      "ny": 0.7323,
+      "region": "Mariana County",
+      "area": "Pelican Valley"
     },
     {
       "id": "ee-08",
@@ -62575,7 +62049,11 @@
       "spoiler": true,
       "guide": "A nod to a TV show at an apartment block in Vice Beach, open from the start of free roam.",
       "revealedTitle": "Dexter's apartment",
-      "revealedGuide": "Go to Trinity Apartments, a small light-blue block with a round stairwell on Washington Island, Vice Beach. Dexter Morgan's door is the corner flat at the west end of the second-floor walkway, facing the water (you can't go in). Climb to the roof for his kill kit, and steal the Lure Predator boat moored nearby, a stand-in for his Slice of Life."
+      "revealedGuide": "Go to Trinity Apartments, a small light-blue block with a round stairwell on Washington Island, Vice Beach. Dexter Morgan's door is the corner flat at the west end of the second-floor walkway, facing the water (you can't go in). Climb to the roof for his kill kit, and steal the Lure Predator boat moored nearby, a stand-in for his Slice of Life.",
+      "nx": 0.7401,
+      "ny": 0.4193,
+      "region": "Vice-Dale County",
+      "area": "Washington Island"
     },
     {
       "id": "ee-09",
@@ -62778,7 +62256,9 @@
       "region": "Vice-Dale County",
       "guide": "A nod to a famous horror novel, waiting in a lift lobby in an Ocean Beach building.",
       "revealedTitle": "The Pennywise elevator",
-      "revealedGuide": "Go into the Haymarket building in Ocean Beach and turn left from reception to the lifts. The left lift has a red balloon on it and is out of order, so call the right one: it arrives stuffed with balloons. Step in and let the doors close. The light cuts out and a clown appears for a moment before vanishing. There's no reward."
+      "revealedGuide": "Go into the Haymarket building in Ocean Beach and turn left from reception to the lifts. The left lift has a red balloon on it and is out of order, so call the right one: it arrives stuffed with balloons. Step in and let the doors close. The light cuts out and a clown appears for a moment before vanishing. There's no reward.",
+      "nx": 0.734,
+      "ny": 0.4978
     },
     {
       "id": "ee-16",
@@ -62788,7 +62268,9 @@
       "region": "Vice City",
       "guide": "A nod to a classic survival-horror series, inside a boarded-up building in Vice City. Best tried with time to explore.",
       "revealedTitle": "The Marbelle Hotel (Silent Hill)",
-      "revealedGuide": "Find the abandoned, boarded-up Marbelle Hotel with a For Sale sign on NW 8th St in south Crosstown, near the Nine1Nine club and just off the interstate. Get in through the back door and climb the stairs past mannequins facing the corners and doors that open on their own. When the door to the roof stairs swings open, the lights die, red symbols appear, whispers start and a thick fog rolls over Vice City (if the roof door stays shut, go back down and climb again). A note on the roof gives the code 955214 for a safe on the ground floor, which holds cash and a luxury watch. Opening it clears the fog and can count towards The Truth Is Out There trophy. A comic trading card sits on a cabinet opposite the stairs."
+      "revealedGuide": "Find the abandoned, boarded-up Marbelle Hotel with a For Sale sign on NW 8th St in south Crosstown, near the Nine1Nine club and just off the interstate. Get in through the back door and climb the stairs past mannequins facing the corners and doors that open on their own. When the door to the roof stairs swings open, the lights die, red symbols appear, whispers start and a thick fog rolls over Vice City (if the roof door stays shut, go back down and climb again). A note on the roof gives the code 955214 for a safe on the ground floor, which holds cash and a luxury watch. Opening it clears the fog and can count towards The Truth Is Out There trophy. A comic trading card sits on a cabinet opposite the stairs.",
+      "nx": 0.6375,
+      "ny": 0.4949
     },
     {
       "id": "ee-17",
@@ -62858,7 +62340,9 @@
       "region": "Mariana County",
       "guide": "A dark occult ritual in an abandoned warehouse in northern Capri. Bring a torch and something to start a fire.",
       "revealedTitle": "The pentagram ritual",
-      "revealedGuide": "Find the abandoned warehouse in northern Capri, just west of Top Fun Drones above Tortoise Lake (the southern building of the cluster by the lake). Inside are a blood pentagram with a body outline and a book on the altar about cleansing fire. Knock out someone nearby, such as a worker from next door, carry them in and drop them on the outline: the lights die and the candles light themselves. Take a torch upstairs to the boarded-up room for a short horror scene, then go back down, where the body rises as a demon. Burn it with a Molotov (there are some upstairs and in the pentagram room) or the gas can by the altar."
+      "revealedGuide": "Find the abandoned warehouse in northern Capri, just west of Top Fun Drones above Tortoise Lake (the southern building of the cluster by the lake). Inside are a blood pentagram with a body outline and a book on the altar about cleansing fire. Knock out someone nearby, such as a worker from next door, carry them in and drop them on the outline: the lights die and the candles light themselves. Take a torch upstairs to the boarded-up room for a short horror scene, then go back down, where the body rises as a demon. Burn it with a Molotov (there are some upstairs and in the pentagram room) or the gas can by the altar.",
+      "nx": 0.3389,
+      "ny": 0.5034
     },
     {
       "id": "ee-22",
@@ -62942,7 +62426,9 @@
       "revealedGuide": "By the entrance to Frontier Adventure Golf in southern Waning Sands, before the first hole, look for a chihuahua carrying a tiny Arthur Morgan figure on its back, a cowboy riding his horse. Entry is free. Nothing to unlock.",
       "guideLinks": {
         "Frontier Adventure Golf": "mg-2"
-      }
+      },
+      "nx": 0.6558,
+      "ny": 0.3401
     },
     {
       "id": "ee-38",
@@ -62969,7 +62455,9 @@
       "revealedGuide": "Just north of Millport, towards the Lake Tallaloko dam, take the stairs down to the storm drain outfall where green slime oozes down the wall. At the end of the drain are four turtles with pizza boxes, a nod to the Teenage Mutant Ninja Turtles. Easiest to spot at night. The slime is also the Intriguing Substance WAiNK scan. Nothing to unlock.",
       "guideLinks": {
         "Intriguing Substance": "wc-intriguing-substance"
-      }
+      },
+      "nx": 0.6047,
+      "ny": 0.1812
     },
     {
       "id": "ee-29",
@@ -62996,7 +62484,9 @@
       "area": "Ocean Beach",
       "guide": "A nod to a classic gangster film, at a motel in Ocean Beach. Go around midday.",
       "revealedTitle": "The Scarface chainsaw room",
-      "revealedGuide": "Ocean Beach: go to the Sunlite Motel on Shore Dr, at the south end of Ocean Beach, between 12 PM and 1 PM. Go upstairs and try the first room's door, walk along the balcony, go downstairs and back round to the front to watch the scene play out. Then go back up to the bloodied room and pick up the Little Friend W-10 SMG from the floor."
+      "revealedGuide": "Ocean Beach: go to the Sunlite Motel on Shore Dr, at the south end of Ocean Beach, between 12 PM and 1 PM. Go upstairs and try the first room's door, walk along the balcony, go downstairs and back round to the front to watch the scene play out. Then go back up to the bloodied room and pick up the Little Friend W-10 SMG from the floor.",
+      "nx": 0.7668,
+      "ny": 0.5067
     },
     {
       "id": "ee-31",
@@ -63006,7 +62496,9 @@
       "region": "Mariana County",
       "guide": "Something huge on the seabed off the Leonida Keys. Bring a boat and scuba gear.",
       "revealedTitle": "The Kraken",
-      "revealedGuide": "Leonida Keys: take a boat with scuba gear from the Gloriana Key docks into the deep water south-east of Gloriana Key and dive to the shipwreck on the seabed. A giant kraken has its tentacles wrapped around it. It doesn't move or attack, there's no map marker and no reward. Watch for sharks."
+      "revealedGuide": "Leonida Keys: take a boat with scuba gear from the Gloriana Key docks into the deep water south-east of Gloriana Key and dive to the shipwreck on the seabed. A giant kraken has its tentacles wrapped around it. It doesn't move or attack, there's no map marker and no reward. Watch for sharks.",
+      "nx": 0.7194,
+      "ny": 0.6635
     },
     {
       "id": "ee-32",
@@ -63016,7 +62508,9 @@
       "region": "Kelly County",
       "guide": "A nod to a superhero film at the end of a strange farm questline in Kelly County. Chapter 3.",
       "revealedTitle": "Red Hulk",
-      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 3: go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health)."
+      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 3: go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health).",
+      "nx": 0.4686,
+      "ny": 0.3246
     },
     {
       "id": "ee-33",
@@ -63027,7 +62521,9 @@
       "area": "Bluegrass",
       "guide": "A cartoon home by a roadside near Bluegrass.",
       "revealedTitle": "SpongeBob's pineapple",
-      "revealedGuide": "Bluegrass: by the bus stop sign on Cicada Ave, a big yellow pineapple with a round window and a bench inside serves as the bus shelter. You can walk in. There's no reward."
+      "revealedGuide": "Bluegrass: by the bus stop sign on Cicada Ave, a big yellow pineapple with a round window and a bench inside serves as the bus shelter. You can walk in. There's no reward.",
+      "nx": 0.549,
+      "ny": 0.6615
     },
     {
       "id": "ee-34",
@@ -63095,7 +62591,9 @@
       "revealedGuide": "On Surfside Dr in south-west Key Lento, near the Crastenburg Hotel and roughly 1 km south-west of Jason's house, find the raised beach house with a white garage door facing the street and a beach ball outside. Break into the garage to find a plastic-wrapped kill room. It goes with Dexter's apartment in Vice Beach.",
       "guideLinks": {
         "Dexter's apartment": "ee-08"
-      }
+      },
+      "nx": 0.5312,
+      "ny": 0.8523
     },
     {
       "id": "ee-41",
