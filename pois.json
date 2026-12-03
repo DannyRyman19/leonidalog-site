@@ -1,5 +1,5 @@
 {
-  "version": 190,
+  "version": 191,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -49215,7 +49215,8 @@
       "nx": 0.5123,
       "ny": 0.7034,
       "region": "Vice-Dale County",
-      "area": "Boone Speedway"
+      "area": "Boone Speedway",
+      "guide": "Hamlet: at Boone Speedway, at the pin."
     },
     {
       "id": "sv-02",
@@ -49226,7 +49227,8 @@
       "nx": 0.3371,
       "ny": 0.5258,
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "guide": "Capri: parked at a house, at the pin."
     },
     {
       "id": "sv-03",
@@ -49271,7 +49273,8 @@
       "nx": 0.5467,
       "ny": 0.2343,
       "region": "Leonard County",
-      "area": "North Leonard County"
+      "area": "North Leonard County",
+      "guide": "North Leonard County: at Butter Collins' farmhouse."
     },
     {
       "id": "sv-07",
@@ -49304,7 +49307,8 @@
       "nx": 0.5296,
       "ny": 0.8438,
       "region": "Mariana County",
-      "area": "Key Lento"
+      "area": "Key Lento",
+      "guide": "Key Lento: parked outside the Shrimp & Save restaurant."
     },
     {
       "id": "sv-10",
@@ -49330,7 +49334,8 @@
       "nx": 0.3224,
       "ny": 0.3431,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: in the home garage of a newlywed couple, covered in vandalism."
     },
     {
       "id": "sv-12",
@@ -49353,7 +49358,8 @@
       "nx": 0.4829,
       "ny": 0.2725,
       "region": "Kelly County",
-      "area": "North Kelly County"
+      "area": "North Kelly County",
+      "guide": "At the Thrillbilly Mud Club, at the pin."
     },
     {
       "id": "sv-14",
@@ -49364,7 +49370,8 @@
       "nx": 0.3178,
       "ny": 0.5195,
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "guide": "Capri: on show outside the police headquarters."
     },
     {
       "id": "sv-15",
@@ -49397,7 +49404,8 @@
       "nx": 0.5412,
       "ny": 0.3158,
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "guide": "Ambrosia: in a superfan's garage, at the pin."
     },
     {
       "id": "sv-18",
@@ -49408,7 +49416,8 @@
       "nx": 0.529,
       "ny": 0.6943,
       "region": "Vice-Dale County",
-      "area": "Hamlet"
+      "area": "Hamlet",
+      "guide": "Hamlet: inside a garage, at the pin."
     },
     {
       "id": "sv-19",
@@ -49453,7 +49462,8 @@
       "nx": 0.5329,
       "ny": 0.2999,
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "guide": "Ambrosia: parked outside a house, at the pin."
     },
     {
       "id": "sv-23",
@@ -49475,7 +49485,8 @@
       "nx": 0.4736,
       "ny": 0.7328,
       "region": "Mariana County",
-      "area": "Pelican Valley"
+      "area": "Pelican Valley",
+      "guide": "Pelican Valley: at a remote research outpost out in the swamp."
     },
     {
       "id": "sv-25",
@@ -49498,7 +49509,8 @@
       "nx": 0.372,
       "ny": 0.6462,
       "region": "Mariana County",
-      "area": "Bobcat Key"
+      "area": "Bobcat Key",
+      "guide": "Bobcat Key: at the airport."
     },
     {
       "id": "sv-27",
@@ -49521,7 +49533,8 @@
       "nx": 0.3422,
       "ny": 0.5887,
       "region": "Mariana County",
-      "area": "Bobcat Key"
+      "area": "Bobcat Key",
+      "guide": "Bobcat Key: in a car park, at the pin."
     },
     {
       "id": "sv-29",
@@ -49532,7 +49545,8 @@
       "nx": 0.6001,
       "ny": 0.3751,
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "guide": "Belville: at a well-off home, at the pin."
     },
     {
       "id": "sv-30",
@@ -49543,7 +49557,8 @@
       "nx": 0.4718,
       "ny": 0.7236,
       "region": "Mariana County",
-      "area": "Pelican Valley"
+      "area": "Pelican Valley",
+      "guide": "Pelican Valley: with its owner, at the pin."
     },
     {
       "id": "sv-31",
@@ -49554,7 +49569,8 @@
       "nx": 0.3549,
       "ny": 0.3724,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: beside a roadside memorial."
     },
     {
       "id": "sv-32",
@@ -49565,7 +49581,8 @@
       "nx": 0.6092,
       "ny": 0.1769,
       "region": "Lummox County",
-      "area": "East Lummox County"
+      "area": "East Lummox County",
+      "guide": "Parked by the roadside, at the pin."
     },
     {
       "id": "sv-33",
@@ -49576,7 +49593,8 @@
       "nx": 0.3418,
       "ny": 0.3474,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: next to a fruit stand."
     },
     {
       "id": "sv-34",
@@ -49587,7 +49605,8 @@
       "nx": 0.3132,
       "ny": 0.5272,
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "guide": "Capri: at a hotel on the beachfront."
     },
     {
       "id": "sv-35",
@@ -49609,7 +49628,8 @@
       "nx": 0.3526,
       "ny": 0.309,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: belongs to a Satanist group, at the pin."
     },
     {
       "id": "sv-37",
@@ -49632,7 +49652,8 @@
       "nx": 0.3417,
       "ny": 0.5301,
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "guide": "Capri: parked outside a house, at the pin."
     },
     {
       "id": "sv-39",
@@ -49654,7 +49675,8 @@
       "nx": 0.7613,
       "ny": 0.4532,
       "region": "Vice-Dale County",
-      "area": "Washington Beach"
+      "area": "Washington Beach",
+      "guide": "At a VCPD recruitment drive, at the pin."
     },
     {
       "id": "sv-41",
@@ -49665,7 +49687,8 @@
       "nx": 0.5769,
       "ny": 0.3382,
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "guide": "Belville: hanging from a tree close to a biker bar."
     },
     {
       "id": "sv-42",
@@ -49676,7 +49699,8 @@
       "nx": 0.4474,
       "ny": 0.1566,
       "region": "Lummox County",
-      "area": "MacAlister Gold Mine"
+      "area": "MacAlister Gold Mine",
+      "guide": "Left abandoned on a bridge, at the pin."
     },
     {
       "id": "sv-43",
@@ -49687,7 +49711,8 @@
       "nx": 0.4695,
       "ny": 0.1129,
       "region": "Lummox County",
-      "area": "Bonanza"
+      "area": "Bonanza",
+      "guide": "Bonanza: inside an abandoned shed."
     },
     {
       "id": "sv-44",
@@ -49698,7 +49723,8 @@
       "nx": 0.5403,
       "ny": 0.6834,
       "region": "Vice-Dale County",
-      "area": "Hamlet"
+      "area": "Hamlet",
+      "guide": "Hamlet: lying in an empty, abandoned swimming pool."
     },
     {
       "id": "sv-45",
@@ -49732,7 +49758,8 @@
       "nx": 0.4198,
       "ny": 0.6736,
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "guide": "Watson Bay: outside a shack on the waterfront."
     },
     {
       "id": "sv-48",
@@ -49743,7 +49770,8 @@
       "nx": 0.5481,
       "ny": 0.2033,
       "region": "Lummox County",
-      "area": "Kalaga National Park"
+      "area": "Kalaga National Park",
+      "guide": "In a barn near Kalaga Reservoir."
     },
     {
       "id": "sv-49",
@@ -49754,7 +49782,8 @@
       "nx": 0.474,
       "ny": 0.6798,
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "guide": "Watson Bay: parked outside a house, at the pin."
     },
     {
       "id": "sv-50",
@@ -49765,7 +49794,8 @@
       "nx": 0.6004,
       "ny": 0.5194,
       "region": "Vice-Dale County",
-      "area": "Little Cuba"
+      "area": "Little Cuba",
+      "guide": "Little Cuba: at a boatyard."
     },
     {
       "id": "sv-51",
@@ -49787,7 +49817,8 @@
       "nx": 0.4809,
       "ny": 0.4624,
       "region": "Kelly County",
-      "area": "Buckskin Swamp"
+      "area": "Buckskin Swamp",
+      "guide": "Buckskin Swamp: owned by an alligator trainer, at the pin."
     },
     {
       "id": "sv-53",
@@ -49798,7 +49829,8 @@
       "nx": 0.6223,
       "ny": 0.216,
       "region": "Lummox County",
-      "area": "Millport"
+      "area": "Millport",
+      "guide": "Millport: parked outside a home, at the pin."
     },
     {
       "id": "sv-54",
@@ -49809,7 +49841,8 @@
       "nx": 0.3791,
       "ny": 0.2606,
       "region": "Kelly County",
-      "area": "Manifest Canyon"
+      "area": "Manifest Canyon",
+      "guide": "Manifest Canyon: at the Red Apple Orchard."
     },
     {
       "id": "sv-55",
@@ -49831,7 +49864,8 @@
       "nx": 0.4635,
       "ny": 0.1204,
       "region": "Lummox County",
-      "area": "Bonanza"
+      "area": "Bonanza",
+      "guide": "Bonanza: in the woods, hanging from a wooden figure."
     },
     {
       "id": "sv-57",
@@ -49842,7 +49876,8 @@
       "nx": 0.4896,
       "ny": 0.1259,
       "region": "Lummox County",
-      "area": "MacAlister Gold Mine"
+      "area": "MacAlister Gold Mine",
+      "guide": "At Grady's General Store."
     },
     {
       "id": "sv-58",
@@ -49864,7 +49899,8 @@
       "nx": 0.6137,
       "ny": 0.5068,
       "region": "Vice-Dale County",
-      "area": "Little Cuba"
+      "area": "Little Cuba",
+      "guide": "Little Cuba: at an old building, at the pin."
     },
     {
       "id": "sv-60",
@@ -49886,7 +49922,8 @@
       "nx": 0.7138,
       "ny": 0.4077,
       "region": "Vice-Dale County",
-      "area": "Leaf Links"
+      "area": "Leaf Links",
+      "guide": "Leaf Links: inside a garage, at the pin."
     },
     {
       "id": "sv-62",
@@ -49908,7 +49945,8 @@
       "nx": 0.7005,
       "ny": 0.5105,
       "region": "Vice-Dale County",
-      "area": "Starfish Island"
+      "area": "Starfish Island",
+      "guide": "Starfish Island: at a mansion, at the pin."
     },
     {
       "id": "sv-64",
@@ -49943,7 +49981,8 @@
       "nx": 0.4016,
       "ny": 0.5848,
       "region": "Mariana County",
-      "area": "North Mariana County"
+      "area": "North Mariana County",
+      "guide": "North Mariana County: at a large factory."
     },
     {
       "id": "sv-67",
@@ -49976,7 +50015,8 @@
       "nx": 0.5456,
       "ny": 0.6983,
       "region": "Vice-Dale County",
-      "area": "Hamlet"
+      "area": "Hamlet",
+      "guide": "Hamlet: in a junkyard."
     },
     {
       "id": "sv-70",
@@ -49987,7 +50027,8 @@
       "nx": 0.6318,
       "ny": 0.4421,
       "region": "Vice-Dale County",
-      "area": "La Perle"
+      "area": "La Perle",
+      "guide": "La Perle: at a house next to San4San."
     },
     {
       "id": "sv-71",
@@ -49998,7 +50039,8 @@
       "nx": 0.5109,
       "ny": 0.3399,
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "guide": "Ambrosia: at a home next to a factory."
     },
     {
       "id": "sv-72",
@@ -50009,7 +50051,8 @@
       "nx": 0.3311,
       "ny": 0.4852,
       "region": "Kelly County",
-      "area": "South Kelly County"
+      "area": "South Kelly County",
+      "guide": "At a party house near Gellhorn International Raceway."
     },
     {
       "id": "sv-73",
@@ -50031,7 +50074,8 @@
       "nx": 0.3461,
       "ny": 0.3499,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: in a garage next to Kolt & Associates."
     },
     {
       "id": "sv-75",
@@ -50070,7 +50114,8 @@
       "nx": 0.5312,
       "ny": 0.3238,
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "guide": "Ambrosia: inside a garage, at the pin."
     },
     {
       "id": "sv-78",
@@ -50081,7 +50126,8 @@
       "nx": 0.4407,
       "ny": 0.6748,
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "guide": "Watson Bay: at a remote property."
     },
     {
       "id": "sv-79",
@@ -50092,7 +50138,8 @@
       "nx": 0.6065,
       "ny": 0.4672,
       "region": "Vice-Dale County",
-      "area": "La Perle"
+      "area": "La Perle",
+      "guide": "La Perle: in the San4San garage."
     },
     {
       "id": "sv-80",
@@ -50103,7 +50150,8 @@
       "nx": 0.5986,
       "ny": 0.5946,
       "region": "Vice-Dale County",
-      "area": "Salton"
+      "area": "Salton",
+      "guide": "Salton: in an illegal chop shop."
     },
     {
       "id": "sv-imponte-soaring-phoenix",
@@ -50179,7 +50227,8 @@
       "nx": 0.6952,
       "ny": 0.4668,
       "region": "Vice-Dale County",
-      "area": "Vespucci Island"
+      "area": "Vespucci Island",
+      "guide": "At a drug lord's home, at the pin."
     },
     {
       "id": "sv-83",
@@ -50190,7 +50239,8 @@
       "nx": 0.342,
       "ny": 0.3134,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: at the docks."
     },
     {
       "id": "sv-84",
@@ -50201,7 +50251,8 @@
       "nx": 0.5542,
       "ny": 0.4937,
       "region": "Vice-Dale County",
-      "area": "Balsero"
+      "area": "Balsero",
+      "guide": "Balsero: at a warehouse."
     },
     {
       "id": "sv-85",
@@ -50212,7 +50263,8 @@
       "nx": 0.6009,
       "ny": 0.1715,
       "region": "Lummox County",
-      "area": "Tallaloko"
+      "area": "Tallaloko",
+      "guide": "At the M7 weed operation, at the pin."
     },
     {
       "id": "sv-86",
@@ -60828,7 +60880,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. East of Key Lento, out beyond the string of small islands along its east side. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-08",
@@ -60925,7 +60977,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Far out east of Key Lento's main island, in open water. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-14",
@@ -61035,7 +61087,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Off Maroon Key, on the north side, at about 25 m down. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-25",
@@ -62869,6 +62921,27 @@
       "guide": "A horror-movie surprise in a Decor District warehouse, at night as Jason. Be ready for button prompts.",
       "revealedTitle": "The killer sex-robot factory",
       "revealedGuide": "On NE 17th St in the Decor District, by an ATM and a bus stop, look for the warehouse with magenta light and a bin of broken mannequins. At night with Jason, the shutter opens. Inside, the robots attack: mash the prompts to survive. A trading card sits on the desk near the entrance as a reward."
+    },
+    {
+      "id": "ee-52",
+      "title": "Easter egg 52",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "guide": "A treasure trail that starts at a crashed plane in Grassrivers and ends out at sea.",
+      "revealedTitle": "The Undaunted yacht",
+      "revealedGuide": "Find the crashed plane in Pelican Valley, Grassrivers, and read the notepad inside. It points you to the Undaunted, a cartel yacht anchored out at sea west of Bobcat Key. Take a boat out and search it for the stash."
+    },
+    {
+      "id": "ee-53",
+      "title": "Easter egg 53",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "A prank in a storage unit in Crosstown, from chapter 3, solo only.",
+      "revealedTitle": "The purple drank prank",
+      "revealedGuide": "At Big House Storage in Crosstown, find the unit with a 'Scared Shit' sticker and drink the purple cup inside. You black out and come round mid-skydive; land it to unlock the Scared Shit Coveralls. Solo only, from chapter 3."
     },
     {
       "id": "mu-1",
