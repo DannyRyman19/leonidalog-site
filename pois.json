@@ -1,5 +1,5 @@
 {
-  "version": 189,
+  "version": 190,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -291,7 +291,7 @@
       "symbol": "watch.analog",
       "colorHex": "E0B84A",
       "verb": "found",
-      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. 30 of 34 so far, more as guides find them.",
+      "intro": "34 luxury watches to pick up, most of them in gang operations; a gold watch icon marks each one. They're styles: 100% needs 70 of the 79 styles (Progress, Collections, Discovered Styles), and the other 45 come from magazines. All 34 are listed.",
       "collectible": true,
       "gameIcon": "watch"
     },
@@ -14926,7 +14926,8 @@
       "category": "flamingos",
       "spoiler": true,
       "guide": "Featherstone Islands: the southeast shore of the north island.",
-      "region": "Lummox County"
+      "region": "Lummox County",
+      "area": "Featherstone Islands"
     },
     {
       "id": "fl-019",
@@ -16369,6 +16370,7 @@
     },
     {
       "id": "fl-121",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-121.jpg",
       "title": "Flamingo 121",
       "category": "flamingos",
       "spoiler": true,
@@ -16430,17 +16432,12 @@
       "id": "fl-125",
       "title": "Flamingo 125",
       "category": "flamingos",
+      "nx": 0.4663,
+      "ny": 0.1005,
       "spoiler": true,
       "guide": "Bonanza: north-west of town, on the rocks by the pier across from the robbery spot.",
       "region": "Lummox County",
-      "area": "Bonanza",
-      "areas": [
-        {
-          "nx": 0.464,
-          "ny": 0.1098,
-          "r": 0.0243
-        }
-      ]
+      "area": "Bonanza"
     },
     {
       "id": "fl-126",
@@ -16954,9 +16951,9 @@
       "spoiler": true,
       "nx": 0.4662,
       "ny": 0.1581,
-      "guide": "Landmark 5. Scan it with WAiNK in Moreau.",
+      "guide": "Landmark 5. The paper mill in Moreau, north of the West Kalaga 24/7 gas station by Adler Creek. Scan it with WAiNK.",
       "region": "Lummox County",
-      "area": "MacAlister Gold Mine",
+      "area": "Moreau",
       "slot": 5
     },
     {
@@ -16968,7 +16965,7 @@
       "spoiler": true,
       "nx": 0.3784,
       "ny": 0.2642,
-      "guide": "Landmark 6. Scan it with WAiNK in Manifest Canyon.",
+      "guide": "Landmark 6. The big barn in the middle of the orchard on the hill north of Rodgers Ranch & Shooting Range, Manifest Canyon. Scan it with WAiNK.",
       "region": "Kelly County",
       "area": "Manifest Canyon",
       "slot": 6
@@ -16981,7 +16978,7 @@
       "spoiler": true,
       "nx": 0.3435,
       "ny": 0.3661,
-      "guide": "Landmark 11. Scan it with WAiNK in Port Gellhorn.",
+      "guide": "Landmark 11. The centre of the big Ferris wheel at the abandoned fair on Shore Dr, Port Gellhorn, north of Oyster Point Gas Stop. Scan it with WAiNK.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "imageURL": "https://leonidalog.app/images/waink/wl-11.jpg",
@@ -16996,7 +16993,7 @@
       "spoiler": true,
       "nx": 0.2711,
       "ny": 0.5525,
-      "guide": "Landmark 17. Scan it with WAiNK in Belpoint.",
+      "guide": "Landmark 17. The metal lighthouse on Belpoint's southern tip, west of Capri; easiest to reach by boat. Scan it with WAiNK.",
       "region": "Mariana County",
       "area": "Belpoint",
       "slot": 17
@@ -17024,7 +17021,7 @@
       "spoiler": true,
       "nx": 0.6712,
       "ny": 0.5209,
-      "guide": "Landmark 21. Scan it with WAiNK in Downtown.",
+      "guide": "Landmark 21. The giant Ferris wheel standing over the water at the end of the eastern Downtown dock, off Catalan Blvd. Scan it with WAiNK.",
       "region": "Vice City",
       "area": "Downtown",
       "slot": 21
@@ -17038,7 +17035,7 @@
       "spoiler": true,
       "nx": 0.3947,
       "ny": 0.1839,
-      "guide": "Landmark 22. Scan it with WAiNK in Grayson.",
+      "guide": "Landmark 22. The front of the church on SR-45 in central Grayson, just south of Ledford Motorcycle Workshop. Scan it with WAiNK.",
       "region": "Lummox County",
       "area": "Grayson",
       "slot": 22
@@ -17080,9 +17077,9 @@
       "spoiler": true,
       "nx": 0.4404,
       "ny": 0.2179,
-      "guide": "Curiosity 11. Scan it with WAiNK in Moreau.",
+      "guide": "Curiosity 11. The ruined stone tower on top of the southwest peak of Mount Kalaga National Park, on the Moreau side. Scan it with WAiNK.",
       "region": "Lummox County",
-      "area": "Kalaga National Park",
+      "area": "Moreau",
       "slot": 11
     },
     {
@@ -17121,7 +17118,7 @@
       "spoiler": true,
       "nx": 0.5968,
       "ny": 0.762,
-      "guide": "Sculpture 7. Scan it with WAiNK in Corsair Key.",
+      "guide": "Sculpture 7. The fish statue in the water just off Corsair Key, beside the road heading west out of the key. Scan it with WAiNK.",
       "region": "Mariana County",
       "area": "Corsair Key",
       "slot": 7
@@ -17134,7 +17131,7 @@
       "spoiler": true,
       "nx": 0.6322,
       "ny": 0.571,
-      "guide": "Sculpture 16. Scan it with WAiNK in Tequesta.",
+      "guide": "Sculpture 16. The cube-shaped fountain at Catalan Blvd and South Vice Ave in Tequesta. Scan it with WAiNK.",
       "region": "Vice City",
       "area": "Tequesta",
       "slot": 16
@@ -17147,7 +17144,7 @@
       "spoiler": true,
       "nx": 0.7343,
       "ny": 0.39,
-      "guide": "Sculpture 19. Scan it with WAiNK in Washington Beach.",
+      "guide": "Sculpture 19. The large Neptune statue under the Flamingo Parkway bridge in Washington Beach. Scan it with WAiNK.",
       "region": "Vice Beach",
       "area": "Washington Beach",
       "slot": 19
@@ -17160,9 +17157,9 @@
       "spoiler": true,
       "nx": 0.7615,
       "ny": 0.455,
-      "guide": "Sculpture 20. Scan it with WAiNK in Washington Beach.",
+      "guide": "Sculpture 20. The stack of smiley faces outside the Vice Museum of Art in Washington Beach, visible from Atlantic Ave. Scan it with WAiNK.",
       "region": "Vice Beach",
-      "area": "Ocean Beach",
+      "area": "Washington Beach",
       "slot": 20
     },
     {
@@ -17188,7 +17185,7 @@
       "spoiler": true,
       "nx": 0.3763,
       "ny": 0.2502,
-      "guide": "Sculpture 23. Scan it with WAiNK in Manifest Canyon.",
+      "guide": "Sculpture 23. The column topped with a globe and ringed by horse statues, on the west side of SR-73 in Manifest Canyon, north of Port Gellhorn. Scan it with WAiNK.",
       "region": "Kelly County",
       "area": "Manifest Canyon",
       "slot": 23
@@ -17867,6 +17864,47 @@
       "area": "Bobcat Key"
     },
     {
+      "id": "mt-39",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Permit Keys",
+      "guide": "Permit Keys: on the beach about 30 m north of the Derelict Spy Vessel.",
+      "guideLinks": {
+        "Derelict Spy Vessel": "wl-derelict-spy-vessel"
+      }
+    },
+    {
+      "id": "mt-40",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Tallaloko",
+      "guide": "Lake Tallaloko: in the ruined bell tower of the amphitheatre on the west shore, right under the bell.",
+      "guideLinks": {
+        "amphitheatre": "wl-tallaloko-amphitheater"
+      }
+    },
+    {
+      "id": "mt-41",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: on the beach south-west of Gellhorn International Raceway."
+    },
+    {
+      "id": "mt-42",
+      "title": "Meteorite",
+      "category": "meteorites",
+      "spoiler": true,
+      "region": "Mariana County",
+      "guide": "Dudz Island: in the middle of the island, under the central supports of the metal structure."
+    },
+    {
       "id": "hl-01",
       "title": "Helipad 1",
       "category": "helipads",
@@ -18324,7 +18362,7 @@
       "area": "Ambrosia",
       "nx": 0.5018,
       "ny": 0.3155,
-      "guide": "Landmark 1. Scan it with WAiNK in Ambrosia.",
+      "guide": "Landmark 1. The giant banyan tree on the corner of Magnolia Rd and Sycamore Ave in northwest Ambrosia. Scan it with WAiNK.",
       "slot": 1
     },
     {
@@ -18351,7 +18389,7 @@
       "area": "Moreau",
       "nx": 0.4922,
       "ny": 0.1201,
-      "guide": "Landmark 16. Scan it with WAiNK in Moreau.",
+      "guide": "Landmark 16. The collapsing cabin up a side road off Rockledge Rd, in the mountains of central Moreau. Scan it with WAiNK.",
       "slot": 16
     },
     {
@@ -18392,7 +18430,7 @@
       "area": "Bonanza",
       "nx": 0.4634,
       "ny": 0.1207,
-      "guide": "Landmark 3. Scan it with WAiNK in Bonanza.",
+      "guide": "Landmark 3. The wooden statue on a wooded hill in south Bonanza, north of MacAlister Gold Mine. Scan it with WAiNK.",
       "slot": 3
     },
     {
@@ -18406,7 +18444,7 @@
       "area": "Kalaga National Park",
       "nx": 0.4571,
       "ny": 0.2104,
-      "guide": "Landmark 19. Scan it with WAiNK in Kalaga National Park.",
+      "guide": "Landmark 19. The stone cairn on a rocky hilltop in Mount Kalaga National Park. Scan it with WAiNK.",
       "slot": 19
     },
     {
@@ -18448,7 +18486,7 @@
       "area": "Wild Hog Point",
       "nx": 0.2942,
       "ny": 0.3657,
-      "guide": "Landmark 23. Scan it with WAiNK.",
+      "guide": "Landmark 23. The dome on top of the radar tower beside the airfield at Wild Hog Point. Scan it with WAiNK.",
       "slot": 23
     },
     {
@@ -18476,7 +18514,7 @@
       "area": "Dawson Dam",
       "nx": 0.5458,
       "ny": 0.175,
-      "guide": "Landmark 30. Scan it with WAiNK in Dawson Dam.",
+      "guide": "Landmark 30. The bell structure in the amphitheatre ruins on the west shore of Lake Tallaloko, East Lummox County. Scan it with WAiNK.",
       "slot": 30
     },
     {
@@ -18612,7 +18650,7 @@
       "area": "Frogswater",
       "nx": 0.4443,
       "ny": 0.3363,
-      "guide": "Curiosity 15. Scan it with WAiNK in Frogswater.",
+      "guide": "Curiosity 15. The sign of the abandoned Dino Adventure Golf in Frogswater, east of Port Gellhorn. Scan it with WAiNK.",
       "slot": 15
     },
     {
@@ -18626,7 +18664,7 @@
       "area": "Ambrosia",
       "nx": 0.5103,
       "ny": 0.3403,
-      "guide": "Curiosity 3. Scan it with WAiNK in Ambrosia.",
+      "guide": "Curiosity 3. The lone house left standing in the middle of a building site just west of Ambrosia, south of Old Goliath. Scan it with WAiNK.",
       "slot": 3
     },
     {
@@ -18710,7 +18748,7 @@
       "area": "Emerald Springs",
       "nx": 0.4659,
       "ny": 0.4259,
-      "guide": "Curiosity 17. Scan it with WAiNK in Emerald Springs.",
+      "guide": "Curiosity 17. The overgrown house near the swamp in southwest Emerald Springs, by the Emerald Springs Country Store. Scan it with WAiNK.",
       "slot": 17
     },
     {
@@ -18818,7 +18856,7 @@
       "area": "MacAlister Gold Mine",
       "nx": 0.4587,
       "ny": 0.1371,
-      "guide": "Curiosity 26. Scan it with WAiNK in MacAlister Gold Mine.",
+      "guide": "Curiosity 26. The half-buried rocket engine at the MacAlister Gold Mine. Scan it with WAiNK.",
       "slot": 26
     },
     {
@@ -18873,7 +18911,7 @@
       "area": "Ambrosia",
       "nx": 0.5101,
       "ny": 0.324,
-      "guide": "Curiosity 31. Scan it with WAiNK in Ambrosia.",
+      "guide": "Curiosity 31. The house with a saucer lander on its roof at Maple Ln and Cedar St in west Ambrosia. Scan it with WAiNK.",
       "slot": 31
     },
     {
@@ -18887,7 +18925,7 @@
       "area": "Emerald Springs",
       "nx": 0.4641,
       "ny": 0.4338,
-      "guide": "Curiosity 5. Scan it with WAiNK in Emerald Springs.",
+      "guide": "Curiosity 5. The camp sign on Emerald Springs Dr, between Emerald Springs and Buckskin Swamp. Scan it with WAiNK.",
       "slot": 5
     },
     {
@@ -18959,7 +18997,7 @@
       "area": "Kalaga National Park",
       "nx": 0.4201,
       "ny": 0.2296,
-      "guide": "Curiosity 18. Scan it with WAiNK in Kalaga National Park.",
+      "guide": "Curiosity 18. The wooden arch on a cliff edge in southwest Mount Kalaga National Park. Scan it with WAiNK.",
       "slot": 18
     },
     {
@@ -19056,7 +19094,7 @@
       "area": "Millport",
       "nx": 0.6225,
       "ny": 0.185,
-      "guide": "Sculpture 10. Scan it with WAiNK in Millport.",
+      "guide": "Sculpture 10. The wooden statue by the freight yard on Tallaloko Lake Rd in Millport. Scan it with WAiNK.",
       "slot": 10
     },
     {
@@ -19154,7 +19192,7 @@
       "area": "Capri",
       "nx": 0.3382,
       "ny": 0.5081,
-      "guide": "Sculpture 18. Scan it with WAiNK.",
+      "guide": "Sculpture 18. The turkey statue in the waterfront park on the east side of Capri. Scan it with WAiNK.",
       "slot": 18
     },
     {
@@ -19195,7 +19233,7 @@
       "area": "Frogswater",
       "nx": 0.428,
       "ny": 0.3101,
-      "guide": "Sculpture 17. Scan it with WAiNK in Frogswater.",
+      "guide": "Sculpture 17. The figure built from tyres beside the Thrillbilly mud track in west Frogswater. Scan it with WAiNK.",
       "slot": 17
     },
     {
@@ -19249,7 +19287,7 @@
       "area": "Buckskin Swamp",
       "nx": 0.4627,
       "ny": 0.4696,
-      "guide": "Sculpture 15. Scan it with WAiNK in Buckskin Swamp.",
+      "guide": "Sculpture 15. The totem pole behind a sign on a small island in Buckskin Swamp; get there by boat or swim. Scan it with WAiNK.",
       "slot": 15
     },
     {
@@ -19755,6 +19793,46 @@
           "r": 0.0313
         }
       ]
+    },
+    {
+      "id": "wt-31",
+      "title": "Novak Laurent Argonaut (Rose Gold)",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "In the office safe at Augie's Accounting Solutions on NW 8th St, where Rockridge meets Crosstown. Intimidate the staff first.",
+      "region": "Vice-Dale County",
+      "area": "Crosstown"
+    },
+    {
+      "id": "wt-32",
+      "title": "Novak Laurent Haute Grandeur (Lacquered Green)",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "On the rooftop terrace of the Condatis building on Coco Blvd, Ocean Beach: on a small corner sofa in the southwest part of the terrace.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach"
+    },
+    {
+      "id": "wt-33",
+      "title": "Novak Laurent Haute Grandeur (Lacquered Blue)",
+      "category": "watches",
+      "subgroup": "Lummox County",
+      "spoiler": true,
+      "guide": "Millport port, off US-28: inside a yellow SCOOP shipping container on top of a stack. You need the Cut-Off Tool to open it.",
+      "region": "Lummox County",
+      "area": "Millport"
+    },
+    {
+      "id": "wt-34",
+      "title": "Novak Laurent Haute Grandeur (Lacquered Red)",
+      "category": "watches",
+      "subgroup": "Vice-Dale County",
+      "spoiler": true,
+      "guide": "A random event, not a fixed spot: at night around Ocean Beach and Vice Beach, a naked man asks for help. Cover for him and drive him home, and the watch is your reward. Turn him in and you get nothing, so it's missable until the event comes round again.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach"
     },
     {
       "id": "sm-01",
@@ -20445,24 +20523,21 @@
     },
     {
       "id": "sm-44",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-44.jpg",
       "title": "Wandering Cowboy & Wandering Cowgirl",
       "category": "style-magazines",
+      "nx": 0.471,
+      "ny": 0.1049,
       "subgroup": "Tattoos",
       "spoiler": true,
       "region": "Lummox County",
       "area": "Bonanza",
-      "guide": "A tattoo magazine in Bonanza. One guide places it near the Bonanza Harbor stunt jump.",
-      "gameIcon": "tattoo",
-      "areas": [
-        {
-          "nx": 0.464,
-          "ny": 0.1098,
-          "r": 0.0243
-        }
-      ]
+      "guide": "A tattoo magazine in Bonanza: on the floor of the derelict wooden building with the old pews, near the Bonanza Harbor stunt jump.",
+      "gameIcon": "tattoo"
     },
     {
       "id": "sm-45",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-45.jpg",
       "title": "Fairyland Forest Gnome",
       "category": "style-magazines",
       "nx": 0.3983,
@@ -20471,7 +20546,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A tattoo magazine in Lummox County. One guide places it in Grayson, about 75 m south of Fairy Lane.",
+      "guide": "A tattoo magazine in Grayson, just south of Fairy Lane: lying on the concrete slab by the road, next to a blue plastic chair and a cool box.",
       "gameIcon": "tattoo"
     },
     {
@@ -48097,7 +48172,8 @@
       ],
       "slot": 28,
       "autoCollectedBy": [
-        "sv-nagasaki-azalea-street-blazer"
+        "sv-nagasaki-azalea-street-blazer",
+        "sv-nagasaki-tormentor-street-blazer"
       ]
     },
     {
@@ -53175,6 +53251,27 @@
       "guide": "Mount Kalaga: reward for finishing Bret's last target deck. If you don't register it, it stays parked at his hunting shop in the north of Lummox County."
     },
     {
+      "id": "sv-nagasaki-tormentor-street-blazer",
+      "imageURL": "https://leonidalog.app/images/vehicles/sv-nagasaki-tormentor-street-blazer.jpg",
+      "title": "Nagasaki Tormentor Street Blazer",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "region": "Lummox County",
+      "area": "Bonanza",
+      "spoiler": true,
+      "guide": "A one-off Street Blazer quad bike with a flame livery. Parked inside a run-down wooden shed in Bonanza, a few steps from the building with the Wandering Cowboy & Wandering Cowgirl magazine. Locked, but no security or tracker. Worth $1,300 to sell, $4,650 to register.",
+      "guideLinks": {
+        "Wandering Cowboy & Wandering Cowgirl": "sm-44"
+      },
+      "areas": [
+        {
+          "nx": 0.471,
+          "ny": 0.1049,
+          "r": 0.002
+        }
+      ]
+    },
+    {
       "id": "sv-randy-01",
       "title": "Bravado Banshee",
       "category": "vehicle-requests-randy",
@@ -58072,7 +58169,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "K17 variant you can only get during a chapter 4 story mission, so it's missable. Once its owner leaves, choose to stay at the club, go past the DJ booth into the storage room by the stairs, then through the next door into the studio room: the pistol is on the floor.",
       "stats": [
         {
           "label": "Category",
@@ -58158,7 +58255,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "Not a world pickup: it comes from a random encounter with a man living out of a dumpster. Bring him contraband on two separate meetings and he hands the gun over at the second.",
       "stats": [
         {
           "label": "Category",
@@ -58221,13 +58318,15 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "1922 variant in Brian's garage in Hamlet, the McClane Ventilation Specialists unit down the back lane beside the Big Shots gun store. The garage only opens once the final chapter is done; the pistol sits on the desk or workbench at the back.",
       "stats": [
         {
           "label": "Category",
           "value": "Variants"
         }
-      ]
+      ],
+      "area": "Hamlet",
+      "region": "Vice-Dale County"
     },
     {
       "id": "wp-money-bag-1922",
@@ -58285,7 +58384,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "1922 variant on the table in Raul's office, upstairs in his garage in Stockyard. It shows up from chapter 5 and stays there after the story ends.",
       "stats": [
         {
           "label": "Category",
@@ -58295,7 +58394,7 @@
       "nx": 0.6534,
       "ny": 0.4442,
       "region": "Vice-Dale County",
-      "area": "Bayside"
+      "area": "Stockyard"
     },
     {
       "id": "wp-russos-1922",
@@ -58420,8 +58519,8 @@
       ],
       "area": "Bonanza",
       "region": "Lummox County",
-      "nx": 0.4698,
-      "ny": 0.1117
+      "nx": 0.4695,
+      "ny": 0.1126
     },
     {
       "id": "wp-ride-free-h-l-38",
@@ -58969,8 +59068,11 @@
     },
     {
       "id": "wp-dirty-drifter",
+      "imageURL": "https://leonidalog.app/images/weapons/dirty-drifter.jpg",
       "title": "Dirty Drifter",
       "category": "weapons",
+      "nx": 0.475,
+      "ny": 0.1077,
       "subgroup": "Variants",
       "spoiler": true,
       "guide": "Drifter variant in the trunk of a blue car caught in a mudslide beside the coast road in Bonanza; climb the slope to reach it.",
@@ -58981,14 +59083,7 @@
         }
       ],
       "area": "Bonanza",
-      "region": "Lummox County",
-      "areas": [
-        {
-          "nx": 0.464,
-          "ny": 0.1098,
-          "r": 0.0243
-        }
-      ]
+      "region": "Lummox County"
     },
     {
       "id": "wp-marabunta-grande-hobo",
@@ -60660,7 +60755,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. On the seabed south of Abismo Key. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-03",
@@ -60669,7 +60764,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Off Abismo Key, south of the Ética Laxa wreck. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-04",
@@ -60678,7 +60773,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. South-east of Abismo Key. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-05",
@@ -60857,7 +60952,10 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. East of Key Lento, south-east of the sunken helicopter: a big cargo ship you swim into through a hole in the hull. A meteorite is inside. Bring scuba gear for the deeper dives.",
+      "guideLinks": {
+        "A meteorite": "mt-28"
+      }
     },
     {
       "id": "uw-17",
@@ -60866,7 +60964,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. East of Key Lento, directly south of the sunken yacht. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-18",
@@ -60884,7 +60982,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Almost directly east of Kenton's shop off Key Lento, down in a trench. Bring scuba gear for the deeper dives."
     },
     {
       "id": "uw-20",
@@ -60928,7 +61026,7 @@
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "One of the 33 underwater discoveries, in Mariana County. Take a boat out and dive down to it; scuba gear helps on the deeper ones."
+      "guide": "One of the 33 underwater discoveries, in Mariana County. Just off the western shore of southern Key Lento: the closest of the discoveries to land there, shallow enough that you don't need scuba gear."
     },
     {
       "id": "uw-24",
