@@ -1,5 +1,5 @@
 {
-  "version": 191,
+  "version": 192,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -49239,7 +49239,8 @@
       "nx": 0.467,
       "ny": 0.6541,
       "region": "Mariana County",
-      "area": "Grassrivers"
+      "area": "Grassrivers",
+      "guide": "Grassrivers: parked by the Cherry Popper ice cream building, near Sweetbay Rd and Seabell Ave."
     },
     {
       "id": "sv-04",
@@ -49393,7 +49394,8 @@
       "nx": 0.3925,
       "ny": 0.1865,
       "region": "Lummox County",
-      "area": "Grayson"
+      "area": "Grayson",
+      "guide": "Grayson: parked by SR-45, outside a psychic's mobile home."
     },
     {
       "id": "sv-17",
@@ -49806,7 +49808,8 @@
       "nx": 0.3279,
       "ny": 0.3292,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "Port Gellhorn: outside the run-down La Cascara Motel on the beachfront."
     },
     {
       "id": "sv-52",
@@ -49888,7 +49891,8 @@
       "nx": 0.6174,
       "ny": 0.6612,
       "region": "Vice-Dale County",
-      "area": "Peacock Estates"
+      "area": "Peacock Estates",
+      "guide": "Peacock Estates: in the garage of a big mansion on the south side."
     },
     {
       "id": "sv-59",
@@ -49911,7 +49915,8 @@
       "nx": 0.611,
       "ny": 0.3405,
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "guide": "Belville: on the ground floor of the Farm Fix meth lab off Chastity Ave, in the north of town."
     },
     {
       "id": "sv-61",
@@ -49993,7 +49998,8 @@
       "nx": 0.5686,
       "ny": 0.331,
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "guide": "Belville: in the open shed behind The Thirsty Wolf biker bar on SR-27, north of town."
     },
     {
       "id": "sv-68",
@@ -50063,7 +50069,8 @@
       "nx": 0.6748,
       "ny": 0.5092,
       "region": "Vice-Dale County",
-      "area": "Waxman Island"
+      "area": "Waxman Island",
+      "guide": "Waxman Island: at Chatfield Storage & Logistics, in or next to a shipping container watched by car thieves."
     },
     {
       "id": "sv-74",
@@ -50103,7 +50110,9 @@
       "nx": 0.5849,
       "ny": 0.619,
       "region": "Vice-Dale County",
-      "area": "Southside"
+      "area": "Southside",
+      "guide": "Southside: in a warehouse behind Krystal Inc. Electronics off SW 13th St. Climb the containers and drop in through the roof. Ultimate Edition only.",
+      "needs": "ultimate"
     },
     {
       "id": "sv-77",
@@ -50216,7 +50225,8 @@
       "nx": 0.6496,
       "ny": 0.431,
       "region": "Vice-Dale County",
-      "area": "Stockyard"
+      "area": "Stockyard",
+      "guide": "Stockyard: inside the Sound4Sound studio. Go in through the west double doors and turn right."
     },
     {
       "id": "sv-82",
