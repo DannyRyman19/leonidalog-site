@@ -1,5 +1,5 @@
 {
-  "version": 192,
+  "version": 193,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -59994,7 +59994,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Unique knife behind a locked upstairs door in the Evergreen cabin on Lake Tallaloko's west side, East Lummox County.",
+      "guide": "Unique knife behind a locked upstairs door in the Evergreen cabin on Lake Tallaloko's west side, East Lummox County. The door code comes from a puzzle that opens up after chapter 2; see Easter egg 36.",
       "stats": [
         {
           "label": "Category",
@@ -60009,7 +60009,10 @@
           "ny": 0.165,
           "r": 0.0194
         }
-      ]
+      ],
+      "guideLinks": {
+        "Easter egg 36": "ee-36"
+      }
     },
     {
       "id": "wp-soldiers-combat-knife",
@@ -62772,9 +62775,10 @@
       "area": "Manifest Canyon",
       "guide": "A nod to an old GTA mountain mystery, north of Port Gellhorn.",
       "revealedTitle": "Monument of Leonidan Supremacy",
-      "revealedGuide": "Manifest Canyon: north of Port Gellhorn, west of SR-73, a 1982 monument with four horse statues (wildlife, corruption, humanity and yeyo) is the game's Mount Chiliad-style mystery. It's also a WAiNK sculpture.",
+      "revealedGuide": "Manifest Canyon: north of Port Gellhorn, west of SR-73, a 1982 monument with four horse statues (wildlife, corruption, humanity and yeyo) is the game's Mount Chiliad-style mystery. It's also a WAiNK sculpture. Solving it: after chapter 2, take photos (with the phone camera, not just reading) of two emails: Zanda Burg's on the computer by the BURG sign at the underwater research site west of Mile Zero Air Station (bring scuba gear), and Marcus Fielding's on the back-office computer behind the Employees Only door at Poppers Convenience in Watson Bay. Symbols at four spots give the digits: Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater bell (0) and this monument (4). Enter 7304 on the keypad upstairs in the Evergreen cabin on Lake Tallaloko's west side, inside the gated lakeside resort, to open a hidden room with the Tallaloko Knife and a haul of jewellery.",
       "guideLinks": {
-        "WAiNK sculpture": "ws-23"
+        "WAiNK sculpture": "ws-23",
+        "Tallaloko Knife": "wp-tallaloko-knife"
       }
     },
     {
@@ -62952,6 +62956,98 @@
       "guide": "A prank in a storage unit in Crosstown, from chapter 3, solo only.",
       "revealedTitle": "The purple drank prank",
       "revealedGuide": "At Big House Storage in Crosstown, find the unit with a 'Scared Shit' sticker and drink the purple cup inside. You black out and come round mid-skydive; land it to unlock the Scared Shit Coveralls. Solo only, from chapter 3."
+    },
+    {
+      "id": "ee-54",
+      "title": "Easter egg 54",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Rialto Islands",
+      "guide": "A nod to another Rockstar game, tucked inside a garage on the Rialto Islands.",
+      "revealedTitle": "The Undead Nightmare painting",
+      "revealedGuide": "Head to the most northerly building on the Rialto Islands and look inside its garage. A painting of Ayauhtéotl wearing the jade mask from Red Dead Redemption: Undead Nightmare hangs there. Nothing to trigger; just find it."
+    },
+    {
+      "id": "ee-55",
+      "title": "Easter egg 55",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "A night-time mystery spread across the Lake Bonner neighbourhood near Waning Sands. Bring a weapon.",
+      "revealedTitle": "Killer Karen",
+      "revealedGuide": "Visit Lake Bonner after midnight in-game; the bodies only show up at night and a chime plays as you reach each one. Scene 1 is behind a house at the south end, by a wall daubed in red. Scene 2 is a house in the north with blood seeping from the garage; open the door. Scene 3 is a south-west house with a pool. Scene 4 appears after the third: a locked shipping container at the building site just outside the neighbourhood, opened with the Cut-Off Tool. Then go to the house at the north-west end of the street, enter by the side door and pick up the homeowners' association notebook to start the fight. Loot the room afterwards and you can take her motorbike."
+    },
+    {
+      "id": "ee-56",
+      "title": "Easter egg 56",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "A one-off interaction at a famous tree in Ambrosia that helps the main pair's relationship. Bring a knife.",
+      "revealedTitle": "Carving Old Goliath",
+      "revealedGuide": "Take Jason and Lucia together on foot to Old Goliath, the giant banyan at Magnolia Rd and Sycamore Ave on the western edge of Ambrosia. You need a knife (the gun store next door sells them); without one the prompt stays greyed out. Walk round the trunk to a clear spot among the old carvings and press Triangle / Y to carve your initials. A short scene plays and the relationship meter jumps. Reportedly only works once per playthrough, so it's worth saving for when the relationship has slipped."
+    },
+    {
+      "id": "ee-57",
+      "title": "Easter egg 57",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "An unsolved mystery spread across the fire watchtowers in the Mount Kalaga national park.",
+      "revealedTitle": "The Gliding Man",
+      "revealedGuide": "Visit the four fire watchtowers in Mount Kalaga National Park: Kalaga, Moreau, Switchback and Stone Hills. The logbooks tell a story of strange radio noise, lights in the sky and a 'gliding man'; Moreau has burned out and only its radio is left. At the top of Stone Hills tower a board shows the code for the keypad shed at its base, which holds alien-themed items. No reward has been found yet, and nobody has solved it so far."
+    },
+    {
+      "id": "ee-58",
+      "title": "Easter egg 58",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Grayson",
+      "guide": "A night-time visit to a house in Grayson. Go solo.",
+      "revealedTitle": "Psychic Rita",
+      "revealedGuide": "After dark, go alone as Jason or Lucia to the lit house with Psychic signs in Grayson; the Bravado Third Eye Youga is parked nearby. Walk up rather than fast-travelling to the door, which can leave it locked. Pay for a reading and Rita comments on your story progress, relationship and habits, and drops hints about other mysteries around Leonida."
+    },
+    {
+      "id": "ee-59",
+      "title": "Easter egg 59",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "chapter": 1,
+      "completeBefore": "chapter 2",
+      "missableAfterChapter": 1,
+      "missable": true,
+      "guide": "A nod to an earlier game, inside a house in Key Lento. Chapter 1 only.",
+      "revealedTitle": "The Liberty City memoir",
+      "revealedGuide": "In Jason's house in Key Lento, look at the side table by the back door for a memoir about Liberty City, a nod to GTA IV. It's only there during chapter 1, so grab it before the story moves on."
+    },
+    {
+      "id": "ee-60",
+      "title": "Easter egg 60",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "A late-night encounter in the farmland just north of Belville. Go on foot and alone.",
+      "revealedTitle": "The voice in the tall grass",
+      "revealedGuide": "Head into the sugar cane fields just north of Belville on foot, alone, between roughly 2:30 and 4:20 AM in-game. Fog rolls in and an unseen child starts calling you further into the cane; Focus mode shows where the voice is coming from. Follow it and she turns hostile, ending the encounter with a scream. Nothing to unlock."
+    },
+    {
+      "id": "ee-61",
+      "title": "Easter egg 61",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Riquezas Keys",
+      "guide": "A hidden shrine in a hut near a radar tower in Riquezas Keys. Best visited at night.",
+      "revealedTitle": "The Birds Aren't Real shrine",
+      "revealedGuide": "West of Mile Zero Air Station in Riquezas Keys, find the white radar dome on a red lattice tower. Inside hut D-207 is a candlelit shrine with a skull between antlers and a sign claiming birds are a hoax, with anti-bird graffiti and a flamingo nearby. At night owls perch on the towers, watching. Nothing to unlock."
     },
     {
       "id": "mu-1",
