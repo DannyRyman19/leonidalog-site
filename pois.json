@@ -1,5 +1,5 @@
 {
-  "version": 196,
+  "version": 197,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -15896,17 +15896,12 @@
       "id": "fl-089",
       "title": "Flamingo 89",
       "category": "flamingos",
+      "nx": 0.6245,
+      "ny": 0.4653,
       "spoiler": true,
       "guide": "La Perle: south-east of Aunt Zola's Soul Food, in a front yard full of lawn ornaments.",
       "region": "Vice-Dale County",
-      "area": "La Perle",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "area": "La Perle"
     },
     {
       "id": "fl-090",
@@ -15928,17 +15923,12 @@
       "id": "fl-091",
       "title": "Flamingo 91",
       "category": "flamingos",
+      "nx": 0.635,
+      "ny": 0.4357,
       "spoiler": true,
       "guide": "La Perle: north-east of Zak's Liquor, along the north wall of the warehouse yard.",
       "region": "Vice-Dale County",
-      "area": "La Perle",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "area": "La Perle"
     },
     {
       "id": "fl-092",
@@ -20214,18 +20204,13 @@
       "id": "sm-26",
       "title": "Rose High Twin Buns",
       "category": "style-magazines",
+      "nx": 0.621,
+      "ny": 0.452,
       "subgroup": "Lucia",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "A hairstyle magazine for Lucia in south-west La Perle: in the run-down apartment block behind the clothing store, go into ground-floor room 05; it's on the bed.",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "guide": "A hairstyle magazine for Lucia in south-west La Perle: in the run-down apartment block behind the clothing store, go into ground-floor room 05; it's on the bed."
     },
     {
       "id": "sm-27",
@@ -58768,6 +58753,8 @@
       "id": "wp-tyrones-w-10",
       "title": "Tyrone's W-10",
       "category": "weapons",
+      "nx": 0.6295,
+      "ny": 0.4563,
       "subgroup": "Variants",
       "spoiler": true,
       "guide": "Gold W-10 variant: once you've finished Tyrone's side jobs, he calls Jason over to his La Perle apartment to collect it.",
@@ -58778,14 +58765,7 @@
         }
       ],
       "area": "La Perle",
-      "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6257,
-          "ny": 0.4436,
-          "r": 0.0197
-        }
-      ]
+      "region": "Vice-Dale County"
     },
     {
       "id": "wp-moneymaker-w-10",
