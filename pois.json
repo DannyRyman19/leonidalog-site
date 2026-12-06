@@ -1,5 +1,5 @@
 {
-  "version": 193,
+  "version": 194,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -63048,6 +63048,39 @@
       "guide": "A hidden shrine in a hut near a radar tower in Riquezas Keys. Best visited at night.",
       "revealedTitle": "The Birds Aren't Real shrine",
       "revealedGuide": "West of Mile Zero Air Station in Riquezas Keys, find the white radar dome on a red lattice tower. Inside hut D-207 is a candlelit shrine with a skull between antlers and a sign claiming birds are a hoax, with anti-bird graffiti and a flamingo nearby. At night owls perch on the towers, watching. Nothing to unlock."
+    },
+    {
+      "id": "ee-62",
+      "title": "Easter egg 62",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Vice Beach",
+      "guide": "Listen out on foot along a Vice Beach street lined with trees. It isn't marked on the map.",
+      "revealedTitle": "The man in the sewer",
+      "revealedGuide": "On foot in Vice Beach, find the storm drain set into the kerb between two large trees, on a street with a green bike lane and a chain-link fence. Stand by it until a Strange Voice prompt appears: a No Flusher down in the sewer is searching for the DNA he flushed away, and ends up asking for his lawyer. Nothing to unlock."
+    },
+    {
+      "id": "ee-63",
+      "title": "Easter egg 63",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "An unusual customer at a petrol station shop in Port Gellhorn.",
+      "revealedTitle": "Jumbo the gator",
+      "revealedGuide": "Hang around the petrol station shop in Port Gellhorn and an alligator wanders in. The clerk introduces it as Jumbo and asks you to feed it a hot dog. Nothing to unlock."
+    },
+    {
+      "id": "ee-64",
+      "title": "Easter egg 64",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Emerald Springs",
+      "guide": "Use a coin-operated scenic telescope in Emerald Springs.",
+      "revealedTitle": "The Bigfoot prankster",
+      "revealedGuide": "Look through the scenic lookout telescope in Emerald Springs and a man in a Bigfoot costume leaps out to scare you. It's a prank, separate from the real creature in Easter egg 2. Nothing to unlock."
     },
     {
       "id": "mu-1",
