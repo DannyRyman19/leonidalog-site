@@ -1,5 +1,5 @@
 {
-  "version": 194,
+  "version": 195,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -16180,65 +16180,45 @@
       "id": "fl-109",
       "title": "Flamingo 109",
       "category": "flamingos",
+      "nx": 0.6752,
+      "ny": 0.3629,
       "spoiler": true,
       "guide": "Waning Sands: at the south end, on a muddy patch in the river south of the houses.",
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "area": "Waning Sands"
     },
     {
       "id": "fl-110",
       "title": "Flamingo 110",
       "category": "flamingos",
+      "nx": 0.6706,
+      "ny": 0.3563,
       "spoiler": true,
       "guide": "Waning Sands: in the back yard of the house south-west of the covered-pool pond (1 of 2 there).",
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "area": "Waning Sands"
     },
     {
       "id": "fl-111",
       "title": "Flamingo 111",
       "category": "flamingos",
+      "nx": 0.6702,
+      "ny": 0.3564,
       "spoiler": true,
       "guide": "Waning Sands: same back yard south-west of the covered-pool pond (2 of 2 there).",
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "area": "Waning Sands"
     },
     {
       "id": "fl-112",
       "title": "Flamingo 112",
       "category": "flamingos",
+      "nx": 0.6756,
+      "ny": 0.3367,
       "spoiler": true,
       "guide": "Waning Sands: south-east of Alpha Sports, on the east side of the middle house in the top-right row.",
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "areas": [
-        {
-          "nx": 0.651,
-          "ny": 0.2972,
-          "r": 0.0584
-        }
-      ]
+      "area": "Waning Sands"
     },
     {
       "id": "fl-113",
@@ -16292,65 +16272,45 @@
       "id": "fl-116",
       "title": "Flamingo 116",
       "category": "flamingos",
+      "nx": 0.6676,
+      "ny": 0.2391,
       "spoiler": true,
       "guide": "Richard Barebone National Park: on the east shore near the shipwreck, on a rock just north of it.",
       "region": "Leonard County",
-      "area": "Richard Barebone National Park",
-      "areas": [
-        {
-          "nx": 0.6576,
-          "ny": 0.241,
-          "r": 0.0244
-        }
-      ]
+      "area": "Richard Barebone National Park"
     },
     {
       "id": "fl-117",
       "title": "Flamingo 117",
       "category": "flamingos",
+      "nx": 0.6665,
+      "ny": 0.2401,
       "spoiler": true,
       "guide": "Richard Barebone National Park: inside the shipwreck.",
       "region": "Leonard County",
-      "area": "Richard Barebone National Park",
-      "areas": [
-        {
-          "nx": 0.6576,
-          "ny": 0.241,
-          "r": 0.0244
-        }
-      ]
+      "area": "Richard Barebone National Park"
     },
     {
       "id": "fl-118",
       "title": "Flamingo 118",
       "category": "flamingos",
+      "nx": 0.7017,
+      "ny": 0.2217,
       "spoiler": true,
       "guide": "Little Hardin Island: south of the lighthouse at the north tip, in a small rocky hole by the water.",
       "region": "Leonard County",
-      "area": "Little Hardin Island",
-      "areas": [
-        {
-          "nx": 0.6915,
-          "ny": 0.2322,
-          "r": 0.0241
-        }
-      ]
+      "area": "Little Hardin Island"
     },
     {
       "id": "fl-119",
       "title": "Flamingo 119",
       "category": "flamingos",
+      "nx": 0.702,
+      "ny": 0.2213,
       "spoiler": true,
       "guide": "Little Hardin Island: a little north of the rocky hole south of the lighthouse.",
       "region": "Leonard County",
-      "area": "Little Hardin Island",
-      "areas": [
-        {
-          "nx": 0.6915,
-          "ny": 0.2322,
-          "r": 0.0241
-        }
-      ]
+      "area": "Little Hardin Island"
     },
     {
       "id": "fl-120",
