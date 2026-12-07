@@ -1,5 +1,5 @@
 {
-  "version": 198,
+  "version": 199,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -3796,7 +3796,7 @@
       "guide": "Strangers & Freaks side mission, strand 12. Unlocks in chapter 3.",
       "revealedTitle": "Dunk's Robbery Tips",
       "revealedGivenBy": "Dunk",
-      "revealedGuide": "Dunk's strand, mission 1 of 1. Unlocks in chapter 3. Counts towards the Strangers & Freaks trophy.",
+      "revealedGuide": "Dunk's strand, mission 1 of 1. Unlocks late in chapter 3, when Dunk texts you and three tips appear on the map (track them under Map, Robberies). Either character. Counts towards the Strangers & Freaks trophy. Raid three dealer stashes and bring the drugs back to Dunk's trailer for cash: Starlet Motel room 08 (4 meth packs in the kitchen and bathroom; a guard waits outside and two armed junkies open fire inside), a trailer at Scattered Pines (4 meth packs, 3 at the back and 1 in the fridge), and a green trailer at Lost Vista (4 pill packs on the living-room table and the bedroom bed; the most enemies, so clear them first).",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -13860,7 +13860,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. 5 melee takedowns in a row without dying.",
+      "guide": "Combat challenge. 5 melee takedowns in a row without dying (knockouts count as well as kills).",
       "iconURL": "https://leonidalog.app/images/challenges/ch-02.jpg"
     },
     {
@@ -13869,7 +13869,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. Hit 3 people with one explosive.",
+      "guide": "Combat challenge. Hit 3 people with one explosive (injuring them counts, they don't have to die).",
       "iconURL": "https://leonidalog.app/images/challenges/ch-03.jpg"
     },
     {
@@ -13896,7 +13896,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. 7 sniper kills on unaware targets, without dying or being arrested.",
+      "guide": "Combat challenge. 7 scoped sniper kills on unaware targets, without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-06.jpg"
     },
     {
@@ -13905,7 +13905,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. Hit 5 people with fire inside 15 seconds.",
+      "guide": "Combat challenge. Hit 5 people with fire inside 15 seconds (injuring them counts).",
       "iconURL": "https://leonidalog.app/images/challenges/ch-07.jpg"
     },
     {
@@ -13923,7 +13923,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. 3 sniper kills inside 10 seconds from 300 ft or more.",
+      "guide": "Combat challenge. 3 scoped sniper kills inside 10 seconds from 300 ft or more.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-09.jpg"
     },
     {
@@ -13932,7 +13932,7 @@
       "category": "game-challenges",
       "subgroup": "Combat",
       "spoiler": true,
-      "guide": "Combat challenge. Hit 8 people with explosives inside 20 seconds without taking damage.",
+      "guide": "Combat challenge. Hit 8 people with explosives inside 20 seconds without taking damage (injuring them counts).",
       "iconURL": "https://leonidalog.app/images/challenges/ch-10.jpg"
     },
     {
@@ -13962,7 +13962,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Carjack 3 vehicles and take them to a Pay 'n' Spray, same day.",
+      "guide": "Criminal challenge. Carjack 3 vehicles and take them to a Pay 'n' Spray, same day, without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-13.jpg"
     },
     {
@@ -13971,7 +13971,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Take $500 from people on the street in one day.",
+      "guide": "Criminal challenge. Take $500 from people on the street in one day, without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-14.jpg"
     },
     {
@@ -13989,7 +13989,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Take weapons from the trunks of 5 different police cars.",
+      "guide": "Criminal challenge. Take weapons from the trunks of 5 different police cars, without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-16.jpg"
     },
     {
@@ -14019,7 +14019,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Register or respray stolen cars from 10 different makers inside 30 minutes.",
+      "guide": "Criminal challenge. Register or respray stolen cars from 10 different makers at a Pay 'n' Spray inside 30 minutes, without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-19.jpg"
     },
     {
@@ -14028,7 +14028,7 @@
       "category": "game-challenges",
       "subgroup": "Criminal",
       "spoiler": true,
-      "guide": "Criminal challenge. Make $100,000 selling stolen vehicles in one day.",
+      "guide": "Criminal challenge. Make $100,000 selling stolen vehicles in one day (any fence or Pay 'n' Spray), without dying or being arrested.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-20.jpg"
     },
     {
@@ -14113,7 +14113,7 @@
       "category": "game-challenges",
       "subgroup": "Exploration",
       "spoiler": true,
-      "guide": "Exploration challenge. Ride a train 1 mile in each of the 5 counties in one day.",
+      "guide": "Exploration challenge. Ride a train 1 mile in each of the 5 counties in one day. Skipping the ride doesn't count.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-26.jpg"
     },
     {
@@ -14246,7 +14246,7 @@
       "category": "game-challenges",
       "subgroup": "Fitness",
       "spoiler": true,
-      "guide": "Fitness challenge. Strength level 4 with both characters, 5 days in a row.",
+      "guide": "Fitness challenge. Jason and Lucia both at Strength level 4 at the same time, for 5 days in a row.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-36.jpg"
     },
     {
@@ -14255,7 +14255,7 @@
       "category": "game-challenges",
       "subgroup": "Fitness",
       "spoiler": true,
-      "guide": "Fitness challenge. Cardio level 4 with both characters, 5 days in a row.",
+      "guide": "Fitness challenge. Jason and Lucia both at Cardio level 4 at the same time, for 5 days in a row.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-37.jpg"
     },
     {
@@ -14282,7 +14282,7 @@
       "category": "game-challenges",
       "subgroup": "Fitness",
       "spoiler": true,
-      "guide": "Fitness challenge. Cycle from the Grayson guest house to the Southwind bar inside 22 minutes without falling off.",
+      "guide": "Fitness challenge. Cycle from Williams Guest House in Grayson to Chicky's Tiki Bar in Southwind inside 22 minutes without falling off.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-40.jpg"
     },
     {
@@ -14592,7 +14592,7 @@
       "category": "game-challenges",
       "subgroup": "Survival",
       "spoiler": true,
-      "guide": "Survival challenge. Gold in 3 shooting range events in a row without failing or quitting.",
+      "guide": "Survival challenge. Gold in the Master challenge of 3 shooting range events in a row, without failing or quitting.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-67.jpg"
     },
     {
@@ -14604,7 +14604,7 @@
       "category": "game-challenges",
       "subgroup": "Survival",
       "spoiler": true,
-      "guide": "Survival challenge. Kill a boar, a rattlesnake and a panther inside 15 minutes without taking damage.",
+      "guide": "Survival challenge. Kill a boar, a rattlesnake and a panther inside 15 minutes without taking any damage from enemies or animals.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-68.jpg"
     },
     {
@@ -14644,7 +14644,7 @@
       "category": "game-challenges",
       "subgroup": "Vehicle",
       "spoiler": true,
-      "guide": "Vehicle challenge. Discover 6 vehicles.",
+      "guide": "Vehicle challenge. Discover 6 vehicles (examining one counts).",
       "iconURL": "https://leonidalog.app/images/challenges/ch-71.jpg"
     },
     {
@@ -14707,7 +14707,7 @@
       "category": "game-challenges",
       "subgroup": "Vehicle",
       "spoiler": true,
-      "guide": "Vehicle challenge. Land a plane on a moving train without wrecking it.",
+      "guide": "Vehicle challenge. Land a plane on a moving train without the plane being destroyed.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-77.jpg"
     },
     {
@@ -14716,7 +14716,7 @@
       "category": "game-challenges",
       "subgroup": "Vehicle",
       "spoiler": true,
-      "guide": "Vehicle challenge. Parachute from half a mile up into the Oceanarium's orca or dolphin tank.",
+      "guide": "Vehicle challenge. Parachute from half a mile up into the orca or dolphin tank at the Vice City Oceanarium, without dying.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-78.jpg"
     },
     {
@@ -14728,7 +14728,7 @@
       "category": "game-challenges",
       "subgroup": "Vehicle",
       "spoiler": true,
-      "guide": "Vehicle challenge. Win at the Mud Club, Gellhorn and Boone in one day, 3 wins in a row.",
+      "guide": "Vehicle challenge. Win at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway in one day, 3 wins in a row, with no quitting or restarting.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-79.jpg"
     },
     {
@@ -19713,7 +19713,7 @@
       "category": "watches",
       "subgroup": "Mariana County",
       "spoiler": true,
-      "guide": "In the safe of a sunken yacht off the tip of Belpoint: dive down and go in from the stern.",
+      "guide": "In the safe of a sunken yacht off the tip of Belpoint: dive down and go in from the stern. The safe code is 731997 (it's also written behind a painting in the cabin).",
       "region": "Mariana County",
       "area": "Belpoint"
     },
@@ -28597,7 +28597,7 @@
       "spoiler": true,
       "guide": "Clear the operation.",
       "revealedTitle": "Mill Station Radar Base",
-      "revealedGuide": "Run by other criminals.",
+      "revealedGuide": "Run by other criminals. Worth a look inside: in the lab, on a tray beside a patient's chair, is an experimental drug. Taking it permanently raises the maximum health of the character who takes it (only that character). Open from chapter 1.",
       "nx": 0.4225,
       "ny": 0.6551,
       "region": "Mariana County",
@@ -50116,7 +50116,7 @@
       "ny": 0.3238,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: inside a garage, at the pin."
+      "guide": "Ambrosia: inside the gang-run Hog Stars Garage near the Pay 'n' Spray (a gang operation), at the pin. Clear out the gang, then drive it away: it's unlocked, so no key is needed."
     },
     {
       "id": "sv-78",
@@ -62438,7 +62438,7 @@
       "region": "Vice-Dale County",
       "guide": "A long climb up the tallest radio tower in Vice-Dale County, north of Hamlet. Bring patience: it takes several minutes.",
       "revealedTitle": "A literal Easter egg",
-      "revealedGuide": "Head north out of Hamlet to the tall red-and-white radio tower and climb the ladders to the top (5 to 7 minutes; sprinting helps). Grab the painted egg from the bird's nest on the right side of the top platform and throw it over the edge. A cutscene shows it splattering the windscreen of a car whose driver looks straight out of 1980s Vice City. There's no reward, so base jump or climb back down."
+      "revealedGuide": "Head north out of Hamlet to the tall red-and-white radio tower and climb the ladders to the top (5 to 7 minutes; sprinting helps). Grab the painted egg from the bird's nest on the right side of the top platform and throw it over the edge. A cutscene shows it splattering the windscreen of a car whose driver looks straight out of 1980s Vice City. Climb one more level above the nest and you'll find an influencer perched up there, filming a stunt for views. There's no reward, so base jump or climb back down."
     },
     {
       "id": "ee-15",
@@ -63076,6 +63076,74 @@
       "guide": "Use a coin-operated scenic telescope in Emerald Springs.",
       "revealedTitle": "The Bigfoot prankster",
       "revealedGuide": "Look through the scenic lookout telescope in Emerald Springs and a man in a Bigfoot costume leaps out to scare you. It's a prank, separate from the real creature in Easter egg 2. Nothing to unlock."
+    },
+    {
+      "id": "ee-65",
+      "title": "Easter egg 65",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "An unusual dog kennel in a back garden in Capri.",
+      "revealedTitle": "The Braithwaite Manor kennel",
+      "revealedGuide": "In the back garden of a house in Capri, a pink poodle lives in a miniature replica of Braithwaite Manor from Red Dead Redemption 2. Take the side stairs up to the roof for a collectible card. Optionally, blow the garage open with grenades (five does it) for a pistol in the parked car's trunk."
+    },
+    {
+      "id": "ee-66",
+      "title": "Easter egg 66",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Frampton Islands",
+      "guide": "A locked bunker door with a keypad on the Frampton Islands, off the north-east coast. Reach it by boat or aircraft.",
+      "revealedTitle": "The Frampton Islands bunker",
+      "revealedGuide": "Head to the northern tip of Frampton Island, off north-east Lummox County, and find the bunker door with a keypad set into the hillside. Enter code 3612. Inside, a water-testing corridor leads to a ladder down into a sewage chamber with bodies, including ones that look like your character and Dr Merle if you've finished The Final Flush. It's a creepy dead end with no loot.",
+      "guideLinks": {
+        "The Final Flush": "sf-52"
+      }
+    },
+    {
+      "id": "ee-67",
+      "title": "Easter egg 67",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "A patriotic hiker on the Mount Kalaga cycling trail. It can take a while for him to show up.",
+      "revealedTitle": "Fireworks on Mount Kalaga",
+      "revealedGuide": "On the Mount Kalaga cycling trail in Kalaga National Park, wait for a hiker running with an American flag (he can take anywhere from a few minutes to a couple of hours to appear). Knock him down with a light punch, pick up the flag and carry it up the trail to the summit without dropping it. Plant it by the eagle's nest at the edge and a short fireworks show plays. Nothing to unlock."
+    },
+    {
+      "id": "ee-68",
+      "title": "Easter egg 68",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A night-time visit to an abandoned hilltop campsite in northern Kelly County, near the Lummox County line.",
+      "revealedTitle": "The interdimensional van",
+      "revealedGuide": "At night, head to the abandoned hilltop campsite in the north of Kelly County, close to the Lummox County line. A flash of light and sparks reveals a psychedelic-painted Bravado Youga with its doors open. Pick up the phone lying on the ground to watch a clip of a man vanishing in a blue light, after which a new marker appears on your map. If the flash doesn't happen, sleep and come back another night."
+    },
+    {
+      "id": "ee-69",
+      "title": "Easter egg 69",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Behind the reception desk of the motel in Port Gellhorn, from chapter 2.",
+      "revealedTitle": "The Liberty City postcard",
+      "revealedGuide": "At the Starlet Motel in Port Gellhorn (from chapter 2), look at the numbered key shelf behind the reception desk. A postcard from Liberty City sits in slot 7, a nod to a possible future setting."
+    },
+    {
+      "id": "ee-70",
+      "title": "Easter egg 70",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Kalaga National Park",
+      "guide": "A control room at the dam on the reservoir in Kalaga National Park. Takes about a week of in-game time.",
+      "revealedTitle": "Draining Kalaga Reservoir",
+      "revealedGuide": "Go to the dam on Kalaga Reservoir in Kalaga National Park. Climb onto the roof of the control building and drop in through the hatch. Set the control panel to LOW and pull the lever, then sleep for about 6 or 7 in-game days. The reservoir drains, and on the exposed lakebed, by a wrecked car to the south, you'll find the rare Patriarch DRX pistol. You also get a bucket hat."
     },
     {
       "id": "mu-1",
