@@ -1,5 +1,5 @@
 {
-  "version": 202,
+  "version": 203,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -10739,8 +10739,8 @@
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
       "spoiler": true,
-      "nx": 0.5765,
-      "ny": 0.5051,
+      "nx": 0.5772,
+      "ny": 0.5053,
       "region": "Vice-Dale County",
       "area": "Balsero",
       "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
@@ -15758,33 +15758,23 @@
       "id": "fl-078",
       "title": "Flamingo 78",
       "category": "flamingos",
+      "nx": 0.6062,
+      "ny": 0.5286,
       "spoiler": true,
       "guide": "Little Cuba: south-west of the Little Cuba Souvenir Store, in the front yard of a beige house.",
       "region": "Vice-Dale County",
-      "area": "Little Cuba",
-      "areas": [
-        {
-          "nx": 0.6086,
-          "ny": 0.5216,
-          "r": 0.0166
-        }
-      ]
+      "area": "Little Cuba"
     },
     {
       "id": "fl-079",
       "title": "Flamingo 79",
       "category": "flamingos",
+      "nx": 0.6703,
+      "ny": 0.5242,
       "spoiler": true,
       "guide": "Downtown: south of Top Fun Drones, east of the orange tents.",
       "region": "Vice-Dale County",
-      "area": "Downtown",
-      "areas": [
-        {
-          "nx": 0.643,
-          "ny": 0.5281,
-          "r": 0.0321
-        }
-      ]
+      "area": "Downtown"
     },
     {
       "id": "fl-080",
@@ -20240,18 +20230,13 @@
       "id": "sm-27",
       "title": "80s Pop Shimmer Makeup",
       "category": "style-magazines",
+      "nx": 0.5886,
+      "ny": 0.5051,
       "subgroup": "Lucia",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Little Cuba",
-      "guide": "A makeup magazine for Lucia in Little Cuba: in the long green building with clothes painted on its walls, next to the Ammu-Nation, on a table in the office.",
-      "areas": [
-        {
-          "nx": 0.6086,
-          "ny": 0.5216,
-          "r": 0.0166
-        }
-      ]
+      "guide": "A makeup magazine for Lucia in Little Cuba: in the long green building with clothes painted on its walls, next to the Ammu-Nation, on a table in the office."
     },
     {
       "id": "sm-28",
@@ -58111,6 +58096,8 @@
       "id": "wp-low-point-nipper-38",
       "title": "Low Point Nipper .38",
       "category": "weapons",
+      "nx": 0.6044,
+      "ny": 0.5053,
       "subgroup": "Variants",
       "spoiler": true,
       "guide": "Nipper .38 variant on a big round roof vent among the air-con units above the payday loans store in Little Cuba. Climb up from the car park at the back. Playing as Lucia works.",
@@ -58121,14 +58108,7 @@
         }
       ],
       "area": "Little Cuba",
-      "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.6086,
-          "ny": 0.5216,
-          "r": 0.0166
-        }
-      ]
+      "region": "Vice-Dale County"
     },
     {
       "id": "wp-turnt-nipper-38",
