@@ -1,5 +1,5 @@
 {
-  "version": 201,
+  "version": 202,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5581,6 +5581,7 @@
     },
     {
       "id": "cd-02-02",
+      "imageURL": "https://leonidalog.app/images/cards/cd-02-02.jpg",
       "title": "Antoine Bello - Standard",
       "category": "cards",
       "subgroup": "Vice City Narcos",
@@ -5589,7 +5590,7 @@
       "ny": 0.5665,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "One of the 24 cards in the Vice City Narcos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Narcos set. At the courts under the I-97 bridge, on the bench where people hang out."
     },
     {
       "id": "cd-02-03",
@@ -7320,7 +7321,7 @@
       "ny": 0.4836,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. High up on the fire escape, on the landing by the camouflage bag."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. Up on the billboard, on its walkway by the camouflage bag."
     },
     {
       "id": "cd-07-10",
@@ -7464,15 +7465,16 @@
     },
     {
       "id": "cd-07-21",
+      "imageURL": "https://leonidalog.app/images/cards/cd-07-21.jpg",
       "title": "Tayson Briggs - Standard",
       "category": "cards",
       "subgroup": "Liberty City Wrath",
       "spoiler": true,
-      "nx": 0.6028,
-      "ny": 0.5618,
+      "nx": 0.6025,
+      "ny": 0.5613,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. On the roof, on the low wall over the car park, next to a radio."
     },
     {
       "id": "cd-07-22",
@@ -8117,15 +8119,16 @@
     },
     {
       "id": "cd-09-23",
+      "imageURL": "https://leonidalog.app/images/cards/cd-09-23.jpg",
       "title": "Terrance Ericks - Gold",
       "category": "cards",
       "subgroup": "Los Santos Panic",
       "spoiler": true,
-      "nx": 0.6018,
-      "ny": 0.553,
+      "nx": 0.602,
+      "ny": 0.5528,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 24 cards in the Los Santos Panic set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Panic set. On the roof, on the ledge by the striped deckchair, looking over the river."
     },
     {
       "id": "cd-09-24",
@@ -8753,6 +8756,7 @@
     },
     {
       "id": "cd-12-11",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-11.jpg",
       "title": "Chastity - Standard",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8761,7 +8765,7 @@
       "ny": 0.5627,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. Behind the shops, in the red skip full of mannequin parts."
     },
     {
       "id": "cd-12-12",
@@ -8917,6 +8921,7 @@
     },
     {
       "id": "cd-12-24",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-24.jpg",
       "title": "Skyla - Standard",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
@@ -8925,7 +8930,7 @@
       "ny": 0.5763,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. Outside the Velvet Palm motel reception, on the ground by the pink chair."
     },
     {
       "id": "cd-13-01",
@@ -9143,6 +9148,7 @@
     },
     {
       "id": "cd-13-17",
+      "imageURL": "https://leonidalog.app/images/cards/cd-13-17.jpg",
       "title": "Tracy - Standard",
       "category": "cards",
       "subgroup": "Delights Dancers",
@@ -9151,7 +9157,7 @@
       "ny": 0.5482,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 18 cards in the Delights Dancers set. Follow the map pin."
+      "guide": "One of the 18 cards in the Delights Dancers set. On the top floor, in the plant room, on the floor by the green crate and the step ladder."
     },
     {
       "id": "cd-13-18",
@@ -9389,6 +9395,7 @@
     },
     {
       "id": "cd-14-18",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-18.jpg",
       "title": "Kelly - Purple",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9397,7 +9404,7 @@
       "ny": 0.5753,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. On top of the shipping container, by the folding chair and the radio."
     },
     {
       "id": "cd-14-19",
@@ -10006,15 +10013,16 @@
     },
     {
       "id": "cd-15-28",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-28.jpg",
       "title": "Louise - Bronze",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
       "spoiler": true,
-      "nx": 0.6127,
-      "ny": 0.5592,
+      "nx": 0.6128,
+      "ny": 0.5593,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. On the roof, on the ledge by the blue chair, above the canal."
     },
     {
       "id": "cd-15-29",
@@ -11085,6 +11093,7 @@
     },
     {
       "id": "cd-18-01",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-01.jpg",
       "title": "Capsule - Light Blue",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
@@ -11093,7 +11102,7 @@
       "ny": 0.5773,
       "region": "Vice-Dale County",
       "area": "Tequesta",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. In the little plaza, on the chess table."
     },
     {
       "id": "cd-18-02",
@@ -15703,6 +15712,7 @@
     },
     {
       "id": "fl-075",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-075.jpg",
       "title": "Flamingo 75",
       "category": "flamingos",
       "spoiler": true,
@@ -26217,6 +26227,7 @@
     },
     {
       "id": "hp-074",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-074.jpg",
       "title": "I-97 courts (3)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -26229,6 +26240,7 @@
     },
     {
       "id": "hp-057",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-057.jpg",
       "title": "I-97 courts (1)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -26241,6 +26253,7 @@
     },
     {
       "id": "hp-059",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-059.jpg",
       "title": "I-97 courts (2)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -26253,6 +26266,7 @@
     },
     {
       "id": "hp-075",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-075.jpg",
       "title": "I-97 courts (4)",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -26265,6 +26279,7 @@
     },
     {
       "id": "hp-021",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-021.jpg",
       "title": "SW 17th St by VCIA",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -26277,6 +26292,7 @@
     },
     {
       "id": "hp-038",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-038.jpg",
       "title": "Westbrook Dr, Salton",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -61631,6 +61647,7 @@
     },
     {
       "id": "sa-043",
+      "imageURL": "https://leonidalog.app/images/street-art/sa-043.jpg",
       "title": "Armchair 487 (Rockridge)",
       "category": "street-art",
       "subgroup": "Armchairs",
