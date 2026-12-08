@@ -1,5 +1,5 @@
 {
-  "version": 199,
+  "version": 200,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -6179,7 +6179,7 @@
       "category": "cards",
       "subgroup": "Vice City Manatees",
       "spoiler": true,
-      "nx": 0.5922,
+      "nx": 0.5924,
       "ny": 0.47,
       "region": "Vice-Dale County",
       "area": "Rockridge",
@@ -8567,8 +8567,8 @@
       "category": "cards",
       "subgroup": "Backyard Wrestling",
       "spoiler": true,
-      "nx": 0.5951,
-      "ny": 0.4836,
+      "nx": 0.5959,
+      "ny": 0.4833,
       "region": "Vice-Dale County",
       "area": "Rockridge",
       "guide": "One of the 12 cards in the Backyard Wrestling set. Follow the map pin."
@@ -15835,17 +15835,12 @@
       "id": "fl-084",
       "title": "Flamingo 84",
       "category": "flamingos",
+      "nx": 0.5841,
+      "ny": 0.4826,
       "spoiler": true,
       "guide": "Rockridge: west of Salon Belle, along the riverbank.",
       "region": "Vice-Dale County",
-      "area": "Rockridge",
-      "areas": [
-        {
-          "nx": 0.6007,
-          "ny": 0.4813,
-          "r": 0.0204
-        }
-      ]
+      "area": "Rockridge"
     },
     {
       "id": "fl-085",
@@ -18321,8 +18316,8 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "nx": 0.5896,
-      "ny": 0.4752,
+      "nx": 0.5968,
+      "ny": 0.4771,
       "guide": "Landmark 29. Scan it with WAiNK: the sign in front of Fleeca Field, the Manatees' stadium in western Rockridge.",
       "slot": 29
     },
@@ -59267,8 +59262,8 @@
       ],
       "area": "Rockridge",
       "region": "Vice-Dale County",
-      "nx": 0.6077,
-      "ny": 0.495
+      "nx": 0.6074,
+      "ny": 0.4954
     },
     {
       "id": "wp-final-chapter-kvga-12",
