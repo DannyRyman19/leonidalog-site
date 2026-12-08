@@ -1,5 +1,5 @@
 {
-  "version": 205,
+  "version": 206,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -6269,6 +6269,7 @@
     },
     {
       "id": "cd-04-06",
+      "imageURL": "https://leonidalog.app/images/cards/cd-04-06.jpg",
       "title": "Badge - Dusty Pink",
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
@@ -6277,7 +6278,7 @@
       "ny": 0.5042,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 30 cards in the Vice City Club De Futbol set. Follow the map pin."
+      "guide": "One of the 30 cards in the Vice City Club De Futbol set. In a bedroom, on the bedside table next to the football."
     },
     {
       "id": "cd-04-07",
@@ -7590,6 +7591,7 @@
     },
     {
       "id": "cd-08-07",
+      "imageURL": "https://leonidalog.app/images/cards/cd-08-07.jpg",
       "title": "Carlos Larios - Silver",
       "category": "cards",
       "subgroup": "Los Santos Corkers",
@@ -7598,7 +7600,7 @@
       "ny": 0.5053,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 24 cards in the Los Santos Corkers set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Corkers set. In the warehouse office by the exit, pinned to the noticeboard."
     },
     {
       "id": "cd-08-08",
@@ -8358,6 +8360,7 @@
     },
     {
       "id": "cd-10-17",
+      "imageURL": "https://leonidalog.app/images/cards/cd-10-17.jpg",
       "title": "Rider Butler - Bronze",
       "category": "cards",
       "subgroup": "Los Santos Pounders",
@@ -8366,7 +8369,7 @@
       "ny": 0.5033,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 24 cards in the Los Santos Pounders set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Pounders set. In the living room, on the bookshelf under the window."
     },
     {
       "id": "cd-10-18",
@@ -10026,6 +10029,7 @@
     },
     {
       "id": "cd-15-29",
+      "imageURL": "https://leonidalog.app/images/cards/cd-15-29.jpg",
       "title": "Louise - Gold",
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
@@ -10034,7 +10038,7 @@
       "ny": 0.5059,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Nine1Nine Dancers set. On the roof, by the air-con units at the edge, where the Laird 350 sniper rifle also lies."
     },
     {
       "id": "cd-15-30",
@@ -10323,6 +10327,7 @@
     },
     {
       "id": "cd-16-15",
+      "imageURL": "https://leonidalog.app/images/cards/cd-16-15.jpg",
       "title": "iFred - Purple",
       "category": "cards",
       "subgroup": "The Legends of Ratface",
@@ -10331,7 +10336,7 @@
       "ny": 0.4954,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in The Legends of Ratface set. Follow the map pin."
+      "guide": "One of the 36 cards in The Legends of Ratface set. In a small bedroom by the back door, on the shelf beside the bed."
     },
     {
       "id": "cd-16-16",
@@ -11070,6 +11075,7 @@
     },
     {
       "id": "cd-17-35",
+      "imageURL": "https://leonidalog.app/images/cards/cd-17-35.jpg",
       "title": "They  - Red",
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
@@ -11078,7 +11084,7 @@
       "ny": 0.5003,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
+      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Up on the billboard, on its walkway by the folding chair."
     },
     {
       "id": "cd-17-36",
@@ -11281,6 +11287,7 @@
     },
     {
       "id": "cd-18-16",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-16.jpg",
       "title": "Funny Bones - Light Blue",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
@@ -11289,7 +11296,7 @@
       "ny": 0.5064,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. In the kitchen, in the open drawer beside the cooker."
     },
     {
       "id": "cd-18-17",
@@ -16708,15 +16715,26 @@
     },
     {
       "id": "mz-18",
+      "imageURL": "https://leonidalog.app/images/magazines/mz-18.jpg",
       "title": "Lights, Camera, Affirmative Action",
       "category": "magazines",
       "subgroup": "Vice City",
       "spoiler": true,
-      "nx": 0.6702,
-      "ny": 0.5743,
-      "guide": "Tequesta Retreat: on a table in the Pegassi Residences penthouse. Chapter 5.",
+      "guide": "There are two copies, either one counts. Tequesta Retreat: on a table in the Pegassi Residences penthouse (chapter 5). Balsero: in a house near NW 24th Pl, on the bedroom chest of drawers.",
       "region": "Vice City",
-      "area": "Tequesta Retreat"
+      "area": "Tequesta Retreat",
+      "areas": [
+        {
+          "nx": 0.6702,
+          "ny": 0.5743,
+          "r": 0.0008
+        },
+        {
+          "nx": 0.5338,
+          "ny": 0.5034,
+          "r": 0.0008
+        }
+      ]
     },
     {
       "id": "mz-19",
@@ -26393,6 +26411,7 @@
     },
     {
       "id": "hp-012",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-012.jpg",
       "title": "NW 24th Pl, Balsero",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
