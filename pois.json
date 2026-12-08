@@ -1,5 +1,5 @@
 {
-  "version": 200,
+  "version": 201,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -6175,6 +6175,7 @@
     },
     {
       "id": "cd-03-24",
+      "imageURL": "https://leonidalog.app/images/cards/cd-03-24.jpg",
       "title": "Reggie Pierce - Standard",
       "category": "cards",
       "subgroup": "Vice City Manatees",
@@ -6183,7 +6184,7 @@
       "ny": 0.47,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 24 cards in the Vice City Manatees set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Manatees set. In the covered glass walkway over the road, on the floor by the bench."
     },
     {
       "id": "cd-04-01",
@@ -7310,6 +7311,7 @@
     },
     {
       "id": "cd-07-09",
+      "imageURL": "https://leonidalog.app/images/cards/cd-07-09.jpg",
       "title": "B'ryan Barnett - Gold",
       "category": "cards",
       "subgroup": "Liberty City Wrath",
@@ -7318,7 +7320,7 @@
       "ny": 0.4836,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 24 cards in the Liberty City Wrath set. Follow the map pin."
+      "guide": "One of the 24 cards in the Liberty City Wrath set. High up on the fire escape, on the landing by the camouflage bag."
     },
     {
       "id": "cd-07-10",
@@ -8028,6 +8030,7 @@
     },
     {
       "id": "cd-09-17",
+      "imageURL": "https://leonidalog.app/images/cards/cd-09-17.jpg",
       "title": "Oluwa Mohammed - Standard",
       "category": "cards",
       "subgroup": "Los Santos Panic",
@@ -8036,7 +8039,7 @@
       "ny": 0.4875,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 24 cards in the Los Santos Panic set. Follow the map pin."
+      "guide": "One of the 24 cards in the Los Santos Panic set. In a small office, on the desk next to the kitchen roll."
     },
     {
       "id": "cd-09-18",
@@ -8563,6 +8566,7 @@
     },
     {
       "id": "cd-11-09",
+      "imageURL": "https://leonidalog.app/images/cards/cd-11-09.jpg",
       "title": "Katie K - Standard",
       "category": "cards",
       "subgroup": "Backyard Wrestling",
@@ -8571,7 +8575,7 @@
       "ny": 0.4833,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 12 cards in the Backyard Wrestling set. Follow the map pin."
+      "guide": "One of the 12 cards in the Backyard Wrestling set. On the roof, on the low ledge next to a plastic chair."
     },
     {
       "id": "cd-11-10",
@@ -15833,6 +15837,7 @@
     },
     {
       "id": "fl-084",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-084.jpg",
       "title": "Flamingo 84",
       "category": "flamingos",
       "nx": 0.5841,
@@ -15844,6 +15849,7 @@
     },
     {
       "id": "fl-085",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-085.jpg",
       "title": "Flamingo 85",
       "category": "flamingos",
       "spoiler": true,
@@ -18310,6 +18316,7 @@
     },
     {
       "id": "wl-fleeca-field",
+      "imageURL": "https://leonidalog.app/images/waink/wl-fleeca-field.jpg",
       "title": "Fleeca Field",
       "category": "waink",
       "subgroup": "Landmarks",
@@ -26360,6 +26367,7 @@
     },
     {
       "id": "hp-083",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-083.jpg",
       "title": "Samba Pl courtyard",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
