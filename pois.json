@@ -1,5 +1,5 @@
 {
-  "version": 204,
+  "version": 205,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5455,8 +5455,8 @@
       "category": "cards",
       "subgroup": "Vice City Flamingos",
       "spoiler": true,
-      "nx": 0.5317,
-      "ny": 0.4828,
+      "nx": 0.5319,
+      "ny": 0.482,
       "region": "Vice-Dale County",
       "area": "Balsero",
       "guide": "One of the 24 cards in the Vice City Flamingos set. In the gas station: in the back room behind the glass door, on top of the microwave.",
@@ -6273,7 +6273,7 @@
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
       "spoiler": true,
-      "nx": 0.5376,
+      "nx": 0.5372,
       "ny": 0.5042,
       "region": "Vice-Dale County",
       "area": "Balsero",
@@ -7594,8 +7594,8 @@
       "category": "cards",
       "subgroup": "Los Santos Corkers",
       "spoiler": true,
-      "nx": 0.5619,
-      "ny": 0.5051,
+      "nx": 0.5623,
+      "ny": 0.5053,
       "region": "Vice-Dale County",
       "area": "Balsero",
       "guide": "One of the 24 cards in the Los Santos Corkers set. Follow the map pin."
@@ -10030,8 +10030,8 @@
       "category": "cards",
       "subgroup": "Nine1Nine Dancers",
       "spoiler": true,
-      "nx": 0.5492,
-      "ny": 0.5062,
+      "nx": 0.5493,
+      "ny": 0.5059,
       "region": "Vice-Dale County",
       "area": "Balsero",
       "guide": "One of the 36 cards in the Nine1Nine Dancers set. Follow the map pin."
@@ -11285,8 +11285,8 @@
       "category": "cards",
       "subgroup": "Ed Comics Universe",
       "spoiler": true,
-      "nx": 0.5356,
-      "ny": 0.5072,
+      "nx": 0.5357,
+      "ny": 0.5064,
       "region": "Vice-Dale County",
       "area": "Balsero",
       "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
@@ -58294,8 +58294,8 @@
       ],
       "area": "Balsero",
       "region": "Vice-Dale County",
-      "nx": 0.542,
-      "ny": 0.4586
+      "nx": 0.541,
+      "ny": 0.4588
     },
     {
       "id": "wp-dumpster-k17-mcd",
