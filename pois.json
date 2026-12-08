@@ -1,5 +1,5 @@
 {
-  "version": 203,
+  "version": 204,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -10735,6 +10735,7 @@
     },
     {
       "id": "cd-17-10",
+      "imageURL": "https://leonidalog.app/images/cards/cd-17-10.jpg",
       "title": "Great Uncle Sam & President Blunt - Blue",
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
@@ -10743,7 +10744,7 @@
       "ny": 0.5053,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
+      "guide": "One of the 36 cards in the Right Wing: America's Hero set. On the roof, on the flattened cardboard by the chairs and the bottles."
     },
     {
       "id": "cd-17-11",
@@ -15756,6 +15757,7 @@
     },
     {
       "id": "fl-078",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-078.jpg",
       "title": "Flamingo 78",
       "category": "flamingos",
       "nx": 0.6062,
@@ -15767,6 +15769,7 @@
     },
     {
       "id": "fl-079",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-079.jpg",
       "title": "Flamingo 79",
       "category": "flamingos",
       "nx": 0.6703,
@@ -19624,23 +19627,19 @@
     },
     {
       "id": "wt-20",
+      "imageURL": "https://leonidalog.app/images/watches/wt-20.jpg",
       "title": "Crowex Submerge",
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "Inside the Domestobot in the locked warehouse on NW 17th St, Salton: part of the stash you get from it (Easter egg 50).",
+      "guide": "Inside the Domestobot in the locked warehouse on NW 17th St, Salton: flip it off and a compartment opens with the watch (Easter egg 50).",
       "region": "Vice-Dale County",
       "area": "Salton",
+      "nx": 0.5828,
+      "ny": 0.5105,
       "guideLinks": {
         "Easter egg 50": "ee-50"
-      },
-      "areas": [
-        {
-          "nx": 0.5813,
-          "ny": 0.5423,
-          "r": 0.0291
-        }
-      ]
+      }
     },
     {
       "id": "wt-21",
@@ -20228,6 +20227,7 @@
     },
     {
       "id": "sm-27",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-27.jpg",
       "title": "80s Pop Shimmer Makeup",
       "category": "style-magazines",
       "nx": 0.5886,
@@ -62911,11 +62911,14 @@
     },
     {
       "id": "ee-50",
+      "imageURL": "https://leonidalog.app/images/watches/wt-20.jpg",
       "title": "Easter egg 50",
       "category": "easter-eggs",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
+      "nx": 0.5828,
+      "ny": 0.5105,
       "guide": "A robot with an attitude in a locked Salton warehouse. Respond in kind for a hidden stash, including a luxury watch.",
       "revealedTitle": "The Domestobot",
       "revealedGuide": "South of the Salton Ammu-Nation on NW 17th St, near the yellow machine-shop sign, get into the machining warehouse: over the fence, onto the dumpster and roof, down the metal stairs, then through the white door and the double doors to the back storeroom. Lock on to the Domestobot and make a rude gesture back at it: a hidden compartment opens with cash, contraband and a Crowex Submerge watch."
