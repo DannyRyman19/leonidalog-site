@@ -1,5 +1,5 @@
 {
-  "version": 207,
+  "version": 208,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -5286,6 +5286,7 @@
     },
     {
       "id": "cd-01-04",
+      "imageURL": "https://leonidalog.app/images/cards/cd-01-04.jpg",
       "title": "Bill Norton - Standard",
       "category": "cards",
       "subgroup": "Vice City Flamingos",
@@ -5294,7 +5295,7 @@
       "ny": 0.6301,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "One of the 24 cards in the Vice City Flamingos set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Flamingos set. Under the overpass, in the dark corner between the pillars, by the baseball bat."
     },
     {
       "id": "cd-01-05",
@@ -6039,6 +6040,7 @@
     },
     {
       "id": "cd-03-13",
+      "imageURL": "https://leonidalog.app/images/cards/cd-03-13.jpg",
       "title": "Jacob Schneeman - Standard",
       "category": "cards",
       "subgroup": "Vice City Manatees",
@@ -6047,7 +6049,7 @@
       "ny": 0.4752,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "One of the 24 cards in the Vice City Manatees set. Follow the map pin."
+      "guide": "One of the 24 cards in the Vice City Manatees set. On the raised walkway beside Fleeca Field, on the low wall by the green railing."
     },
     {
       "id": "cd-03-14",
@@ -8747,15 +8749,16 @@
     },
     {
       "id": "cd-12-10",
+      "imageURL": "https://leonidalog.app/images/cards/cd-12-10.jpg",
       "title": "Beverly - Silver",
       "category": "cards",
       "subgroup": "America's Next Top Hooker",
       "spoiler": true,
-      "nx": 0.522,
-      "ny": 0.6125,
+      "nx": 0.5224,
+      "ny": 0.6123,
       "region": "Vice-Dale County",
       "area": "Bluegrass",
-      "guide": "One of the 24 cards in the America's Next Top Hooker set. Follow the map pin."
+      "guide": "One of the 24 cards in the America's Next Top Hooker set. In the shed, on the metal shelves among the cardboard boxes."
     },
     {
       "id": "cd-12-11",
@@ -8989,6 +8992,7 @@
     },
     {
       "id": "cd-13-05",
+      "imageURL": "https://leonidalog.app/images/cards/cd-13-05.jpg",
       "title": "Cyrus - Standard",
       "category": "cards",
       "subgroup": "Delights Dancers",
@@ -8997,7 +9001,7 @@
       "ny": 0.5566,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "One of the 18 cards in the Delights Dancers set. Follow the map pin."
+      "guide": "One of the 18 cards in the Delights Dancers set. On the top floor, on the fridge in the purple kitchen. The Crowex Octane 'Plutus' watch is in the bedroom of the same apartment."
     },
     {
       "id": "cd-13-06",
@@ -9082,6 +9086,7 @@
     },
     {
       "id": "cd-13-12",
+      "imageURL": "https://leonidalog.app/images/cards/cd-13-12.jpg",
       "title": "Mario - Standard",
       "category": "cards",
       "subgroup": "Delights Dancers",
@@ -9090,7 +9095,7 @@
       "ny": 0.6213,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "One of the 18 cards in the Delights Dancers set. Follow the map pin."
+      "guide": "One of the 18 cards in the Delights Dancers set. On the bleachers by the railing, next to a folding chair."
     },
     {
       "id": "cd-13-13",
@@ -9234,6 +9239,7 @@
     },
     {
       "id": "cd-14-05",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-05.jpg",
       "title": "Christel - Pink",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9242,7 +9248,7 @@
       "ny": 0.5187,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. In the small bathroom, on the toilet seat."
     },
     {
       "id": "cd-14-06",
@@ -9348,6 +9354,7 @@
     },
     {
       "id": "cd-14-14",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-14.jpg",
       "title": "Kadisha - Pink",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9356,7 +9363,7 @@
       "ny": 0.5596,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. In a dark, bare room, on the old mattress."
     },
     {
       "id": "cd-14-15",
@@ -9611,6 +9618,7 @@
     },
     {
       "id": "cd-14-34",
+      "imageURL": "https://leonidalog.app/images/cards/cd-14-34.jpg",
       "title": "Zaria RI RI Luckett - Bronze",
       "category": "cards",
       "subgroup": "Jack of Hearts Dancers",
@@ -9619,7 +9627,7 @@
       "ny": 0.4873,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Follow the map pin."
+      "guide": "One of the 36 cards in the Jack of Hearts Dancers set. Up on the billboard, on its walkway by the pink umbrella."
     },
     {
       "id": "cd-14-35",
@@ -10475,15 +10483,16 @@
     },
     {
       "id": "cd-16-26",
+      "imageURL": "https://leonidalog.app/images/cards/cd-16-26.jpg",
       "title": "Swallow - Maroon",
       "category": "cards",
       "subgroup": "The Legends of Ratface",
       "spoiler": true,
-      "nx": 0.559,
+      "nx": 0.5596,
       "ny": 0.5198,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "One of the 36 cards in The Legends of Ratface set. Follow the map pin."
+      "guide": "One of the 36 cards in The Legends of Ratface set. On the walkway by the lift, on the floor below the fire sign."
     },
     {
       "id": "cd-16-27",
@@ -11010,15 +11019,16 @@
     },
     {
       "id": "cd-17-30",
+      "imageURL": "https://leonidalog.app/images/cards/cd-17-30.jpg",
       "title": "Right Wing's Truck - White",
       "category": "cards",
       "subgroup": "Right Wing: America's Hero",
       "spoiler": true,
       "nx": 0.5268,
-      "ny": 0.6067,
+      "ny": 0.6063,
       "region": "Vice-Dale County",
       "area": "Bluegrass",
-      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Follow the map pin."
+      "guide": "One of the 36 cards in the Right Wing: America's Hero set. Outside, on the old blue sofa by the porch steps."
     },
     {
       "id": "cd-17-31",
@@ -11237,6 +11247,7 @@
     },
     {
       "id": "cd-18-12",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-12.jpg",
       "title": "Femi-Nemesis - Silver",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
@@ -11245,7 +11256,7 @@
       "ny": 0.5598,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. On top of the washing machine, next to the figurines."
     },
     {
       "id": "cd-18-13",
@@ -11458,15 +11469,16 @@
     },
     {
       "id": "cd-18-29",
+      "imageURL": "https://leonidalog.app/images/cards/cd-18-29.jpg",
       "title": "Right Wing - Gold",
       "category": "cards",
       "subgroup": "Ed Comics Universe",
       "spoiler": true,
-      "nx": 0.5863,
-      "ny": 0.5559,
+      "nx": 0.5867,
+      "ny": 0.5551,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "One of the 36 cards in the Ed Comics Universe set. Follow the map pin."
+      "guide": "One of the 36 cards in the Ed Comics Universe set. On the desk by the door, under the lamp, in the room full of teddy bears."
     },
     {
       "id": "cd-18-30",
@@ -15544,19 +15556,15 @@
     },
     {
       "id": "fl-064",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-064.jpg",
       "title": "Flamingo 64",
       "category": "flamingos",
+      "nx": 0.5588,
+      "ny": 0.6483,
       "spoiler": true,
       "guide": "Bluegrass: west of Phil's Ammu-Nation, inside a shipping container near the white gazebos.",
       "region": "Vice-Dale County",
-      "area": "Bluegrass",
-      "areas": [
-        {
-          "nx": 0.5362,
-          "ny": 0.632,
-          "r": 0.0306
-        }
-      ]
+      "area": "Bluegrass"
     },
     {
       "id": "fl-065",
@@ -15576,51 +15584,39 @@
     },
     {
       "id": "fl-066",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-066.jpg",
       "title": "Flamingo 66",
       "category": "flamingos",
+      "nx": 0.5843,
+      "ny": 0.6235,
       "spoiler": true,
       "guide": "Southside: north-west of Joyeria Empeños, in front of a house on the east side of the road.",
       "region": "Vice-Dale County",
-      "area": "Southside",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "area": "Southside"
     },
     {
       "id": "fl-067",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-067.jpg",
       "title": "Flamingo 67",
       "category": "flamingos",
+      "nx": 0.5722,
+      "ny": 0.6254,
       "spoiler": true,
       "guide": "Southside: north of Reggie's Family Soul Food, in an empty corner lot.",
       "region": "Vice-Dale County",
-      "area": "Southside",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "area": "Southside"
     },
     {
       "id": "fl-068",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-068.jpg",
       "title": "Flamingo 68",
       "category": "flamingos",
+      "nx": 0.5767,
+      "ny": 0.636,
       "spoiler": true,
       "guide": "Southside: just north of the Kamar Devon Community Center.",
       "region": "Vice-Dale County",
-      "area": "Southside",
-      "areas": [
-        {
-          "nx": 0.5766,
-          "ny": 0.6325,
-          "r": 0.0182
-        }
-      ]
+      "area": "Southside"
     },
     {
       "id": "fl-069",
@@ -15704,19 +15700,15 @@
     },
     {
       "id": "fl-074",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-074.jpg",
       "title": "Flamingo 74",
       "category": "flamingos",
       "spoiler": true,
+      "nx": 0.6021,
+      "ny": 0.5675,
       "guide": "Salton: west of Marbles, in front of the yellow house.",
       "region": "Vice-Dale County",
-      "area": "Salton",
-      "areas": [
-        {
-          "nx": 0.5813,
-          "ny": 0.5423,
-          "r": 0.0291
-        }
-      ]
+      "area": "Salton"
     },
     {
       "id": "fl-075",
@@ -16921,6 +16913,7 @@
     },
     {
       "id": "bs-4",
+      "imageURL": "https://leonidalog.app/images/book-swaps/bs-4.jpg",
       "title": "Thighlander: A Tale of True Scotsman",
       "category": "book-swaps",
       "spoiler": true,
@@ -19690,8 +19683,11 @@
     },
     {
       "id": "wt-22",
+      "imageURL": "https://leonidalog.app/images/watches/wt-22.jpg",
       "title": "Crowex Octane 'Plutus'",
       "category": "watches",
+      "nx": 0.588,
+      "ny": 0.5564,
       "subgroup": "Vice-Dale County",
       "spoiler": true,
       "guide": "Park Apartments on El Joven Blvd, near the airport: top floor, the second apartment from the right, in the bedroom.",
@@ -20934,6 +20930,7 @@
     },
     {
       "id": "sj-cargo-road-construction",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-cargo-road-construction.jpg",
       "title": "Cargo Road Construction",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
@@ -21015,6 +21012,7 @@
     },
     {
       "id": "sj-vcia-storage-facility",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-vcia-storage-facility.jpg",
       "title": "VCIA Storage Facility",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
@@ -21074,14 +21072,15 @@
     },
     {
       "id": "sj-apollo-aggregates-south",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-apollo-aggregates-south.jpg",
       "title": "Apollo Aggregates South",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "nx": 0.5728,
-      "ny": 0.4869
+      "nx": 0.5731,
+      "ny": 0.487
     },
     {
       "id": "sj-gellhorn-roadworks-east",
@@ -21205,14 +21204,15 @@
     },
     {
       "id": "sj-banner-hotel-spa-parking",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-banner-hotel-spa-parking.jpg",
       "title": "Banner Hotel & Spa Parking",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "nx": 0.5868,
-      "ny": 0.5635
+      "nx": 0.5866,
+      "ny": 0.5634
     },
     {
       "id": "sj-gellhorn-campsite",
@@ -21721,14 +21721,15 @@
     },
     {
       "id": "sj-skorpen-brothers-recycling",
+      "imageURL": "https://leonidalog.app/images/stunt-jumps/sj-skorpen-brothers-recycling.jpg",
       "title": "Skorpen Brothers Recycling",
       "category": "stunt-jumps",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "nx": 0.5605,
-      "ny": 0.6245
+      "nx": 0.5617,
+      "ny": 0.6241
     },
     {
       "id": "sj-southpoint-airfield",
@@ -26403,6 +26404,7 @@
     },
     {
       "id": "hp-071",
+      "imageURL": "https://leonidalog.app/images/hoops/hp-071.jpg",
       "title": "Bare With Me roof",
       "category": "hoops",
       "subgroup": "Vice-Dale County",
@@ -49638,7 +49640,8 @@
       "nx": 0.4905,
       "ny": 0.3281,
       "region": "Kelly County",
-      "area": "Frogswater"
+      "area": "Frogswater",
+      "guide": "Locked inside the white garage of Anthony's Auto Repair, west of Ambrosia. The door code (120113) is on the business card at the end of the escape tunnel near Leonida State Prison (see the Convict Kalinga .50). It comes with nitrous fitted."
     },
     {
       "id": "sv-36",
@@ -58518,7 +58521,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Kelly County, near Leonida State Prison. One guide puts it at the end of the collapsed tunnel under the escaped prisoners' barn: break open the barn's side door, drop through the hole in the floor and it lies by a dead prisoner.",
+      "guide": "Kelly County, in a small shack just north of Leonida State Prison. Break open its wooden door, climb down the ladder into the escape tunnel and follow it to the end, where it lies beside a dead prisoner. A business card down there holds the code for a garage with a standout car (see the Classique Emancipator Stallion).",
       "stats": [
         {
           "label": "Category",
@@ -62054,6 +62057,7 @@
     },
     {
       "id": "sa-094",
+      "imageURL": "https://leonidalog.app/images/street-art/sa-094.jpg",
       "title": "Pallet 50 (Southside)",
       "category": "street-art",
       "subgroup": "Pallets",
@@ -62733,7 +62737,7 @@
       "region": "Kelly County",
       "guide": "A nod to a superhero film at the end of a strange farm questline in Kelly County. Chapter 3.",
       "revealedTitle": "Red Hulk",
-      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 3: go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health).",
+      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 3: go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health). If you spare him, he turns up again later at the Farm Fix meth lab north of Belville, where you'll find the bodies of the gang he's torn through; he leaps away and isn't seen after that, leaving the lab's loot free to take.",
       "nx": 0.4686,
       "ny": 0.3246
     },
@@ -63015,7 +63019,7 @@
       "area": "Kalaga National Park",
       "guide": "An unsolved mystery spread across the fire watchtowers in the Mount Kalaga national park.",
       "revealedTitle": "The Gliding Man",
-      "revealedGuide": "Visit the four fire watchtowers in Mount Kalaga National Park: Kalaga, Moreau, Switchback and Stone Hills. The logbooks tell a story of strange radio noise, lights in the sky and a 'gliding man'; Moreau has burned out and only its radio is left. At the top of Stone Hills tower a board shows the code for the keypad shed at its base, which holds alien-themed items. No reward has been found yet, and nobody has solved it so far."
+      "revealedGuide": "Visit the four fire watchtowers in Mount Kalaga National Park: Kalaga, Moreau, Switchback and Stone Hills. The logbooks tell a story of strange radio noise, lights in the sky and a 'gliding man'; Moreau has burned out and only its radio is left. At the top of Stone Hills tower a board shows the code (69185) for the keypad shed at its base, which holds alien-themed items. A further clue sits in a shack on the trail up Mount Kalaga, south-east of the peak: an abandoned bike, a burnt human-shaped shadow on the rock and a phone showing a man being taken by a UFO (the phone may only appear once you've visited every tower). No reward has been found yet, and nobody has solved it so far."
     },
     {
       "id": "ee-58",
@@ -63165,6 +63169,59 @@
       "guide": "A control room at the dam on the reservoir in Kalaga National Park. Takes about a week of in-game time.",
       "revealedTitle": "Draining Kalaga Reservoir",
       "revealedGuide": "Go to the dam on Kalaga Reservoir in Kalaga National Park. Climb onto the roof of the control building and drop in through the hatch. Set the control panel to LOW and pull the lever, then sleep for about 6 or 7 in-game days. The reservoir drains, and on the exposed lakebed, by a wrecked car to the south, you'll find the rare Patriarch DRX pistol. You also get a bucket hat."
+    },
+    {
+      "id": "ee-71",
+      "title": "Easter egg 71",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "A rooftop in Ambrosia, west of the gun store, with a second part at a house in south-east Capri.",
+      "revealedTitle": "Breaking Bad nods",
+      "revealedGuide": "Head west from the gun store on the western edge of Ambrosia and follow the curving road: a green house on the left has a pizza lying on its roof, like the one Walter White throws. For the second nod, go to south-east Capri, east of the stadium and south of Tortoise Lake, where a house is tented for fumigation with a Leonida Pest Control sign and a Bugstars van outside."
+    },
+    {
+      "id": "ee-72",
+      "title": "Easter egg 72",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "MacAlister Gold Mine",
+      "guide": "Deep inside an old mine west of Moreau, with a related clue in a lookout cabin on Mount Kalaga.",
+      "revealedTitle": "The werewolf den",
+      "revealedGuide": "Go into the MacAlister Gold Mine just west of Moreau and follow the timber-propped tunnel down to the bottom of the shaft. Shine a torch upward: on a ledge you can't reach there's a den of bones, a skull, straw and about a dozen pineapples. A matching 'Wolfman' poster hangs on the wall below the windows in the lookout cabin at the top of Kalaga Tower. There's no reward."
+    },
+    {
+      "id": "ee-73",
+      "title": "Easter egg 73",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "A random encounter in the woods east of Port Gellhorn.",
+      "revealedTitle": "Iguana Shooting Contest",
+      "revealedGuide": "In daytime, go to the woods east of Port Gellhorn near the road construction site and use Focus to pick up gunfire. Follow it to three self-styled ecologists shooting at targets by a wire cage. Talk them down, take the practice shots, then accept their cash bet (sources differ on the stake, so carry a few hundred dollars). Win and you double your money, get a free Duke 556 rifle and a permanent boost to your maximum Focus."
+    },
+    {
+      "id": "ee-74",
+      "title": "Easter egg 74",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "A hidden scare during a chapter 1 mission.",
+      "revealedTitle": "The Flailed Man",
+      "revealedGuide": "In chapter 1, during the mission where Lucia searches a hotel for Jason, try the doors along the corridor. One opens onto a candle-lit room with a bloodied, naked man standing motionless in the corner. Nothing happens and there's no reward."
+    },
+    {
+      "id": "ee-75",
+      "title": "Easter egg 75",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "A cameo during a chapter 3 story cutscene.",
+      "revealedTitle": "Little Sam",
+      "revealedGuide": "In chapter 3, during a story mission played as Jason, a cutscene inside an unfinished club on Westbrook Dr in Salton shows an older man in a Rockstar T-shirt quietly sweeping the floor. He's widely taken to be a nod to Rockstar's president, Sam Houser, though Rockstar hasn't confirmed it. He doesn't speak, and there's nothing to collect."
     },
     {
       "id": "mu-1",
