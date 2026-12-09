@@ -1,5 +1,5 @@
 {
-  "version": 206,
+  "version": 207,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -6043,8 +6043,8 @@
       "category": "cards",
       "subgroup": "Vice City Manatees",
       "spoiler": true,
-      "nx": 0.598,
-      "ny": 0.4758,
+      "nx": 0.5986,
+      "ny": 0.4752,
       "region": "Vice-Dale County",
       "area": "Rockridge",
       "guide": "One of the 24 cards in the Vice City Manatees set. Follow the map pin."
@@ -15799,51 +15799,39 @@
     },
     {
       "id": "fl-081",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-081.jpg",
       "title": "Flamingo 81",
       "category": "flamingos",
+      "nx": 0.5276,
+      "ny": 0.4916,
       "spoiler": true,
       "guide": "Balsero: at the flea market, west of Crown Jewels on a path between the stalls.",
       "region": "Vice-Dale County",
-      "area": "Balsero",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "area": "Balsero"
     },
     {
       "id": "fl-082",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-082.jpg",
       "title": "Flamingo 82",
       "category": "flamingos",
+      "nx": 0.5256,
+      "ny": 0.4912,
       "spoiler": true,
       "guide": "Balsero: west of Crown Jewels, on a shelf in the corridor out to the outer wall.",
       "region": "Vice-Dale County",
-      "area": "Balsero",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "area": "Balsero"
     },
     {
       "id": "fl-083",
+      "imageURL": "https://leonidalog.app/images/flamingos/fl-083.jpg",
       "title": "Flamingo 83",
       "category": "flamingos",
+      "nx": 0.5287,
+      "ny": 0.4863,
       "spoiler": true,
       "guide": "Balsero: south of Zotico's bar at the flea market, by a concrete barrier next to the road.",
       "region": "Vice-Dale County",
-      "area": "Balsero",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "area": "Balsero"
     },
     {
       "id": "fl-084",
@@ -15938,7 +15926,8 @@
           "ny": 0.4794,
           "r": 0.037
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": "fl-091",
@@ -16445,7 +16434,30 @@
       "spoiler": true,
       "guide": "Bonanza: on the west tip of the small island south-west of town, on the county border.",
       "region": "Lummox County",
-      "area": "Bonanza"
+      "area": "Bonanza",
+      "areas": [
+        {
+          "nx": 0.4362,
+          "ny": 0.1264,
+          "r": 0.006
+        }
+      ]
+    },
+    {
+      "id": "fl-127",
+      "title": "Flamingo 127",
+      "category": "flamingos",
+      "spoiler": true,
+      "guide": "Key Lento: in the middle of a back-garden pool, north-east of The Rusty Anchor. Rough pin from one map source; not yet checked in the game.",
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "areas": [
+        {
+          "nx": 0.5877,
+          "ny": 0.7704,
+          "r": 0.008
+        }
+      ]
     },
     {
       "id": "mz-01",
@@ -20344,20 +20356,16 @@
     },
     {
       "id": "sm-33",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-33.jpg",
       "title": "Lumberjack",
       "category": "style-magazines",
+      "nx": 0.539,
+      "ny": 0.4944,
       "subgroup": "Jason",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "A facial hair magazine for Jason in Balsero: on the couch just inside a white trailer.",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "guide": "A facial hair magazine for Jason in Balsero: on the couch just inside a white trailer."
     },
     {
       "id": "sm-34",
@@ -20401,20 +20409,16 @@
     },
     {
       "id": "sm-38",
+      "imageURL": "https://leonidalog.app/images/magazines/sm-38.jpg",
       "title": "Rose Buzz Cut",
       "category": "style-magazines",
+      "nx": 0.5376,
+      "ny": 0.5044,
       "subgroup": "Jason",
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "A hairstyle magazine for Jason in south-west Balsero, a short way south-west of the Lumberjack trailer: break into the blue house and it's on the table to the left of the sliding doors.",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "guide": "A hairstyle magazine for Jason in south-west Balsero, a short way south-west of the Lumberjack trailer: break into the blue house and it's on the table to the left of the sliding doors."
     },
     {
       "id": "sm-37",
@@ -26403,8 +26407,8 @@
       "category": "hoops",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "nx": 0.5699,
-      "ny": 0.4875,
+      "nx": 0.5688,
+      "ny": 0.4883,
       "guide": "Roof of the Bare With Me club, Balsero, in the corner.",
       "region": "Vice-Dale County",
       "area": "Balsero"
@@ -58496,7 +58500,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Kalinga .50 variant locked in the office safe of the Black Eagle warehouse next to the Black Eagle store in Balsero; the office has a keypad and the safe code shows on the office PC's login screen.",
+      "guide": "Kalinga .50 variant locked in the office safe of the Black Eagle warehouse next to the Black Eagle store in Balsero. The office door code is 789987 and the safe code is 031462 (it also shows on the office PC's login screen).",
       "stats": [
         {
           "label": "Category",
@@ -60033,6 +60037,8 @@
       "id": "wp-pocketblast-dsg",
       "title": "Pocketblast DSG",
       "category": "weapons",
+      "nx": 0.5539,
+      "ny": 0.4652,
       "subgroup": "Variants",
       "spoiler": true,
       "guide": "Suppressed burst-fire SMG. Sold only at Griffin Shooting Range in Balsero once you get gold in all its challenges ($2,840).",
@@ -60075,14 +60081,7 @@
         }
       ],
       "area": "Balsero",
-      "region": "Vice-Dale County",
-      "areas": [
-        {
-          "nx": 0.555,
-          "ny": 0.4794,
-          "r": 0.037
-        }
-      ]
+      "region": "Vice-Dale County"
     },
     {
       "id": "wp-nightmare-kz-59",
