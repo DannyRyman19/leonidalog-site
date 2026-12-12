@@ -1,5 +1,5 @@
 {
-  "version": 208,
+  "version": 209,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -602,7 +602,7 @@
       "verb": "photographed",
       "collectible": true,
       "extra": true,
-      "intro": "Five painted murals around Vice City and Vice Beach to photograph with your phone camera (not WAiNK). They don't count towards 100%. Photograph all five and you get a clue to a keypad garage on the south tip of Salton, north of the Slator Towing robbery spot: code 1010 opens it, and the unique 1010 Cheetah inside is yours to register or sell."
+      "intro": "Five painted murals around Vice City and Vice Beach to photograph with your phone camera (not WAiNK). They don't count towards 100%. Missable: the murals only register once you've seen a Snapmatic post that turns up early in chapter 3 and disappears later in the story, so photograph them while it's up. Photograph all five and you get a clue to a keypad garage on the south tip of Salton, north of the Slator Towing robbery spot: code 1010 opens it, and the unique 1010 Cheetah inside is yours to register or sell."
     },
     {
       "id": "audacity-stunts",
@@ -3302,13 +3302,13 @@
       "id": "sf-08",
       "title": "Side mission 8",
       "category": "stranger-missions",
-      "chapter": 3,
+      "chapter": 2,
       "givenBy": "Strand 03",
       "spoiler": true,
-      "guide": "Strangers & Freaks side mission, strand 3. Unlocks in chapter 3.",
+      "guide": "Strangers & Freaks side mission, strand 3. Unlocks in chapter 2.",
       "revealedTitle": "Buddy?",
       "revealedGivenBy": "Kyle",
-      "revealedGuide": "Kyle's strand, mission 3 of 3. Unlocks in chapter 3. Counts towards the Strangers & Freaks trophy. Siding with the police pays $5,000: answer \"Kyle's Friend\" then \"I'm fine\", wear the hazmat suit and take mutated Kyle down quickly. Letting Kyle kill the police pays nothing. Don't pick up Kyle's body, as it crushes you.",
+      "revealedGuide": "Kyle's strand, mission 3 of 3. Unlocks in chapter 2, though Kyle's text can take a while and often arrives in chapter 3. Counts towards the Strangers & Freaks trophy. Siding with the police pays $5,000: answer \"Kyle's Friend\" then \"I'm fine\", wear the hazmat suit and take mutated Kyle down quickly. Letting Kyle kill the police pays nothing. Don't pick up Kyle's body, as it crushes you.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -3619,7 +3619,7 @@
       "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 3.",
       "revealedTitle": "Yasmani's Jewelry Jobs",
       "revealedGivenBy": "Yasmani",
-      "revealedGuide": "Yasmani's strand, mission 1 of 4. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy. There are three stores. Do Casa de Empeño first (safe code 1680), as it has no back door. Your first delivery to Yasmani earns a Snap Gun that opens the back doors of the other two: Richardson Jewelry (code 6815) and Donovan Banks & Co. (code 0104). In each back room, wipe the footage and disarm the alarm. Pays $20,000 plus whatever you smash and grab.",
+      "revealedGuide": "Yasmani's strand, mission 1. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy. There are three stores. Do Casa de Empeño first (safe code 1680), as it has no back door. Your first delivery to Yasmani earns a Snap Gun that opens the back doors of the other two: Richardson Jewelry (code 6815) and Donovan Banks & Co. (code 0104). In each back room, wipe the footage and disarm the alarm. Pays $20,000 plus whatever you smash and grab.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Casa de Empeño": "sg-27",
@@ -3656,7 +3656,7 @@
       "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 3.",
       "revealedTitle": "Yasmani's ATM Jobs",
       "revealedGivenBy": "Yasmani",
-      "revealedGuide": "Yasmani's strand, mission 2 of 4. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
+      "revealedGuide": "Yasmani's strand, mission 2. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -3671,7 +3671,7 @@
       "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 3.",
       "revealedTitle": "Yasmani's Payday Loans Jobs",
       "revealedGivenBy": "Yasmani",
-      "revealedGuide": "Yasmani's strand, mission 3 of 4. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
+      "revealedGuide": "Yasmani's strand, mission 3. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -3686,7 +3686,7 @@
       "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 3.",
       "revealedTitle": "Tail the Security Van",
       "revealedGivenBy": "Yasmani",
-      "revealedGuide": "Yasmani's strand, mission 4 of 4. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
+      "revealedGuide": "Yasmani's strand, mission 4. Unlocks in chapter 3. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -3722,13 +3722,13 @@
       "id": "sf-60",
       "title": "Side mission 60",
       "category": "stranger-missions",
-      "chapter": 3,
+      "chapter": 4,
       "givenBy": "Strand 10",
       "spoiler": true,
-      "guide": "Strangers & Freaks side mission, strand 10. Unlocks in chapter 3.",
+      "guide": "Strangers & Freaks side mission, strand 10. Unlocks in chapter 4.",
       "revealedTitle": "Delivery Day",
       "revealedGivenBy": "Randy",
-      "revealedGuide": "Randy's strand, mission 2 of 2. Randy calls a few in-game days after the last of the 22 cars on his list is delivered. Finishing it completes his strand for the Strangers & Freaks trophy and unlocks the Supply & Demand trophy.",
+      "revealedGuide": "Randy's strand, mission 2 of 2. Unlocks in chapter 4. Randy calls a few in-game days after the last of the 22 cars on his list is delivered. Finishing it completes his strand for the Strangers & Freaks trophy and unlocks the Supply & Demand trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Supply & Demand": "tr-26"
@@ -3918,7 +3918,8 @@
       ],
       "linkedMissions": [
         "ms-009",
-        "sf-41"
+        "sf-41",
+        "sf-62"
       ],
       "title": "Side mission 40",
       "category": "stranger-missions",
@@ -3928,7 +3929,7 @@
       "guide": "Strangers & Freaks side mission, strand 15. Unlocks in chapter 1.",
       "revealedTitle": "Search the Dive Sites",
       "revealedGivenBy": "Kenton",
-      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, go back to the shop for the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Disputes. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, Kenton asks you back to his shop (Check in with Kenton), and then sends you to the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Disputes. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Island Dreams": "ms-009",
@@ -3941,7 +3942,8 @@
         "Belpoint Strait": "kw-7-01",
         "Bobcat Dive Site": "kw-8-01",
         "Kenton sets list": "category:kenton-sets",
-        "Maritime Disputes": "sf-41"
+        "Maritime Disputes": "sf-41",
+        "Check in with Kenton": "sf-62"
       },
       "areas": [
         {
@@ -3987,6 +3989,27 @@
       ]
     },
     {
+      "id": "sf-62",
+      "title": "Side mission 62",
+      "category": "stranger-missions",
+      "chapter": 1,
+      "givenBy": "Strand 15",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Strangers & Freaks side mission, strand 15. Unlocks in chapter 1, partway through the strand.",
+      "revealedTitle": "Check in with Kenton",
+      "revealedGivenBy": "Kenton",
+      "revealedGuide": "Kenton's strand, between the treasure dives. Chapter 1, Jason only. Once the first three dive sites are cleared, Kenton asks Jason to come back to his shop in Key Lento. It's just a cutscene, with Todd giving Kenton trouble again; afterwards Kenton marks the next three dive sites. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25"
+      },
+      "linkedMissions": [
+        "sf-40",
+        "sf-41"
+      ]
+    },
+    {
       "id": "sf-41",
       "title": "Side mission 41",
       "category": "stranger-missions",
@@ -4000,7 +4023,8 @@
         "This Was No Boat Accident": "tr-23",
         "Strangers & Freaks": "tr-25",
         "Rugger Fortune": "vh-rugger-fortune"
-      }
+      },
+      "chapter": 3
     },
     {
       "id": "sf-42",
@@ -4071,13 +4095,12 @@
       "category": "stranger-missions",
       "region": "Vice-Dale County",
       "area": "Catalan Key",
-      "chapter": 3,
       "givenBy": "Strand 17",
       "spoiler": true,
-      "guide": "Optional side mission, strand 17. Unlocks in chapter 3.",
+      "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Sisters of the Sea",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 1 of 4. Unlocks in chapter 3. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a small protest outside the Vice City Oceanarium, in the north-east of Catalan Key; watch for a purple question mark, which can take a few in-game days to show up. Offer Rosebud, the green-haired activist, your help and she saves your number, then texts you a few days later. Bring something non-lethal for the guards, use Focus to spot the crystal she drops in the manatee pool, then take the orca's truck and drive it to the sea. It pays nothing. Do it before or after Bring Out the Chimp; once both are done, Twin Flames follows. On the freeways you may also run into Dodos Rising blocking an animal services truck: shooting its lock lets a polar bear loose. That encounter is optional and isn't needed to start the strand. The map circle covers the Oceanarium grounds roughly.",
+      "revealedGuide": "Dodos Rising's strand, mission 1 of 4. Can start in any chapter. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a small protest outside the Vice City Oceanarium, in the north-east of Catalan Key; watch for a purple question mark, which can take a few in-game days to show up. Offer Rosebud, the green-haired activist, your help and she saves your number, then texts you a few days later. Bring something non-lethal for the guards, use Focus to spot the crystal she drops in the manatee pool, then take the orca's truck and drive it to the sea. It pays nothing. Do it before or after Bring Out the Chimp; once both are done, Twin Flames follows. On the freeways you may also run into Dodos Rising blocking an animal services truck: shooting its lock lets a polar bear loose. That encounter is optional and isn't needed to start the strand. The map circle covers the Oceanarium grounds roughly.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Bring Out the Chimp": "sf-45",
@@ -4097,13 +4120,12 @@
       "category": "stranger-missions",
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "chapter": 3,
       "givenBy": "Strand 17",
       "spoiler": true,
-      "guide": "Optional side mission, strand 17. Unlocks in chapter 3.",
+      "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Bring Out the Chimp",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 2 of 4. Unlocks in chapter 3. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a protest under a yellow gazebo beside the freeway on the south side of VCIA, outside a primate lab: talk to Noah, the man with the megaphone, and wait for his text. The job is a night break-in at the monkey lab, photographing the cages and getting the chimp's cage out with a forklift. Do it before or after Sisters of the Sea; once both are done, Twin Flames follows.",
+      "revealedGuide": "Dodos Rising's strand, mission 2 of 4. Can start in any chapter. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a protest under a yellow gazebo beside the freeway on the south side of VCIA, outside a primate lab: talk to Noah, the man with the megaphone, and wait for his text. The job is a night break-in at the monkey lab, photographing the cages and getting the chimp's cage out with a forklift. Do it before or after Sisters of the Sea; once both are done, Twin Flames follows.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Sisters of the Sea": "sf-44",
@@ -4118,13 +4140,12 @@
       "ny": 0.6976,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "chapter": 3,
       "givenBy": "Strand 17",
       "spoiler": true,
-      "guide": "Optional side mission, strand 17. Unlocks in chapter 3.",
+      "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Twin Flames",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 3 of 4. Unlocks in chapter 3, once Sisters of the Sea and Bring Out the Chimp are both done. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Tyler texts you to meet in Watson Bay, north of Key Lento and west of Hamlet. The target is a fracking site: pull the fire alarm to clear the workers, stay with the \"Christmas tree\" wellhead and turn its valves, then retract the drill. Leads to the finale, Dodo, Rise!",
+      "revealedGuide": "Dodos Rising's strand, mission 3 of 4. Can be played in any chapter, once Sisters of the Sea and Bring Out the Chimp are both done. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Tyler texts you to meet in Watson Bay, north of Key Lento and west of Hamlet. The target is a fracking site: pull the fire alarm to clear the workers, stay with the \"Christmas tree\" wellhead and turn its valves, then retract the drill. Leads to the finale, Dodo, Rise!",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Sisters of the Sea": "sf-44",
@@ -4138,13 +4159,12 @@
       "category": "stranger-missions",
       "region": "Kelly County",
       "area": "Emerald Springs",
-      "chapter": 3,
       "givenBy": "Strand 17",
       "spoiler": true,
-      "guide": "Optional side mission, strand 17. Unlocks in chapter 3.",
+      "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Dodo, Rise!",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 4 of 4, the finale. Unlocks in chapter 3, soon after Twin Flames. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Played as Lucia: a text from an unknown number sends her to the zoo in Emerald Springs, east of Port Gellhorn. Follow the trail through the zoo to the egg, steal it and get away, then head for the watchtower to collect the dodo. Yvonne texts afterwards and sends $5,000.",
+      "revealedGuide": "Dodos Rising's strand, mission 4 of 4, the finale. Can be played in any chapter, soon after Twin Flames. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Played as Lucia: a text from an unknown number sends her to the zoo in Emerald Springs, east of Port Gellhorn. Follow the trail through the zoo to the egg, steal it and get away, then head for the watchtower to collect the dodo. Yvonne texts afterwards and sends $5,000.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Twin Flames": "sf-46"
@@ -4193,7 +4213,8 @@
         "Strangers & Freaks": "tr-25",
         "The Unknown Stuntman": "sf-48",
         "Quit Your Job, Sell Your House": "sf-50"
-      }
+      },
+      "chapter": 3
     },
     {
       "id": "sf-50",
@@ -4215,7 +4236,8 @@
         "AudaCity stunts": "category:audacity-stunts",
         "Catching a Whale": "as-08",
         "The Audacity": "sf-51"
-      }
+      },
+      "chapter": 3
     },
     {
       "id": "sf-51",
@@ -4235,7 +4257,8 @@
         "Neo Paloma Apartments": "kf-019",
         "Strangers & Freaks": "tr-25",
         "Catching a Whale": "as-08"
-      }
+      },
+      "chapter": 3
     },
     {
       "id": "sf-52",
@@ -4427,6 +4450,94 @@
         "Photo/Shoot": "ms-066",
         "Strangers & Freaks": "tr-25"
       }
+    },
+    {
+      "id": "sf-63",
+      "title": "Side mission 63",
+      "category": "stranger-missions",
+      "givenBy": "Strand 24",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Grayson",
+      "guide": "Strangers & Freaks side mission, strand 24. Can start in any chapter.",
+      "revealedTitle": "Scarlet Sun",
+      "revealedGivenBy": "Scarlet",
+      "revealedGuide": "Scarlet's strand, a single mission. Jason or Lucia, any chapter. Scarlet, a spirit medium, stands on the main road in Grayson: visit her once and accept an aura reading. A few in-game days later she sends the results and offers a second reading. Go back and sit in her chair for it; she then leaves. There's no reward, though you can take $30 from her tip jar. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25"
+      }
+    },
+    {
+      "id": "sf-64",
+      "title": "Side mission 64",
+      "category": "stranger-missions",
+      "region": "Lummox County",
+      "area": "Millport",
+      "chapter": 4,
+      "givenBy": "Strand 25",
+      "spoiler": true,
+      "missable": true,
+      "guide": "Optional side mission, strand 25. Unlocks in chapter 4 and is missable later in that chapter.",
+      "revealedTitle": "Bad Driver!",
+      "revealedGivenBy": "Andrea",
+      "revealedGuide": "Andrea's strand. Unlocks in chapter 4 after the story mission Party Hard: she sends Jason or Lucia to a bar in Millport to track down Felipe, the getaway driver who ran out on the crew. Chase him down and question him, then choose: killing him pays $20,000, while sparing him unlocks a follow-up where you collect an '80s Declasse Impaler as his gift. Missable: it's gone for good once you start Power Play. Whether it counts towards the Strangers & Freaks trophy isn't confirmed.",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25",
+        "Declasse Impaler": "vh-80-declasse-impaler"
+      }
+    },
+    {
+      "category": "stranger-missions",
+      "givenBy": "Strand 09",
+      "spoiler": true,
+      "revealedGivenBy": "Yasmani",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25"
+      },
+      "id": "sf-65",
+      "title": "Side mission 65",
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "chapter": 3,
+      "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 3.",
+      "revealedTitle": "Steal the Gold Blammer",
+      "revealedGuide": "Yasmani's strand. Unlocks in chapter 3 once you've done his Payday Loans Jobs. Break into Vice City Gun & Pawn, take the necklace from the locked box on the desk in the back room, and sell it to Yasmani for $15,000. If you finish That's Where The Money Is… first, the strand skips this one and you lose nothing. Doesn't count towards the Strangers & Freaks trophy."
+    },
+    {
+      "category": "stranger-missions",
+      "givenBy": "Strand 09",
+      "spoiler": true,
+      "revealedGivenBy": "Yasmani",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25"
+      },
+      "id": "sf-66",
+      "title": "Side mission 66",
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "chapter": 4,
+      "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 4.",
+      "revealedTitle": "Yasmani's Bank Jobs",
+      "revealedGuide": "Yasmani's strand. Unlocks in chapter 4. Pay Yasmani for a tip, then rob a small bank: open the teller door with the Snap Gun, crack the safe with the code he gives you and fence the marked bills (about $20,000 per safe). Like Steal the Gold Blammer, it can be skipped by finishing That's Where The Money Is… first. Doesn't count towards the Strangers & Freaks trophy."
+    },
+    {
+      "category": "stranger-missions",
+      "givenBy": "Strand 09",
+      "spoiler": true,
+      "revealedGivenBy": "Yasmani",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25",
+        "A Classic Blitz Play": "tr-41",
+        "Maximum Withdrawal": "tr-40"
+      },
+      "id": "sf-67",
+      "title": "Side mission 67",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "chapter": 4,
+      "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 4.",
+      "revealedTitle": "That's Where The Money Is…",
+      "revealedGuide": "Yasmani's strand. Unlocks in chapter 4 after VCIA Takedown and starts at Cafe Orquidea in Ocean Beach. Tail the security van and then the guard, rob the vault and shake off the police. Pays about $80,000, earns A Classic Blitz Play and opens up the large bank vaults for Maximum Withdrawal. Doesn't count towards the Strangers & Freaks trophy."
     },
     {
       "id": "tk-optional-tasks",
@@ -17023,7 +17134,7 @@
       "spoiler": true,
       "nx": 0.4648,
       "ny": 0.2064,
-      "guide": "Landmark 18. Scan it with WAiNK in Mount Kalaga National Park.",
+      "guide": "Landmark 18. Up on Mount Kalaga, close to the Kalaga Ramp stunt jump: a rock covered in graffiti sitting below a ledge among old ruins. Scan it with WAiNK.",
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "slot": 18
@@ -18901,7 +19012,7 @@
       "area": "South West Lummox County",
       "nx": 0.3977,
       "ny": 0.1984,
-      "guide": "Curiosity 9. Scan it with WAiNK in South West Lummox County.",
+      "guide": "Curiosity 9. In Grayson, a little south-west of Grayson Assembly and east of the Pay 'n' Spray: a small red fairy house with its doors open, in the woods between two arches. Scan it with WAiNK.",
       "slot": 9
     },
     {
@@ -19028,7 +19139,7 @@
       "area": "Featherstone Islands",
       "nx": 0.3994,
       "ny": 0.1335,
-      "guide": "Curiosity 28. Scan it with WAiNK in Featherstone Islands.",
+      "guide": "Curiosity 28. On the Featherstone Islands north of Grayson Assembly, a short way south-west of the Meerwunder wreck: a piece of rocket fairing stuck in the ground on the west shore of the big eastern island. Scan it with WAiNK.",
       "slot": 28
     },
     {
@@ -19069,7 +19180,7 @@
       "area": "Featherstone Islands",
       "nx": 0.3735,
       "ny": 0.145,
-      "guide": "Curiosity 27. Scan it with WAiNK in Featherstone Islands.",
+      "guide": "Curiosity 27. On the Featherstone Islands, north-west of Grayson Assembly: rocket wreckage half-buried in the middle of a small island. Scan it with WAiNK.",
       "slot": 27
     },
     {
@@ -19277,7 +19388,7 @@
       "area": "South West Lummox County",
       "nx": 0.4276,
       "ny": 0.1747,
-      "guide": "Sculpture 8. Scan it with WAiNK in South West Lummox County.",
+      "guide": "Sculpture 8. North-east of Grayson Assembly on the edge of Mount Kalaga National Park, beside the road and right by the Grayson Rail Tunnel stunt jump. Scan it with WAiNK.",
       "slot": 8
     },
     {
@@ -19717,9 +19828,9 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "A random event on the Vice Beach shore, not a fixed spot: in the morning, playing solo, follow the barking dog.",
+      "guide": "A random event, not a fixed spot: in the morning, playing solo as Lucia, follow the barking dog on the south-east beach of Dalton Island, near the Catterline Residence.",
       "region": "Vice-Dale County",
-      "area": "Vice Beach"
+      "area": "Dalton Island"
     },
     {
       "id": "wt-25",
@@ -20557,7 +20668,7 @@
       "spoiler": true,
       "nx": 0.3379,
       "ny": 0.8778,
-      "guide": "Mile Zero Air Station, southeast side.",
+      "guide": "Mile Zero Air Station, southeast side. Optional bonus challenge: Land it while listening to The Chamber 106.6.",
       "region": "Mariana County",
       "area": "Mile Zero Air Station"
     },
@@ -20569,7 +20680,7 @@
       "spoiler": true,
       "nx": 0.3665,
       "ny": 0.8772,
-      "guide": "Saltrock Bridge, west end.",
+      "guide": "Saltrock Bridge, west end. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
       "region": "Mariana County",
       "area": "Mile Zero Air Station"
     },
@@ -20581,7 +20692,7 @@
       "spoiler": true,
       "nx": 0.3936,
       "ny": 0.8896,
-      "guide": "Saltrock Bridge, east end.",
+      "guide": "Saltrock Bridge, east end. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
       "region": "Mariana County",
       "area": "Abismo Key"
     },
@@ -20593,7 +20704,7 @@
       "spoiler": true,
       "nx": 0.4803,
       "ny": 0.88,
-      "guide": "Key Lento Bridge, west end.",
+      "guide": "On the narrow, broken old bridge that runs beside the main highway span. Take the marker at the south-west end and jump the west gap. The east gap is a separate jump. Optional bonus challenge: Chain both jumps on Key Lento Bridge.",
       "region": "Mariana County",
       "area": "Abismo Key"
     },
@@ -20605,7 +20716,7 @@
       "spoiler": true,
       "nx": 0.4874,
       "ny": 0.8759,
-      "guide": "Key Lento Bridge, east end.",
+      "guide": "On the same narrow old bridge beside the main highway span, at the eastern gap. It counts separately from the west-end jump, so do both. Optional bonus challenge: Chain both jumps on Key Lento Bridge.",
       "region": "Mariana County",
       "area": "Key Lento"
     },
@@ -20617,7 +20728,7 @@
       "spoiler": true,
       "nx": 0.5083,
       "ny": 0.7741,
-      "guide": "Longneck Trail.",
+      "guide": "Longneck Trail. Optional bonus challenge: Land it on a quad bike.",
       "region": "Mariana County",
       "area": "Grassrivers"
     },
@@ -20629,7 +20740,7 @@
       "spoiler": true,
       "nx": 0.4193,
       "ny": 0.5423,
-      "guide": "Nehrling River.",
+      "guide": "Nehrling River. Optional bonus challenge: Land it with a distance over 150 ft.",
       "region": "Mariana County",
       "area": "North Mariana County"
     },
@@ -20642,7 +20753,7 @@
       "spoiler": true,
       "nx": 0.523,
       "ny": 0.684,
-      "guide": "A backyard in Hamlet.",
+      "guide": "A backyard in Hamlet. Optional bonus challenge: Land it in the LPL parking lot.",
       "region": "Vice-Dale County",
       "area": "Hamlet"
     },
@@ -20654,7 +20765,7 @@
       "spoiler": true,
       "nx": 0.5788,
       "ny": 0.5895,
-      "guide": "The roof parking at the end of the DTH warehouse in southeast VCIA, over onto the Sahara warehouse roof.",
+      "guide": "The roof parking at the end of the DTH warehouse in southeast VCIA, over onto the Sahara warehouse roof. Optional bonus challenge: Land over lower rooftop with a 4-star wanted level.",
       "region": "Vice-Dale County",
       "area": "VCIA"
     },
@@ -20666,7 +20777,7 @@
       "spoiler": true,
       "nx": 0.621,
       "ny": 0.565,
-      "guide": "The construction site on SW 4th Avenue.",
+      "guide": "The construction site on SW 4th Avenue. Optional bonus challenge: Land it in the LPL parking lot.",
       "region": "Vice-Dale County",
       "area": "Tequesta"
     },
@@ -20679,7 +20790,7 @@
       "spoiler": true,
       "nx": 0.6464,
       "ny": 0.463,
-      "guide": "Blackwell Sandrock.",
+      "guide": "Blackwell Sandrock. Optional bonus challenge: Land it with your partner.",
       "region": "Vice-Dale County",
       "area": "Bayside"
     },
@@ -20692,7 +20803,7 @@
       "spoiler": true,
       "nx": 0.5668,
       "ny": 0.476,
-      "guide": "Leone Street on the north side of Balsero, over the river onto SR-120.",
+      "guide": "Leone Street on the north side of Balsero, over the river onto SR-120. Optional bonus challenge: Land it in a personal vehicle.",
       "region": "Vice-Dale County",
       "area": "Balsero"
     },
@@ -20704,7 +20815,7 @@
       "spoiler": true,
       "nx": 0.419,
       "ny": 0.52,
-      "guide": "The broken bridge in the west.",
+      "guide": "The broken bridge in the west. Optional bonus challenge: Land it in a stolen vehicle.",
       "region": "Vice-Dale County",
       "area": "West Vice-Dale County"
     },
@@ -20716,7 +20827,7 @@
       "spoiler": true,
       "nx": 0.7587,
       "ny": 0.4702,
-      "guide": "The corner of the top level of the City Picnic Market parking garage, Thompson Avenue and D Street, Vice Beach.",
+      "guide": "The corner of the top level of the City Picnic Market parking garage, Thompson Avenue and D Street, Vice Beach. Optional bonus challenge: Land it in a stolen vehicle.",
       "region": "Vice-Dale County",
       "area": "Ocean Beach"
     },
@@ -20728,7 +20839,7 @@
       "spoiler": true,
       "nx": 0.6768,
       "ny": 0.3673,
-      "guide": "Lake Bonner construction site, east side.",
+      "guide": "Lake Bonner construction site, east side. Optional bonus challenge: Land it on Interstate 97.",
       "region": "Leonard County",
       "area": "Waning Sands"
     },
@@ -20741,7 +20852,7 @@
       "spoiler": true,
       "nx": 0.5624,
       "ny": 0.3286,
-      "guide": "Lake Leonida lock, south side.",
+      "guide": "Lake Leonida lock, south side. Optional bonus challenge: Chain both jumps south of Lake Leonida.",
       "region": "Leonard County",
       "area": "Belville"
     },
@@ -20754,7 +20865,7 @@
       "spoiler": true,
       "nx": 0.6502,
       "ny": 0.2491,
-      "guide": "Richard Barebone overpass, south end.",
+      "guide": "Richard Barebone overpass, south end. Optional bonus challenge: Land it at over 70 mph in a muscle car.",
       "region": "Leonard County",
       "area": "Richard Barebone National Park"
     },
@@ -20767,7 +20878,7 @@
       "spoiler": true,
       "nx": 0.3547,
       "ny": 0.465,
-      "guide": "Gellhorn International Raceway: the dirt mound by the fence beside the track, riding towards the #STAYWOKE billboard.",
+      "guide": "Gellhorn International Raceway: the dirt mound by the fence beside the track, riding towards the #STAYWOKE billboard. Optional bonus challenge: Land a backflip over the raceway.",
       "region": "Kelly County",
       "area": "Gellhorn"
     },
@@ -20780,7 +20891,7 @@
       "spoiler": true,
       "nx": 0.3449,
       "ny": 0.3383,
-      "guide": "Prairie Court.",
+      "guide": "A wooden ramp inside the trailer park on Prairie Court, west of the pawn shop. Optional bonus challenge: Land with a 2-star wanted level on a Maibatsu Sanchez.",
       "region": "Kelly County",
       "area": "Port Gellhorn"
     },
@@ -20793,7 +20904,7 @@
       "spoiler": true,
       "nx": 0.4046,
       "ny": 0.3529,
-      "guide": "Starlet Motel construction site.",
+      "guide": "Starlet Motel construction site. Optional bonus challenge: Land with a 2-star wanted level on a Maibatsu Sanchez.",
       "region": "Kelly County",
       "area": "Gellhorn"
     },
@@ -20805,7 +20916,7 @@
       "spoiler": true,
       "nx": 0.4202,
       "ny": 0.3635,
-      "guide": "Howe Dairy.",
+      "guide": "Howe Dairy. Optional bonus challenge: Land over the barn while listening to Gloriana Blues Radio.",
       "region": "Kelly County",
       "area": "Emerald Springs"
     },
@@ -20818,7 +20929,7 @@
       "spoiler": true,
       "nx": 0.4231,
       "ny": 0.3106,
-      "guide": "Saputka River.",
+      "guide": "Saputka River. Optional bonus challenge: Land it at over 50 mph with a 3-star wanted level.",
       "region": "Kelly County",
       "area": "Frogswater"
     },
@@ -20831,7 +20942,7 @@
       "spoiler": true,
       "nx": 0.5128,
       "ny": 0.379,
-      "guide": "The broken bridge in south Ambrosia.",
+      "guide": "The broken bridge in south Ambrosia. Optional bonus challenge: Land with a 3-star wanted level in a muscle car.",
       "region": "Kelly County",
       "area": "Ambrosia"
     },
@@ -20844,7 +20955,7 @@
       "spoiler": true,
       "nx": 0.499,
       "ny": 0.11,
-      "guide": "The broken bridge in north Moreau.",
+      "guide": "The broken bridge in north Moreau. Optional bonus challenge: Land with your partner while listening to Back Country Radio.",
       "region": "Lummox County",
       "area": "Moreau"
     },
@@ -20857,7 +20968,8 @@
       "region": "Vice-Dale County",
       "area": "West Vice-Dale County",
       "nx": 0.4934,
-      "ny": 0.5146
+      "ny": 0.5146,
+      "guide": "Optional bonus challenge: Land a backflip over Interstate 404."
     },
     {
       "id": "sj-ocean-beach-marina",
@@ -20868,7 +20980,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.746,
-      "ny": 0.5416
+      "ny": 0.5416,
+      "guide": "Optional bonus challenge: Land it with your partner."
     },
     {
       "id": "sj-mile-zero-air-station-south",
@@ -20879,7 +20992,8 @@
       "region": "Mariana County",
       "area": "Mile Zero Air Station",
       "nx": 0.3087,
-      "ny": 0.8861
+      "ny": 0.8861,
+      "guide": "Optional bonus challenge: Land with a 4-star wanted level in a Mammoth Patriot."
     },
     {
       "id": "sj-mud-club-pond",
@@ -20891,7 +21005,8 @@
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club",
       "nx": 0.4765,
-      "ny": 0.2931
+      "ny": 0.2931,
+      "guide": "Optional bonus challenge: Land it in a Vapid Marshall."
     },
     {
       "id": "sj-mastodon-u-s-a",
@@ -20902,7 +21017,8 @@
       "region": "Vice-Dale County",
       "area": "Crosstown",
       "nx": 0.6452,
-      "ny": 0.4429
+      "ny": 0.4429,
+      "guide": "Optional bonus challenge: Land a backflip through the Black Holes billboard."
     },
     {
       "id": "sj-vcia-gator-parking",
@@ -20913,7 +21029,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA Terminals",
       "nx": 0.5622,
-      "ny": 0.5671
+      "ny": 0.5671,
+      "guide": "Optional bonus challenge: Land it at over 40 mph in a yellow taxi."
     },
     {
       "id": "sj-goliath-global-quarry-railroad",
@@ -20926,7 +21043,7 @@
       "area": "Breakwater Quarry",
       "nx": 0.4666,
       "ny": 0.6121,
-      "guide": "At the edge of the quarry by the railway: ride west up the sandy bank past the orange drum, towards the boxcars on the tracks."
+      "guide": "At the edge of the quarry by the railway: ride west up the sandy bank past the orange drum, towards the boxcars on the tracks. Optional bonus challenge: Land it in a stolen Bravado Bison."
     },
     {
       "id": "sj-cargo-road-construction",
@@ -20938,7 +21055,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA",
       "nx": 0.5826,
-      "ny": 0.6076
+      "ny": 0.6076,
+      "guide": "Optional bonus challenge: Land in a convertible with the roof down."
     },
     {
       "id": "sj-dalton-island-sculpture-park",
@@ -20950,7 +21068,8 @@
       "region": "Vice-Dale County",
       "area": "Dalton Island",
       "nx": 0.7632,
-      "ny": 0.5942
+      "ny": 0.5942,
+      "guide": "Optional bonus challenge: Land it with a distance over 350 ft while listening to Dirty South Classics."
     },
     {
       "id": "sj-vice-dale-police-parking",
@@ -20961,7 +21080,8 @@
       "region": "Vice-Dale County",
       "area": "Crosstown",
       "nx": 0.6284,
-      "ny": 0.4891
+      "ny": 0.4891,
+      "guide": "Optional bonus challenge: Land over a train in a law enforcement vehicle."
     },
     {
       "id": "sj-apollo-aggregates-quarry",
@@ -20972,7 +21092,8 @@
       "region": "Vice-Dale County",
       "area": "South Vice Dale County",
       "nx": 0.5712,
-      "ny": 0.6642
+      "ny": 0.6642,
+      "guide": "Optional bonus challenge: Land a backflip over Calderone Avenue."
     },
     {
       "id": "sj-shoreline-park-amphitheater",
@@ -20985,7 +21106,7 @@
       "area": "Downtown",
       "nx": 0.6622,
       "ny": 0.5374,
-      "guide": "Shoreline Park, by the amphitheater: ride up the grass bank and jump through the ring of the \"Dive into our holes!\" billboard."
+      "guide": "Shoreline Park, by the amphitheater: ride up the grass bank and jump through the ring of the \"Dive into our holes!\" billboard. Optional bonus challenge: Land it in a Declasse Burrito."
     },
     {
       "id": "sj-lake-bonner-construction-west",
@@ -20996,7 +21117,8 @@
       "region": "Leonard County",
       "area": "Waning Sands",
       "nx": 0.6635,
-      "ny": 0.355
+      "ny": 0.355,
+      "guide": "Optional bonus challenge: Land a backflip."
     },
     {
       "id": "sj-waste-transfer-services-south",
@@ -21008,7 +21130,8 @@
       "region": "Leonard County",
       "area": "South Leonard County",
       "nx": 0.5552,
-      "ny": 0.4373
+      "ny": 0.4373,
+      "guide": "Optional bonus challenge: Land it with a distance over 350 ft."
     },
     {
       "id": "sj-vcia-storage-facility",
@@ -21021,7 +21144,7 @@
       "area": "VCIA",
       "nx": 0.5884,
       "ny": 0.5898,
-      "guide": "The ramp is at the edge of a building site next to the VCIA Storage Facility, on the east side of the airport, and jumps over El Joven Blvd."
+      "guide": "The ramp is at the edge of a building site next to the VCIA Storage Facility, on the east side of the airport, and jumps over El Joven Blvd. Optional bonus challenge: Land in a van."
     },
     {
       "id": "sj-schlott-construction-west-vice-dale",
@@ -21032,7 +21155,8 @@
       "region": "Vice-Dale County",
       "area": "West Vice-Dale County",
       "nx": 0.4688,
-      "ny": 0.5055
+      "ny": 0.5055,
+      "guide": "Optional bonus challenge: Land it with a distance over 250 ft."
     },
     {
       "id": "sj-lake-leonida-lock-southwest",
@@ -21044,7 +21168,8 @@
       "region": "Kelly County",
       "area": "Ambrosia",
       "nx": 0.5503,
-      "ny": 0.324
+      "ny": 0.324,
+      "guide": "Optional bonus challenge: Chain both jumps south of Lake Leonida."
     },
     {
       "id": "sj-waste-transfer-services-north",
@@ -21056,7 +21181,8 @@
       "region": "Leonard County",
       "area": "South Leonard County",
       "nx": 0.5539,
-      "ny": 0.4218
+      "ny": 0.4218,
+      "guide": "Optional bonus challenge: Chain both jumps by Waste Transfer Services."
     },
     {
       "id": "sj-abandoned-radio-station",
@@ -21068,7 +21194,8 @@
       "region": "Kelly County",
       "area": "Wild Hog Point",
       "nx": 0.2976,
-      "ny": 0.3656
+      "ny": 0.3656,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-apollo-aggregates-south",
@@ -21080,7 +21207,8 @@
       "region": "Vice-Dale County",
       "area": "Balsero",
       "nx": 0.5731,
-      "ny": 0.487
+      "ny": 0.487,
+      "guide": "Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-gellhorn-roadworks-east",
@@ -21092,7 +21220,8 @@
       "region": "Kelly County",
       "area": "Gellhorn",
       "nx": 0.3956,
-      "ny": 0.3436
+      "ny": 0.3436,
+      "guide": "Optional bonus challenge: Land a double backflip on a Maibatsu Sanchez."
     },
     {
       "id": "sj-goliath-global-quarry-storage",
@@ -21105,7 +21234,7 @@
       "area": "Breakwater Quarry",
       "nx": 0.4711,
       "ny": 0.5845,
-      "guide": "In the quarry by the storage shed and white tank: ride straight up the big gravel mound along its worn track."
+      "guide": "In the quarry by the storage shed and white tank: ride straight up the big gravel mound along its worn track. Optional bonus challenge: Land a backflip with your partner."
     },
     {
       "id": "sj-lake-leonida-lock-east",
@@ -21117,7 +21246,8 @@
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
       "nx": 0.6011,
-      "ny": 0.2954
+      "ny": 0.2954,
+      "guide": "Optional bonus challenge: Land it in an Interstate Yankee."
     },
     {
       "id": "sj-north-kelly-county-ledge",
@@ -21129,7 +21259,8 @@
       "region": "Kelly County",
       "area": "North Kelly County",
       "nx": 0.4561,
-      "ny": 0.281
+      "ny": 0.281,
+      "guide": "Optional bonus challenge: Land it in a pickup."
     },
     {
       "id": "sj-gellhorn-drive-in-theatre",
@@ -21141,7 +21272,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "nx": 0.3447,
-      "ny": 0.3268
+      "ny": 0.3268,
+      "guide": "In the middle of the drive-in. The ramp sits beside the old snack bar building. Optional bonus challenge: Land it on a quad bike."
     },
     {
       "id": "sj-kalaga-pond",
@@ -21153,7 +21285,8 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "nx": 0.4897,
-      "ny": 0.1808
+      "ny": 0.1808,
+      "guide": "Optional bonus challenge: Land it in a pickup."
     },
     {
       "id": "sj-peregrine-bay-coastal",
@@ -21164,7 +21297,8 @@
       "region": "Vice-Dale County",
       "area": "South Vice Dale County",
       "nx": 0.5771,
-      "ny": 0.7292
+      "ny": 0.7292,
+      "guide": "Optional bonus challenge: Land it over a HVY Bulldozer."
     },
     {
       "id": "sj-goliath-global-quarry-conveyor",
@@ -21177,7 +21311,7 @@
       "area": "Breakwater Quarry",
       "nx": 0.4598,
       "ny": 0.5615,
-      "guide": "At the quarry works beside the railway: ride south up the big gravel pile in front of the plant, under the long conveyor."
+      "guide": "At the quarry works beside the railway: ride south up the big gravel pile in front of the plant, under the long conveyor. Optional bonus challenge: Land it on the Goliath Global roof."
     },
     {
       "id": "sj-waste-transfer-services-pond",
@@ -21189,7 +21323,8 @@
       "region": "Leonard County",
       "area": "South Leonard County",
       "nx": 0.5539,
-      "ny": 0.4075
+      "ny": 0.4075,
+      "guide": "Optional bonus challenge: Chain both jumps by Waste Transfer Services."
     },
     {
       "id": "sj-tequesta-mvp-park",
@@ -21200,7 +21335,8 @@
       "region": "Vice-Dale County",
       "area": "Tequesta",
       "nx": 0.6308,
-      "ny": 0.5874
+      "ny": 0.5874,
+      "guide": "Optional bonus challenge: Land it at over 50 mph."
     },
     {
       "id": "sj-banner-hotel-spa-parking",
@@ -21212,7 +21348,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA",
       "nx": 0.5866,
-      "ny": 0.5634
+      "ny": 0.5634,
+      "guide": "Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-gellhorn-campsite",
@@ -21225,7 +21362,7 @@
       "area": "Gellhorn",
       "nx": 0.3888,
       "ny": 0.3799,
-      "guide": "The tall wooden ramp on the open grass by the campsite, between the tents and the pickup truck, heading north-west."
+      "guide": "The tall wooden ramp on the open grass by the campsite, between the tents and the pickup truck, heading north-west. Optional bonus challenge: Land a front flip while listening to Symphony FM."
     },
     {
       "id": "sj-gellhorn-hilltop",
@@ -21238,7 +21375,7 @@
       "area": "Gellhorn",
       "nx": 0.3722,
       "ny": 0.3775,
-      "guide": "The steep gravel track up to the hilltop, heading west: take off over the crest."
+      "guide": "The steep gravel track up to the hilltop, heading west: take off over the crest. Optional bonus challenge: Land it in a Mer-Can Outlaw."
     },
     {
       "id": "sj-county-route-62-roadworks",
@@ -21250,7 +21387,8 @@
       "region": "Kelly County",
       "area": "Emerald Springs",
       "nx": 0.4883,
-      "ny": 0.3716
+      "ny": 0.3716,
+      "guide": "Optional bonus challenge: Land it at over 75 mph in a pickup."
     },
     {
       "id": "sj-thundergolf",
@@ -21261,7 +21399,8 @@
       "region": "Leonard County",
       "area": "Waning Sands",
       "nx": 0.6631,
-      "ny": 0.3128
+      "ny": 0.3128,
+      "guide": "Optional bonus challenge: Land a backflip over Thundergolf."
     },
     {
       "id": "sj-lake-leonida-lock-northwest",
@@ -21273,7 +21412,8 @@
       "region": "Leonard County",
       "area": "North Leonard County",
       "nx": 0.543,
-      "ny": 0.2652
+      "ny": 0.2652,
+      "guide": "Optional bonus challenge: Land it on Interstate 27."
     },
     {
       "id": "sj-go-postal",
@@ -21284,7 +21424,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA",
       "nx": 0.5091,
-      "ny": 0.5797
+      "ny": 0.5797,
+      "guide": "Optional bonus challenge: Land it at over 100 mph."
     },
     {
       "id": "sj-west-vice-dale-county-landfill",
@@ -21295,7 +21436,8 @@
       "region": "Vice-Dale County",
       "area": "West Vice-Dale County",
       "nx": 0.4812,
-      "ny": 0.5277
+      "ny": 0.5277,
+      "guide": "Optional bonus challenge: Land it over Cargo Road."
     },
     {
       "id": "sj-port-vice-city-plus-parking",
@@ -21306,7 +21448,8 @@
       "region": "Vice-Dale County",
       "area": "Port VC",
       "nx": 0.6813,
-      "ny": 0.5519
+      "ny": 0.5519,
+      "guide": "Optional bonus challenge: Land with a 3-star wanted level in a stolen vehicle."
     },
     {
       "id": "sj-kalaga-ramp",
@@ -21318,7 +21461,8 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "nx": 0.466,
-      "ny": 0.1909
+      "ny": 0.1909,
+      "guide": "Optional bonus challenge: Land a double backflip on a Maibatsu Sanchez."
     },
     {
       "id": "sj-gator-plaza-parking",
@@ -21329,7 +21473,8 @@
       "region": "Vice-Dale County",
       "area": "Southside",
       "nx": 0.5753,
-      "ny": 0.6492
+      "ny": 0.6492,
+      "guide": "Optional bonus challenge: Land it in a stolen Vapid Dominator GT."
     },
     {
       "id": "sj-kalaga-river",
@@ -21341,7 +21486,8 @@
       "region": "Leonard County",
       "area": "North Leonard County",
       "nx": 0.5339,
-      "ny": 0.2356
+      "ny": 0.2356,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-vcia-concourse",
@@ -21352,7 +21498,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA Terminals",
       "nx": 0.5742,
-      "ny": 0.5734
+      "ny": 0.5734,
+      "guide": "Optional bonus challenge: Land it in a yellow taxi."
     },
     {
       "id": "sj-lake-leonida-lock-west",
@@ -21364,7 +21511,8 @@
       "region": "Kelly County",
       "area": "Ambrosia",
       "nx": 0.5402,
-      "ny": 0.29
+      "ny": 0.29,
+      "guide": "Optional bonus challenge: Land it in a JoBuilt Rubble."
     },
     {
       "id": "sj-mount-kalaga-lookout-point",
@@ -21376,7 +21524,8 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "nx": 0.5392,
-      "ny": 0.2207
+      "ny": 0.2207,
+      "guide": "Optional bonus challenge: Chain both jumps on the National Park Trail."
     },
     {
       "id": "sj-ocean-beach-mvp-park-north",
@@ -21387,7 +21536,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7476,
-      "ny": 0.453
+      "ny": 0.453,
+      "guide": "Optional bonus challenge: Land it in a stolen vehicle."
     },
     {
       "id": "sj-schlott-construction-key-lento",
@@ -21399,7 +21549,7 @@
       "area": "Key Lento",
       "nx": 0.5337,
       "ny": 0.8374,
-      "guide": "Key Lento: a green dumpster used as a ramp in the front lot of the half-built apartment block in the middle of the island, near the Community Center and police station. Land a backflip off it."
+      "guide": "Key Lento: a green dumpster used as a ramp in the front lot of the half-built apartment block in the middle of the island, near the Community Center and police station. Land a backflip off it. Optional bonus challenge: Land a backflip."
     },
     {
       "id": "sj-dock-coal-company-freeway",
@@ -21411,7 +21561,8 @@
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
       "nx": 0.5033,
-      "ny": 0.1557
+      "ny": 0.1557,
+      "guide": "Optional bonus challenge: Land a backflip."
     },
     {
       "id": "sj-bonanza-harbor",
@@ -21423,7 +21574,8 @@
       "region": "Lummox County",
       "area": "Bonanza",
       "nx": 0.4713,
-      "ny": 0.1039
+      "ny": 0.1039,
+      "guide": "Optional bonus challenge: Land it over the fishing hut."
     },
     {
       "id": "sj-ocean-beach-plus-parking",
@@ -21434,7 +21586,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7539,
-      "ny": 0.5116
+      "ny": 0.5116,
+      "guide": "Optional bonus challenge: Chain both jumps from Sixth & Harper."
     },
     {
       "id": "sj-north-kelly-county-railroad",
@@ -21446,7 +21599,8 @@
       "region": "Kelly County",
       "area": "North Kelly County",
       "nx": 0.4418,
-      "ny": 0.2855
+      "ny": 0.2855,
+      "guide": "Optional bonus challenge: Land a front flip over a train."
     },
     {
       "id": "sj-vice-city-parking-department-tequesta",
@@ -21457,7 +21611,8 @@
       "region": "Vice-Dale County",
       "area": "Peacock Bay",
       "nx": 0.6178,
-      "ny": 0.6042
+      "ny": 0.6042,
+      "guide": "Optional bonus challenge: Land over a metro train."
     },
     {
       "id": "sj-the-free-state-of-henry-perculay",
@@ -21469,7 +21624,8 @@
       "region": "Leonard County",
       "area": "North Leonard County",
       "nx": 0.5475,
-      "ny": 0.227
+      "ny": 0.227,
+      "guide": "Optional bonus challenge: Chain both jumps on the National Park Trail."
     },
     {
       "id": "sj-richard-barebone-overpass-north",
@@ -21481,7 +21637,8 @@
       "region": "Leonard County",
       "area": "Richard Barebone National Park",
       "nx": 0.6457,
-      "ny": 0.238
+      "ny": 0.238,
+      "guide": "Optional bonus challenge: Land it at over 70 mph and land a backflip."
     },
     {
       "id": "sj-west-kalaga-logging",
@@ -21493,7 +21650,8 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "nx": 0.4932,
-      "ny": 0.1862
+      "ny": 0.1862,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-mariner-s-highway",
@@ -21504,7 +21662,8 @@
       "region": "Vice-Dale County",
       "area": "Port VC",
       "nx": 0.6693,
-      "ny": 0.5533
+      "ny": 0.5533,
+      "guide": "Optional bonus challenge: Land it on Mariner's Highway."
     },
     {
       "id": "sj-waste-transfer-services-lake",
@@ -21516,7 +21675,8 @@
       "region": "Leonard County",
       "area": "South Leonard County",
       "nx": 0.5705,
-      "ny": 0.4049
+      "ny": 0.4049,
+      "guide": "Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-goliath-global-quarry-lakeside",
@@ -21529,7 +21689,7 @@
       "area": "North Mariana County",
       "nx": 0.4332,
       "ny": 0.5796,
-      "guide": "At the quarry by the lake: ride north between the yellow barriers and up the sand ramp through the gap in the stone-block wall."
+      "guide": "At the quarry by the lake: ride north between the yellow barriers and up the sand ramp through the gap in the stone-block wall. Optional bonus challenge: Land it in any stolen Bravado Bison."
     },
     {
       "id": "sj-kalaga-roadside",
@@ -21541,7 +21701,8 @@
       "region": "Lummox County",
       "area": "Millport",
       "nx": 0.5701,
-      "ny": 0.2113
+      "ny": 0.2113,
+      "guide": "Optional bonus challenge: Land it over a motorhome."
     },
     {
       "id": "sj-ocean-beach-mvp-park-south",
@@ -21552,7 +21713,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7627,
-      "ny": 0.5074
+      "ny": 0.5074,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-grayson-rail-tunnel",
@@ -21564,7 +21726,8 @@
       "region": "Lummox County",
       "area": "South West Lummox County",
       "nx": 0.4185,
-      "ny": 0.176
+      "ny": 0.176,
+      "guide": "Optional bonus challenge: Land it over a train."
     },
     {
       "id": "sj-vice-beach-police-headquarters",
@@ -21575,7 +21738,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7426,
-      "ny": 0.5094
+      "ny": 0.5094,
+      "guide": "Optional bonus challenge: Land in a law enforcement vehicle with the siren on."
     },
     {
       "id": "sj-interstate-97-east",
@@ -21587,7 +21751,8 @@
       "region": "Vice-Dale County",
       "area": "La Perle",
       "nx": 0.6427,
-      "ny": 0.4234
+      "ny": 0.4234,
+      "guide": "Optional bonus challenge: Land it on Interstate 97."
     },
     {
       "id": "sj-macalister-gold-mine",
@@ -21599,7 +21764,8 @@
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
       "nx": 0.4771,
-      "ny": 0.1301
+      "ny": 0.1301,
+      "guide": "Optional bonus challenge: Land a double backflip."
     },
     {
       "id": "sj-gellhorn-roadworks-west",
@@ -21610,7 +21776,8 @@
       "region": "Kelly County",
       "area": "Gellhorn",
       "nx": 0.3702,
-      "ny": 0.3316
+      "ny": 0.3316,
+      "guide": "Optional bonus challenge: Land with a 2-star wanted level on a Maibatsu Sanchez."
     },
     {
       "id": "sj-us-route-82-construction",
@@ -21623,7 +21790,7 @@
       "area": "Grassrivers",
       "nx": 0.4504,
       "ny": 0.6283,
-      "guide": "The roadworks beside US Route 82, under the footbridge: ride up the big dirt mound by the digger, heading north."
+      "guide": "The roadworks beside US Route 82, under the footbridge: ride up the big dirt mound by the digger, heading north. Optional bonus challenge: Land it over the bridge."
     },
     {
       "id": "sj-anderson-murphy-construction",
@@ -21634,7 +21801,8 @@
       "region": "Vice-Dale County",
       "area": "Hamlet",
       "nx": 0.5588,
-      "ny": 0.6745
+      "ny": 0.6745,
+      "guide": "Optional bonus challenge: Land it over a boat."
     },
     {
       "id": "sj-la-perle-parking-lot",
@@ -21646,7 +21814,8 @@
       "region": "Vice-Dale County",
       "area": "La Perle",
       "nx": 0.6132,
-      "ny": 0.4496
+      "ny": 0.4496,
+      "guide": "Optional bonus challenge: Land with your partner in a stolen vehicle."
     },
     {
       "id": "sj-peacock-estate",
@@ -21657,7 +21826,8 @@
       "region": "Vice-Dale County",
       "area": "South Vice Dale County",
       "nx": 0.6039,
-      "ny": 0.6582
+      "ny": 0.6582,
+      "guide": "Optional bonus challenge: Land it over a boat."
     },
     {
       "id": "sj-vice-city-parking-department-downtown",
@@ -21669,7 +21839,8 @@
       "region": "Vice-Dale County",
       "area": "Downtown",
       "nx": 0.6206,
-      "ny": 0.554
+      "ny": 0.554,
+      "guide": "Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-nolan-center-parking",
@@ -21693,7 +21864,8 @@
       "region": "Kelly County",
       "area": "Ambrosia",
       "nx": 0.494,
-      "ny": 0.3688
+      "ny": 0.3688,
+      "guide": "Optional bonus challenge: Land it at over 80 mph in a personal vehicle."
     },
     {
       "id": "sj-manifest-canyon-trail-west",
@@ -21705,7 +21877,8 @@
       "region": "Kelly County",
       "area": "Manifest Canyon",
       "nx": 0.4013,
-      "ny": 0.2883
+      "ny": 0.2883,
+      "guide": "Optional bonus challenge: Chain both jumps on the Manifest Canyon Trail."
     },
     {
       "id": "sj-kalaga-ridge",
@@ -21717,7 +21890,8 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "nx": 0.4364,
-      "ny": 0.2136
+      "ny": 0.2136,
+      "guide": "Optional bonus challenge: Land it with your partner."
     },
     {
       "id": "sj-skorpen-brothers-recycling",
@@ -21729,7 +21903,8 @@
       "region": "Vice-Dale County",
       "area": "Southside",
       "nx": 0.5617,
-      "ny": 0.6241
+      "ny": 0.6241,
+      "guide": "Optional bonus challenge: Land it over a boat."
     },
     {
       "id": "sj-southpoint-airfield",
@@ -21740,7 +21915,8 @@
       "region": "Mariana County",
       "area": "Shoeless Keys",
       "nx": 0.5309,
-      "ny": 0.7598
+      "ny": 0.7598,
+      "guide": "Optional bonus challenge: Land it at over 65 mph in a personal vehicle."
     },
     {
       "id": "sj-sixth-harper-parking",
@@ -21751,7 +21927,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7507,
-      "ny": 0.5091
+      "ny": 0.5091,
+      "guide": "Optional bonus challenge: Chain both jumps to Ocean Beach Plus."
     },
     {
       "id": "sj-mount-kalaga-visitor-center",
@@ -21764,7 +21941,7 @@
       "area": "Dawson Dam",
       "nx": 0.507,
       "ny": 0.1853,
-      "guide": "Ramp up and over the visitor center."
+      "guide": "Ramp up and over the visitor center. Optional bonus challenge: Land a front flip over the Visitor Center."
     },
     {
       "id": "sj-valdemar-on-the-river-parking-north",
@@ -21776,7 +21953,8 @@
       "region": "Vice-Dale County",
       "area": "Little Cuba",
       "nx": 0.6146,
-      "ny": 0.5416
+      "ny": 0.5416,
+      "guide": "Optional bonus challenge: Land it on West Royale Street."
     },
     {
       "id": "sj-moreau-coal-mound",
@@ -21788,7 +21966,8 @@
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
       "nx": 0.5115,
-      "ny": 0.1426
+      "ny": 0.1426,
+      "guide": "Optional bonus challenge: Land a backflip over the train tracks."
     },
     {
       "id": "sj-ocean-sound-road",
@@ -21799,7 +21978,8 @@
       "region": "Mariana County",
       "area": "Corsair Key",
       "nx": 0.5998,
-      "ny": 0.7618
+      "ny": 0.7618,
+      "guide": "Optional bonus challenge: Land it at over 70 mph on a motorcycle."
     },
     {
       "id": "sj-vice-city-parking-department-ocean-beach",
@@ -21810,7 +21990,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7604,
-      "ny": 0.4932
+      "ny": 0.4932,
+      "guide": "Optional bonus challenge: Land it in a stolen vehicle."
     },
     {
       "id": "sj-south-ambrosia-water-treatment",
@@ -21822,7 +22003,8 @@
       "region": "Kelly County",
       "area": "Ambrosia",
       "nx": 0.5005,
-      "ny": 0.3343
+      "ny": 0.3343,
+      "guide": "Optional bonus challenge: Land it on the Aggro Feed & Farm Supply roof."
     },
     {
       "id": "sj-dolly-and-darrel-zimmermann-parking",
@@ -21834,7 +22016,8 @@
       "region": "Vice-Dale County",
       "area": "Penmarch Isle",
       "nx": 0.7293,
-      "ny": 0.4288
+      "ny": 0.4288,
+      "guide": "Optional bonus challenge: Land it in a yellow taxi."
     },
     {
       "id": "sj-valdemar-on-the-river-parking-south",
@@ -21846,7 +22029,8 @@
       "region": "Vice-Dale County",
       "area": "Little Cuba",
       "nx": 0.6161,
-      "ny": 0.5416
+      "ny": 0.5416,
+      "guide": "Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-hoopla-construction",
@@ -21857,7 +22041,8 @@
       "region": "Vice-Dale County",
       "area": "Washington Beach",
       "nx": 0.7726,
-      "ny": 0.4396
+      "ny": 0.4396,
+      "guide": "Optional bonus challenge: Land it with your partner."
     },
     {
       "id": "sj-manifest-canyon",
@@ -21869,7 +22054,8 @@
       "region": "Kelly County",
       "area": "Manifest Canyon",
       "nx": 0.4048,
-      "ny": 0.2682
+      "ny": 0.2682,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-opulence-construction",
@@ -21880,7 +22066,8 @@
       "region": "Vice-Dale County",
       "area": "Decor District",
       "nx": 0.673,
-      "ny": 0.4136
+      "ny": 0.4136,
+      "guide": "Optional bonus challenge: Land with your partner in a personal vehicle."
     },
     {
       "id": "sj-goliath-global-quarry-heap",
@@ -21893,7 +22080,7 @@
       "area": "Breakwater Quarry",
       "nx": 0.4561,
       "ny": 0.5876,
-      "guide": "In the quarry: ride up the rusty steel ramp on top of the rubble heap, between the two traffic cones, heading west."
+      "guide": "In the quarry: ride up the rusty steel ramp on top of the rubble heap, between the two traffic cones, heading west. Optional bonus challenge: Land it with a distance over 80 ft."
     },
     {
       "id": "sj-downtown-mvp-park",
@@ -21906,7 +22093,7 @@
       "area": "Downtown",
       "nx": 0.6478,
       "ny": 0.5542,
-      "guide": "MVP Park parking garage, Downtown: on the roof (level 7), off the ramp of steel mesh against the wall."
+      "guide": "MVP Park parking garage, Downtown: on the roof (level 7), off the ramp of steel mesh against the wall. Optional bonus challenge: Land with your partner in a personal vehicle."
     },
     {
       "id": "sj-7777-ocean-beach-parking",
@@ -21917,7 +22104,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7412,
-      "ny": 0.4618
+      "ny": 0.4618,
+      "guide": "Optional bonus challenge: Chain both jumps to Nolan Center while listening to Honey FM."
     },
     {
       "id": "sj-interstate-97-west",
@@ -21929,7 +22117,8 @@
       "region": "Vice-Dale County",
       "area": "La Perle",
       "nx": 0.6411,
-      "ny": 0.4209
+      "ny": 0.4209,
+      "guide": "Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-draper-island",
@@ -21941,7 +22130,8 @@
       "region": "Kelly County",
       "area": "Draper Island",
       "nx": 0.3035,
-      "ny": 0.2735
+      "ny": 0.2735,
+      "guide": "Optional bonus challenge: Land it on Interstate 45."
     },
     {
       "id": "sj-tequesta-park-in",
@@ -21953,7 +22143,8 @@
       "region": "Vice-Dale County",
       "area": "Tequesta Retreat",
       "nx": 0.6574,
-      "ny": 0.5772
+      "ny": 0.5772,
+      "guide": "Optional bonus challenge: Land with your partner in a stolen vehicle."
     },
     {
       "id": "sj-vcia-north-central-gate",
@@ -21964,7 +22155,8 @@
       "region": "Vice-Dale County",
       "area": "VCIA",
       "nx": 0.5331,
-      "ny": 0.5323
+      "ny": 0.5323,
+      "guide": "Optional bonus challenge: Land it with a 4-star wanted level."
     },
     {
       "id": "sj-vice-city-parking-department-salton",
@@ -21975,7 +22167,8 @@
       "region": "Vice-Dale County",
       "area": "Salton",
       "nx": 0.5986,
-      "ny": 0.5817
+      "ny": 0.5817,
+      "guide": "Optional bonus challenge: Land it on the interstate."
     },
     {
       "id": "sj-moreau-broken-bridge",
@@ -21987,7 +22180,8 @@
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
       "nx": 0.52,
-      "ny": 0.1437
+      "ny": 0.1437,
+      "guide": "Optional bonus challenge: Land it on the opposite train tracks."
     },
     {
       "id": "sj-axiom-house",
@@ -21999,7 +22193,8 @@
       "region": "Kelly County",
       "area": "Draper Island",
       "nx": 0.2835,
-      "ny": 0.2722
+      "ny": 0.2722,
+      "guide": "Optional bonus challenge: Land it in a Mer-Can Blast."
     },
     {
       "id": "sj-cruda-y-asi",
@@ -22010,7 +22205,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.744,
-      "ny": 0.503
+      "ny": 0.503,
+      "guide": "Optional bonus challenge: Land in a Grotti Cheetah while listening to Vice City FM."
     },
     {
       "id": "sj-harrison-harbor-parking",
@@ -22021,7 +22217,8 @@
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "nx": 0.7409,
-      "ny": 0.5118
+      "ny": 0.5118,
+      "guide": "Optional bonus challenge: Land in a law enforcement vehicle with the siren on."
     },
     {
       "id": "sj-us-route-628",
@@ -22033,7 +22230,8 @@
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
       "nx": 0.5165,
-      "ny": 0.1408
+      "ny": 0.1408,
+      "guide": "Optional bonus challenge: Land it on the opposite train tracks."
     },
     {
       "id": "sj-manifest-canyon-trail-east",
@@ -22045,7 +22243,8 @@
       "region": "Kelly County",
       "area": "Manifest Canyon",
       "nx": 0.4098,
-      "ny": 0.2852
+      "ny": 0.2852,
+      "guide": "Optional bonus challenge: Chain both jumps on the Manifest Canyon Trail."
     },
     {
       "id": "sj-the-hog-house",
@@ -22057,7 +22256,8 @@
       "region": "Kelly County",
       "area": "South Kelly County",
       "nx": 0.3978,
-      "ny": 0.4714
+      "ny": 0.4714,
+      "guide": "Optional bonus challenge: Land it over the abandoned barn."
     },
     {
       "id": "sj-millport-harbor",
@@ -22069,7 +22269,8 @@
       "region": "Lummox County",
       "area": "Millport",
       "nx": 0.6268,
-      "ny": 0.1868
+      "ny": 0.1868,
+      "guide": "Optional bonus challenge: Land it at over 75 mph."
     },
     {
       "id": "sj-port-gellhorn-center-of-praise-purpose",
@@ -22081,7 +22282,8 @@
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "nx": 0.3582,
-      "ny": 0.3272
+      "ny": 0.3272,
+      "guide": "Start at the construction site on the east side of Port Gellhorn, by US-183, and build up speed toward its dirt ramp. Launch over the Center of Praise & Purpose church. Optional bonus challenge: Land a backflip over the Center of Praise & Purpose."
     },
     {
       "id": "sj-gellhorn-pylons",
@@ -22094,7 +22296,7 @@
       "area": "South Kelly County",
       "nx": 0.3635,
       "ny": 0.4684,
-      "guide": "The dirt mound below the power pylon, with the #STAYWOKE billboard in the distance behind it."
+      "guide": "The dirt mound below the power pylon, with the #STAYWOKE billboard in the distance behind it. Optional bonus challenge: Land it in a pickup."
     },
     {
       "id": "bx-001",
@@ -30761,6 +30963,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "4 of 61"
         }
       ],
       "nx": 0.4265,
@@ -31171,6 +31377,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "12 of 61"
         }
       ],
       "nx": 0.3404,
@@ -31201,6 +31411,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "13 of 61"
         }
       ],
       "nx": 0.5696,
@@ -31220,6 +31434,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "14 of 61"
         }
       ],
       "nx": 0.5013,
@@ -31319,6 +31537,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "17 of 61"
         }
       ],
       "nx": 0.5099,
@@ -31345,6 +31567,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 61"
         }
       ],
       "nx": 0.5235,
@@ -31412,6 +31638,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "20 of 61"
         }
       ],
       "nx": 0.5087,
@@ -31491,6 +31721,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "22 of 61"
         }
       ],
       "nx": 0.3732,
@@ -31521,6 +31755,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "23 of 61"
         }
       ],
       "nx": 0.3551,
@@ -31540,6 +31778,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "24 of 61"
         }
       ],
       "nx": 0.3508,
@@ -31570,6 +31812,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "25 of 61"
         }
       ],
       "nx": 0.4831,
@@ -31701,6 +31947,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "28 of 61"
         }
       ],
       "nx": 0.3839,
@@ -31991,6 +32241,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "34 of 61"
         }
       ],
       "nx": 0.4761,
@@ -32032,6 +32286,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "35 of 61"
         }
       ],
       "nx": 0.5104,
@@ -32141,6 +32399,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "37 of 61"
         }
       ],
       "nx": 0.5104,
@@ -32315,6 +32577,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "41 of 61"
         }
       ],
       "nx": 0.5024,
@@ -32394,6 +32660,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "43 of 61"
         }
       ],
       "nx": 0.5139,
@@ -32483,6 +32753,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "45 of 61"
         }
       ],
       "nx": 0.5081,
@@ -32735,6 +33009,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "51 of 61"
         }
       ],
       "nx": 0.4544,
@@ -32855,6 +33133,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "54 of 61"
         }
       ],
       "nx": 0.4787,
@@ -32891,6 +33173,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "55 of 61"
         }
       ],
       "nx": 0.5273,
@@ -32923,6 +33209,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "56 of 61"
         }
       ],
       "nx": 0.2879,
@@ -32955,6 +33245,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "57 of 61"
         }
       ],
       "nx": 0.592,
@@ -32979,6 +33273,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "58 of 61"
         }
       ],
       "nx": 0.4767,
@@ -33011,6 +33309,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "59 of 61"
         }
       ],
       "nx": 0.4333,
@@ -33042,6 +33344,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "60 of 61"
         }
       ],
       "nx": 0.4341,
@@ -33067,6 +33373,10 @@
         {
           "label": "Category",
           "value": "Hunting"
+        },
+        {
+          "label": "Log entry",
+          "value": "61 of 61"
         }
       ],
       "nx": 0.2399,
@@ -33108,6 +33418,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "1 of 35"
         }
       ],
       "nx": 0.4639,
@@ -33231,6 +33545,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 35"
         }
       ],
       "slot": 5
@@ -33250,6 +33568,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 35"
         }
       ],
       "slot": 6
@@ -33265,6 +33587,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "7 of 35"
         }
       ],
       "nx": 0.5311,
@@ -33296,6 +33622,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "8 of 35"
         }
       ],
       "slot": 8
@@ -33347,6 +33677,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "10 of 35"
         }
       ],
       "slot": 10
@@ -33367,6 +33701,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "11 of 35"
         }
       ],
       "slot": 11
@@ -33493,6 +33831,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "15 of 35"
         }
       ],
       "slot": 15
@@ -33576,6 +33918,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 35"
         }
       ],
       "nx": 0.4639,
@@ -33594,6 +33940,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "19 of 35"
         }
       ],
       "nx": 0.4527,
@@ -33624,6 +33974,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "20 of 35"
         }
       ],
       "slot": 20
@@ -33744,6 +34098,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "24 of 35"
         }
       ],
       "nx": 0.5375,
@@ -33805,6 +34163,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "26 of 35"
         }
       ],
       "nx": 0.4597,
@@ -33835,6 +34197,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "27 of 35"
         }
       ],
       "slot": 27
@@ -33855,6 +34221,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "28 of 35"
         }
       ],
       "slot": 28
@@ -33874,6 +34244,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "29 of 35"
         }
       ],
       "slot": 29
@@ -33995,6 +34369,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "32 of 35"
         }
       ],
       "slot": 32
@@ -34046,6 +34424,10 @@
         {
           "label": "Category",
           "value": "Fishing"
+        },
+        {
+          "label": "Log entry",
+          "value": "34 of 35"
         }
       ],
       "slot": 34
@@ -34141,6 +34523,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "2 of 18"
         }
       ],
       "nx": 0.6315,
@@ -34187,6 +34573,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "3 of 18"
         }
       ],
       "nx": 0.5953,
@@ -34205,6 +34595,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "4 of 18"
         }
       ],
       "nx": 0.5383,
@@ -34275,6 +34669,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "7 of 18"
         }
       ],
       "nx": 0.6816,
@@ -34294,6 +34692,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "8 of 18"
         }
       ],
       "nx": 0.3807,
@@ -34353,6 +34755,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "10 of 18"
         }
       ],
       "nx": 0.535,
@@ -34413,6 +34819,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "12 of 18"
         }
       ],
       "nx": 0.6945,
@@ -34454,6 +34864,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "13 of 18"
         }
       ],
       "nx": 0.6752,
@@ -34473,6 +34887,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "14 of 18"
         }
       ],
       "nx": 0.4159,
@@ -34491,6 +34909,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "15 of 18"
         }
       ],
       "nx": 0.6816,
@@ -34549,6 +34971,10 @@
         {
           "label": "Category",
           "value": "Mammals"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 18"
         }
       ],
       "nx": 0.6816,
@@ -34578,6 +35004,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "1 of 34"
         }
       ],
       "nx": 0.7579,
@@ -34679,6 +35109,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 34"
         }
       ],
       "nx": 0.3359,
@@ -34971,6 +35405,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "19 of 34"
         }
       ],
       "nx": 0.5152,
@@ -35006,6 +35444,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "20 of 34"
         }
       ],
       "nx": 0.7713,
@@ -35025,6 +35467,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "21 of 34"
         }
       ],
       "nx": 0.7137,
@@ -35044,6 +35490,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "22 of 34"
         }
       ],
       "nx": 0.3488,
@@ -35063,6 +35513,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "23 of 34"
         }
       ],
       "nx": 0.7073,
@@ -35082,6 +35536,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "24 of 34"
         }
       ],
       "nx": 0.5696,
@@ -35107,6 +35565,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "25 of 34"
         }
       ],
       "nx": 0.7697,
@@ -35160,6 +35622,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "27 of 34"
         }
       ],
       "nx": 0.7052,
@@ -35232,6 +35698,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "29 of 34"
         }
       ],
       "nx": 0.3526,
@@ -35268,6 +35738,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "30 of 34"
         }
       ],
       "nx": 0.7009,
@@ -35293,6 +35767,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "31 of 34"
         }
       ],
       "nx": 0.7201,
@@ -35319,6 +35797,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "32 of 34"
         }
       ],
       "nx": 0.6129,
@@ -35350,6 +35832,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "33 of 34"
         }
       ],
       "nx": 0.6112,
@@ -35381,6 +35867,10 @@
         {
           "label": "Category",
           "value": "Cats & dogs"
+        },
+        {
+          "label": "Log entry",
+          "value": "34 of 34"
         }
       ],
       "nx": 0.6988,
@@ -35417,6 +35907,10 @@
         {
           "label": "Category",
           "value": "Reptiles & amphibians"
+        },
+        {
+          "label": "Log entry",
+          "value": "1 of 6"
         }
       ],
       "nx": 0.5723,
@@ -35453,6 +35947,10 @@
         {
           "label": "Category",
           "value": "Reptiles & amphibians"
+        },
+        {
+          "label": "Log entry",
+          "value": "2 of 6"
         }
       ],
       "nx": 0.6518,
@@ -35499,6 +35997,10 @@
         {
           "label": "Category",
           "value": "Reptiles & amphibians"
+        },
+        {
+          "label": "Log entry",
+          "value": "3 of 6"
         }
       ],
       "nx": 0.5024,
@@ -35557,6 +36059,10 @@
         {
           "label": "Category",
           "value": "Reptiles & amphibians"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 6"
         }
       ],
       "nx": 0.4791,
@@ -35598,6 +36104,10 @@
         {
           "label": "Category",
           "value": "Reptiles & amphibians"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 6"
         }
       ],
       "nx": 0.5131,
@@ -35644,6 +36154,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "1 of 60"
         }
       ],
       "nx": 0.5941,
@@ -35689,6 +36203,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "2 of 60"
         }
       ],
       "nx": 0.3999,
@@ -35759,6 +36277,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "4 of 60"
         }
       ],
       "nx": 0.6849,
@@ -35785,6 +36307,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 60"
         }
       ],
       "nx": 0.5366,
@@ -35831,6 +36357,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 60"
         }
       ],
       "nx": 0.4191,
@@ -35972,6 +36502,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "11 of 60"
         }
       ],
       "nx": 0.5367,
@@ -36083,6 +36617,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "14 of 60"
         }
       ],
       "nx": 0.5408,
@@ -36184,6 +36722,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "17 of 60"
         }
       ],
       "nx": 0.5024,
@@ -36230,6 +36772,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 60"
         }
       ],
       "nx": 0.6091,
@@ -36331,6 +36877,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "21 of 60"
         }
       ],
       "nx": 0.432,
@@ -36393,6 +36943,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "23 of 60"
         }
       ],
       "nx": 0.4744,
@@ -36511,6 +37065,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "26 of 60"
         }
       ],
       "nx": 0.5728,
@@ -36530,6 +37088,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "27 of 60"
         }
       ],
       "nx": 0.4988,
@@ -36590,6 +37152,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "29 of 60"
         }
       ],
       "nx": 0.601,
@@ -36626,6 +37192,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "30 of 60"
         }
       ],
       "nx": 0.3519,
@@ -36728,6 +37298,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "33 of 60"
         }
       ],
       "nx": 0.6609,
@@ -36829,6 +37403,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "36 of 60"
         }
       ],
       "nx": 0.6266,
@@ -36848,6 +37426,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "37 of 60"
         }
       ],
       "nx": 0.2591,
@@ -36874,6 +37456,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "38 of 60"
         }
       ],
       "nx": 0.5156,
@@ -36905,6 +37491,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "39 of 60"
         }
       ],
       "nx": 0.4987,
@@ -36951,6 +37541,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "40 of 60"
         }
       ],
       "nx": 0.6445,
@@ -36987,6 +37581,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "41 of 60"
         }
       ],
       "nx": 0.4255,
@@ -37140,6 +37738,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "45 of 60"
         }
       ],
       "nx": 0.5119,
@@ -37190,6 +37792,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "47 of 60"
         }
       ],
       "nx": 0.5721,
@@ -37262,6 +37868,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "49 of 60"
         }
       ],
       "nx": 0.7825,
@@ -37293,6 +37903,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "50 of 60"
         }
       ],
       "nx": 0.6849,
@@ -37312,6 +37926,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "51 of 60"
         }
       ],
       "nx": 0.3968,
@@ -37343,6 +37961,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "52 of 60"
         }
       ],
       "nx": 0.6102,
@@ -37384,6 +38006,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "53 of 60"
         }
       ],
       "nx": 0.6643,
@@ -37434,6 +38060,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "55 of 60"
         }
       ],
       "nx": 0.5809,
@@ -37505,6 +38135,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "57 of 60"
         }
       ],
       "nx": 0.5088,
@@ -37618,6 +38252,10 @@
         {
           "label": "Category",
           "value": "Birds"
+        },
+        {
+          "label": "Log entry",
+          "value": "60 of 60"
         }
       ],
       "nx": 0.6881,
@@ -37696,6 +38334,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "4 of 18"
         }
       ],
       "nx": 0.5087,
@@ -37721,6 +38363,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 18"
         }
       ],
       "nx": 0.5087,
@@ -37747,6 +38393,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 18"
         }
       ],
       "nx": 0.726,
@@ -37791,6 +38441,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "8 of 18"
         }
       ],
       "nx": 0.6048,
@@ -37832,6 +38486,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "10 of 18"
         }
       ],
       "nx": 0.6752,
@@ -37851,6 +38509,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "11 of 18"
         }
       ],
       "nx": 0.1979,
@@ -38018,6 +38680,10 @@
         {
           "label": "Category",
           "value": "Aquatic"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 18"
         }
       ],
       "nx": 0.6282,
@@ -38095,6 +38761,10 @@
         {
           "label": "Category",
           "value": "Other"
+        },
+        {
+          "label": "Log entry",
+          "value": "3 of 23"
         }
       ],
       "nx": 0.4895,
@@ -38327,6 +38997,10 @@
         {
           "label": "Category",
           "value": "Other"
+        },
+        {
+          "label": "Log entry",
+          "value": "15 of 23"
         }
       ],
       "nx": 0.5722,
@@ -38357,6 +39031,10 @@
         {
           "label": "Category",
           "value": "Other"
+        },
+        {
+          "label": "Log entry",
+          "value": "16 of 23"
         }
       ],
       "nx": 0.5771,
@@ -38382,6 +39060,10 @@
         {
           "label": "Category",
           "value": "Other"
+        },
+        {
+          "label": "Log entry",
+          "value": "17 of 23"
         }
       ],
       "nx": 0.5792,
@@ -38408,6 +39090,10 @@
         {
           "label": "Category",
           "value": "Other"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 23"
         }
       ],
       "nx": 0.5677,
@@ -50846,15 +51532,11 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Vice-Dale County",
-      "area": "Ocean Beach",
-      "guide": "Ocean Beach: at a crime scene.",
-      "areas": [
-        {
-          "nx": 0.7572,
-          "ny": 0.5092,
-          "r": 0.0455
-        }
-      ]
+      "area": "Waxman Island",
+      "guide": "Waxman Island: parked at the docks just south of The Savannah restaurant. It only appears after you've watched the film-nod scene at the Ocean Beach motel. A Hawaiian shirt in its boot can be worn by both protagonists. Register or sell it at a Pay 'n' Spray.",
+      "guideLinks": {
+        "film-nod scene": "ee-30"
+      }
     },
     {
       "id": "sv-123",
@@ -50960,8 +51642,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Vice-Dale County",
-      "area": "Rialto Islands",
-      "guide": "Rialto Islands: at a luxury villa.",
+      "area": "Vespucci Island",
+      "guide": "Vespucci Island (Rialto Islands): in the open garage of a mansion. If it isn't there, reload a save and check again.",
       "nx": 0.6926,
       "ny": 0.4587
     },
@@ -51448,7 +52130,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "Leaf Links: by a megamansion.",
+      "guide": "Leaf Links: inside a garage by a megamansion at the north end of the neighbourhood. If gear is blocking the door, shove it aside with another vehicle, then lift the door.",
       "areas": [
         {
           "nx": 0.6973,
@@ -53228,7 +53910,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "Washington Beach: pink-and-blue boat at the dock. Ultimate Edition only, and only during chapter 4 (missable).",
+      "guide": "Washington Beach: pink-and-blue boat at the dock. Ultimate Edition only. It turns up from chapter 4 and is still there after the story ends.",
       "areas": [
         {
           "nx": 0.7464,
@@ -53264,7 +53946,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "Salton: reward for photographing all five 1010 murals. In the keypad storage garage on the south tip of Salton (code 1010).",
+      "guide": "Salton: reward for photographing all five 1010 murals. In the keypad storage garage on the south tip of Salton (code 1010). Missable, as the murals stop counting later in the story.",
       "areas": [
         {
           "nx": 0.5813,
@@ -53333,6 +54015,108 @@
       "region": "Lummox County",
       "area": "Kalaga National Park",
       "guide": "Mount Kalaga: reward for finishing Bret's last target deck. If you don't register it, it stays parked at his hunting shop in the north of Lummox County."
+    },
+    {
+      "id": "sv-274",
+      "title": "Vapid Ganado (Jason's)",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "Hamlet: once the story is finished, open the garage door down the alley to the left of the Big Shots gun store on Palmetto Ave. Jason's own Ganado is inside, and the garage becomes extra vehicle storage. Brian's 1922 pistol is in the back room.",
+      "guideLinks": {
+        "Brian's 1922 pistol": "wp-brians-1922"
+      }
+    },
+    {
+      "id": "sv-275",
+      "title": "Vapid Montagne XL (Explorer)",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Millport",
+      "guide": "Millport: parked on the grass beside a single-storey house next to the highway, the one with a screened porch, a paddling pool and a greenhouse. A green and yellow Montagne XL with a red roof and the plate RAWWRR, styled after the Jurassic Park tour cars. Break in and register it. No chapter requirement.",
+      "guideLinks": {
+        "Montagne XL": "vh-vapid-montagne-xl"
+      }
+    },
+    {
+      "id": "sv-276",
+      "title": "Buckingham Cellerica Shamal",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Belville: a private Shamal jet parked outside a house just north of Belville. It only appears once you've finished Andy's side missions.",
+      "guideLinks": {
+        "Shamal": "vh-buckingham-shamal"
+      }
+    },
+    {
+      "id": "sv-277",
+      "title": "Western Sovereign 107 (Franklin's bike)",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento: in the storage garage marked Loading Area behind Key Lento Canoes & Kayaks, near the Kahuna Souvenir shop. Crouch at the shutter to lift it. This Sovereign 107 is a nod to Franklin's bike from GTA V.",
+      "guideLinks": {
+        "Sovereign 107": "vh-western-sovereign-107"
+      }
+    },
+    {
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "id": "sv-278",
+      "title": "Lapwing Black Dragon Mallard",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: the reward for finishing every knife flight. Once it's unlocked, the Black Dragon stunt plane waits at Sundown Private Airfield.",
+      "guideLinks": {
+        "knife flight": "category:knife-flights"
+      }
+    },
+    {
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "id": "sv-279",
+      "title": "Buckingham Black Dragon Maverick",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: the reward for finishing every under the bridge stunt. Once it's unlocked, collect the Black Dragon helicopter in Waning Sands.",
+      "guideLinks": {
+        "under the bridge stunt": "category:under-bridges"
+      }
+    },
+    {
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "id": "sv-280",
+      "title": "Maibatsu Berserker Sanchez",
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Waning Sands: the reward for completing the stunt jumps. Once it's unlocked, collect the Berserker dirt bike in Waning Sands.",
+      "guideLinks": {
+        "stunt jumps": "category:stunt-jumps"
+      }
+    },
+    {
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "id": "sv-281",
+      "title": "Dinka Ahol Blista",
+      "guide": "The reward for scanning every piece of Ahol street art: an '85 Blista in an Ahol design. Guides don't say yet where it's delivered.",
+      "guideLinks": {
+        "Ahol street art": "category:street-art"
+      }
     },
     {
       "id": "sv-nagasaki-tormentor-street-blazer",
@@ -53440,7 +54224,8 @@
       "nx": 0.6752,
       "ny": 0.5108,
       "region": "Vice-Dale County",
-      "area": "Waxman Island"
+      "area": "Waxman Island",
+      "guide": "A Randy job from chapter 3. The car sits beside a row of open shipping containers by the water at the Chatfield Storage & Logistics yard on Waxman Island. Guards are on site: sneak in along the sides or from the water, or fight through the front. Use the button in the gate booth to open the way out, then drive it to Randy's showroom. Pays about $8,500 plus a bonus for good condition."
     },
     {
       "id": "sv-randy-07",
@@ -53640,7 +54425,8 @@
       "nx": 0.3528,
       "ny": 0.3029,
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "guide": "A Moses job from chapter 2. It's a white jeep parked by the old Trader's Union building, in the middle of the search area, with hostile people nearby. Clear them or just drive off, then deliver it to Moses' garage in Port Gellhorn. Pays about $1,250, plus $500 if it arrives in good shape."
     },
     {
       "id": "sv-moses-02",
@@ -54211,7 +54997,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "South tip of Salton, just north of the tow yard. A keypad garage (code 1010) that opens once you've photographed all five 1010 murals; the 1010 Cheetah is inside. 1 parking spot. Doesn't count towards Little Boxes.",
+      "guide": "South tip of Salton, just north of the tow yard. A keypad garage (code 1010) that opens once you've photographed all five 1010 murals; the 1010 Cheetah is inside. 1 parking spot. Doesn't count towards Little Boxes. Missable, as the murals stop counting later in the story.",
       "stats": [
         {
           "label": "Price",
@@ -54660,6 +55446,10 @@
         {
           "label": "Category",
           "value": "Guns"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 53"
         }
       ],
       "slot": 6
@@ -57018,6 +57808,10 @@
         {
           "label": "Category",
           "value": "Guns"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 53"
         }
       ]
     },
@@ -57064,6 +57858,10 @@
         {
           "label": "Category",
           "value": "Guns"
+        },
+        {
+          "label": "Log entry",
+          "value": "8 of 53"
         }
       ]
     },
@@ -57365,6 +58163,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "1 of 130"
         }
       ],
       "slot": 1,
@@ -58017,6 +58819,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "19 of 130"
         }
       ],
       "guideLinks": {
@@ -58038,6 +58844,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "6 of 130"
         }
       ],
       "guideLinks": {
@@ -58055,6 +58865,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "110 of 130"
         }
       ],
       "guideLinks": {
@@ -58072,6 +58886,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "101 of 130"
         }
       ],
       "guideLinks": {
@@ -58089,6 +58907,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "104 of 130"
         }
       ],
       "guideLinks": {
@@ -58111,6 +58933,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "3 of 130"
         }
       ],
       "nx": 0.3926,
@@ -58131,6 +58957,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "2 of 130"
         }
       ],
       "area": "Little Cuba",
@@ -58148,6 +58978,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "4 of 130"
         }
       ],
       "nx": 0.3034,
@@ -58176,6 +59010,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "5 of 130"
         }
       ],
       "nx": 0.7605,
@@ -58194,6 +59032,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "11 of 130"
         }
       ],
       "nx": 0.676,
@@ -58212,6 +59054,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "9 of 130"
         }
       ],
       "area": "Hamlet",
@@ -58230,6 +59076,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "10 of 130"
         }
       ],
       "nx": 0.5988,
@@ -58248,6 +59098,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "18 of 130"
         }
       ]
     },
@@ -58262,6 +59116,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "15 of 130"
         }
       ],
       "area": "Manifest Canyon",
@@ -58280,6 +59138,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "16 of 130"
         }
       ],
       "nx": 0.5856,
@@ -58298,6 +59160,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "17 of 130"
         }
       ],
       "nx": 0.65,
@@ -58316,6 +59182,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "12 of 130"
         }
       ],
       "area": "Balsero",
@@ -58334,6 +59204,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "14 of 130"
         }
       ]
     },
@@ -58348,6 +59222,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "29 of 130"
         }
       ]
     },
@@ -58362,6 +59240,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "28 of 130"
         }
       ],
       "area": "Downtown",
@@ -58380,6 +59262,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "25 of 130"
         }
       ],
       "guideLinks": {
@@ -58397,6 +59283,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "26 of 130"
         }
       ],
       "area": "Hamlet",
@@ -58413,6 +59303,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "23 of 130"
         }
       ],
       "area": "East Lummox County",
@@ -58431,6 +59325,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "24 of 130"
         }
       ],
       "area": "Moreau",
@@ -58449,6 +59347,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "27 of 130"
         }
       ]
     },
@@ -58464,6 +59366,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "20 of 130"
         }
       ],
       "nx": 0.6534,
@@ -58482,6 +59388,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "21 of 130"
         }
       ],
       "guideLinks": {
@@ -58508,6 +59418,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "8 of 130"
         }
       ],
       "area": "Balsero",
@@ -58526,6 +59440,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "7 of 130"
         }
       ],
       "nx": 0.4213,
@@ -58546,6 +59464,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "35 of 130"
         }
       ],
       "area": "Stockyard",
@@ -58562,6 +59484,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "34 of 130"
         }
       ],
       "area": "Port VC",
@@ -58586,6 +59512,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "32 of 130"
         }
       ],
       "area": "Bonanza",
@@ -58604,6 +59534,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "33 of 130"
         }
       ],
       "nx": 0.5691,
@@ -58622,6 +59556,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "30 of 130"
         }
       ],
       "area": "Ambrosia",
@@ -58644,6 +59582,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "39 of 130"
         }
       ],
       "area": "Port Gellhorn",
@@ -58666,6 +59608,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "38 of 130"
         }
       ],
       "area": "Southside",
@@ -58684,6 +59630,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "37 of 130"
         }
       ],
       "nx": 0.496,
@@ -58702,6 +59652,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "36 of 130"
         }
       ]
     },
@@ -58716,6 +59670,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "55 of 130"
         }
       ],
       "area": "Tequesta",
@@ -58739,6 +59697,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "58 of 130"
         }
       ],
       "nx": 0.6305,
@@ -58757,6 +59719,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "57 of 130"
         }
       ],
       "area": "Ocean Beach",
@@ -58775,6 +59741,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "54 of 130"
         }
       ],
       "area": "Tequesta",
@@ -58800,6 +59770,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "56 of 130"
         }
       ],
       "area": "La Perle",
@@ -58816,6 +59790,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "53 of 130"
         }
       ],
       "area": "Tequesta",
@@ -58834,6 +59812,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "51 of 130"
         }
       ],
       "nx": 0.6019,
@@ -58852,6 +59834,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "50 of 130"
         }
       ],
       "area": "Salton",
@@ -58870,6 +59856,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "52 of 130"
         }
       ],
       "area": "Balsero",
@@ -58888,6 +59878,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "130 of 130"
         }
       ],
       "area": "Southside",
@@ -58906,6 +59900,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "48 of 130"
         }
       ],
       "nx": 0.4029,
@@ -58924,6 +59922,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "47 of 130"
         }
       ]
     },
@@ -58938,6 +59940,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "49 of 130"
         }
       ],
       "nx": 0.345,
@@ -58956,6 +59962,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "46 of 130"
         }
       ],
       "area": "Balsero",
@@ -58974,6 +59984,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "41 of 130"
         }
       ],
       "area": "Crosstown",
@@ -58997,6 +60011,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "42 of 130"
         }
       ],
       "area": "Pelican Valley",
@@ -59015,6 +60033,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "45 of 130"
         }
       ],
       "nx": 0.5928,
@@ -59033,6 +60055,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "43 of 130"
         }
       ]
     },
@@ -59047,6 +60073,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "65 of 130"
         }
       ],
       "area": "Belville",
@@ -59060,11 +60090,15 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Moreland 850 variant from a hidden Capri police encounter, from chapter 3: surrender to Capri cops at one or two stars and you wake up in a secret cell. Break out, deal with the officers, free the other prisoners, then take the shotgun from the open boot of a police car. Missable.",
+      "guide": "Moreland 850 variant from a hidden Capri police encounter, from chapter 3. It starts in Capri's town centre, where police are hassling a gold-painted street performer by the pavilion near the Bean Machine: stay and let them arrest you, or surrender to Capri cops at one or two stars and you wake up in a secret cell. Break out, deal with the officers, free the other prisoners, then take the shotgun from the open boot of a police car. Missable.",
       "stats": [
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "68 of 130"
         }
       ],
       "area": "Capri",
@@ -59088,6 +60122,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "70 of 130"
         }
       ],
       "nx": 0.603,
@@ -59107,6 +60145,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "69 of 130"
         }
       ],
       "nx": 0.3642,
@@ -59125,6 +60167,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "66 of 130"
         }
       ],
       "area": "Port Gellhorn",
@@ -59146,6 +60192,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "75 of 130"
         }
       ],
       "area": "Bonanza",
@@ -59162,6 +60212,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "76 of 130"
         }
       ],
       "area": "Hamlet",
@@ -59180,6 +60234,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "74 of 130"
         }
       ],
       "area": "La Perle",
@@ -59198,6 +60256,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "64 of 130"
         }
       ],
       "nx": 0.5315,
@@ -59216,6 +60278,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "63 of 130"
         }
       ],
       "area": "Capri",
@@ -59234,6 +60300,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "77 of 130"
         }
       ],
       "area": "Balsero",
@@ -59252,6 +60322,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "78 of 130"
         }
       ],
       "nx": 0.61,
@@ -59270,6 +60344,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "72 of 130"
         }
       ],
       "nx": 0.4225,
@@ -59288,6 +60366,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "71 of 130"
         }
       ],
       "area": "Rockridge",
@@ -59306,6 +60388,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "60 of 130"
         }
       ],
       "nx": 0.519,
@@ -59324,6 +60410,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "62 of 130"
         }
       ],
       "area": "North Kelly County",
@@ -59347,6 +60437,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "61 of 130"
         }
       ],
       "area": "Key Lento",
@@ -59365,6 +60459,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "92 of 130"
         }
       ],
       "area": "Tequesta",
@@ -59383,6 +60481,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "93 of 130"
         }
       ],
       "area": "Big Pine",
@@ -59401,6 +60503,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "96 of 130"
         }
       ],
       "nx": 0.5527,
@@ -59419,6 +60525,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "90 of 130"
         }
       ]
     },
@@ -59433,6 +60543,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "91 of 130"
         }
       ]
     },
@@ -59447,6 +60561,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "89 of 130"
         }
       ],
       "area": "Southside",
@@ -59465,6 +60583,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "88 of 130"
         }
       ],
       "nx": 0.6945,
@@ -59483,6 +60605,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "87 of 130"
         }
       ],
       "area": "Ocean Beach",
@@ -59501,6 +60627,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "97 of 130"
         }
       ],
       "nx": 0.4411,
@@ -59520,6 +60650,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "81 of 130"
         }
       ],
       "nx": 0.3001,
@@ -59544,6 +60678,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "86 of 130"
         }
       ],
       "guideLinks": {
@@ -59565,6 +60703,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "82 of 130"
         }
       ],
       "nx": 0.546,
@@ -59583,6 +60725,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "84 of 130"
         }
       ],
       "area": "Waning Sands",
@@ -59601,6 +60747,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "83 of 130"
         }
       ],
       "nx": 0.607,
@@ -59619,6 +60769,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "80 of 130"
         }
       ],
       "area": "Little Cuba",
@@ -59637,6 +60791,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "85 of 130"
         }
       ],
       "nx": 0.6133,
@@ -59655,6 +60813,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "115 of 130"
         }
       ],
       "area": "Moreau",
@@ -59673,6 +60835,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "113 of 130"
         }
       ],
       "area": "Southwind",
@@ -59691,6 +60857,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "118 of 130"
         }
       ],
       "area": "Millport",
@@ -59714,6 +60884,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "114 of 130"
         }
       ],
       "area": "Balsero",
@@ -59732,6 +60906,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "103 of 130"
         }
       ],
       "area": "Grassrivers",
@@ -59750,6 +60928,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "102 of 130"
         }
       ],
       "nx": 0.5392,
@@ -59768,6 +60950,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "108 of 130"
         }
       ],
       "area": "Pelican Valley",
@@ -59786,6 +60972,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "100 of 130"
         }
       ],
       "area": "Watson Bay",
@@ -59804,6 +60994,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "105 of 130"
         }
       ],
       "nx": 0.5127,
@@ -59822,6 +61016,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "107 of 130"
         }
       ],
       "area": "Key Lento",
@@ -59840,6 +61038,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "106 of 130"
         }
       ],
       "area": "Washington Beach",
@@ -59858,6 +61060,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "109 of 130"
         }
       ],
       "area": "Vice Beach",
@@ -59876,6 +61082,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "111 of 130"
         }
       ],
       "area": "Washington Beach",
@@ -59899,6 +61109,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "112 of 130"
         }
       ],
       "guideLinks": {
@@ -59921,6 +61135,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "98 of 130"
         }
       ]
     },
@@ -59935,6 +61153,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "99 of 130"
         }
       ],
       "area": "Port VC",
@@ -59953,6 +61175,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "119 of 130"
         }
       ],
       "area": "Frogswater",
@@ -59971,6 +61197,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "124 of 130"
         }
       ]
     },
@@ -59985,6 +61215,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "123 of 130"
         }
       ],
       "nx": 0.441,
@@ -60003,6 +61237,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "127 of 130"
         }
       ],
       "area": "Tallaloko",
@@ -60029,6 +61267,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "122 of 130"
         }
       ],
       "nx": 0.3381,
@@ -60081,6 +61323,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "59 of 130"
         }
       ],
       "area": "Balsero",
@@ -60129,6 +61375,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "79 of 130"
         }
       ],
       "nx": 0.3715,
@@ -60159,6 +61409,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "117 of 130"
         }
       ],
       "area": "Big Pine",
@@ -60177,6 +61431,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "125 of 130"
         }
       ],
       "area": "Big Pine",
@@ -60195,6 +61453,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "126 of 130"
         }
       ]
     },
@@ -60209,6 +61471,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "120 of 130"
         }
       ],
       "area": "Crosstown",
@@ -60232,6 +61498,10 @@
         {
           "label": "Category",
           "value": "Variants"
+        },
+        {
+          "label": "Log entry",
+          "value": "121 of 130"
         }
       ],
       "area": "Peacock Estates",
@@ -62713,9 +63983,12 @@
       "area": "Ocean Beach",
       "guide": "A nod to a classic gangster film, at a motel in Ocean Beach. Go around midday.",
       "revealedTitle": "The Scarface chainsaw room",
-      "revealedGuide": "Ocean Beach: go to the Sunlite Motel on Shore Dr, at the south end of Ocean Beach, between 12 PM and 1 PM. Go upstairs and try the first room's door, walk along the balcony, go downstairs and back round to the front to watch the scene play out. Then go back up to the bloodied room and pick up the Little Friend W-10 SMG from the floor.",
+      "revealedGuide": "Ocean Beach: go to the Sunlite Motel on Shore Dr, at the south end of Ocean Beach, between 12 PM and 1 PM. Go upstairs and try the first room's door, walk along the balcony, go downstairs and back round to the front to watch the scene play out. Then go back up to the bloodied room and pick up the Little Friend W-10 SMG from the floor. Afterwards, a red Cereza Manana with a Hawaiian shirt in its boot turns up at the Waxman Island docks.",
       "nx": 0.7668,
-      "ny": 0.5067
+      "ny": 0.5067,
+      "guideLinks": {
+        "Cereza Manana": "sv-122"
+      }
     },
     {
       "id": "ee-31",
@@ -62735,9 +64008,9 @@
       "category": "easter-eggs",
       "spoiler": true,
       "region": "Kelly County",
-      "guide": "A nod to a superhero film at the end of a strange farm questline in Kelly County. Chapter 3.",
+      "guide": "A nod to a superhero film at the end of a strange farm questline in Kelly County. From chapter 2.",
       "revealedTitle": "Red Hulk",
-      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 3: go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health). If you spare him, he turns up again later at the Farm Fix meth lab north of Belville, where you'll find the bodies of the gang he's torn through; he leaps away and isn't seen after that, leaving the lab's loot free to take.",
+      "revealedGuide": "Kelly County: Kyle's questline starts from the Pilot Wanted flyer outside the Starlet Motel reception (chapter 2). His final mission, Buddy? (Check on Kyle), unlocks in chapter 2 (his text can be slow to arrive, often not until chapter 3): go to McKittrick Farm in Frogswater, north-east of the Starlet Motel, and investigate his disappearance. Kill the Red Hulk for $5,000, or spare him and you can hug him (it hurts, so have enough health). If you spare him, he turns up again later at the Farm Fix meth lab north of Belville, where you'll find the bodies of the gang he's torn through; he leaps away and isn't seen after that, leaving the lab's loot free to take.",
       "nx": 0.4686,
       "ny": 0.3246
     },
@@ -63179,7 +64452,7 @@
       "area": "Ambrosia",
       "guide": "A rooftop in Ambrosia, west of the gun store, with a second part at a house in south-east Capri.",
       "revealedTitle": "Breaking Bad nods",
-      "revealedGuide": "Head west from the gun store on the western edge of Ambrosia and follow the curving road: a green house on the left has a pizza lying on its roof, like the one Walter White throws. For the second nod, go to south-east Capri, east of the stadium and south of Tortoise Lake, where a house is tented for fumigation with a Leonida Pest Control sign and a Bugstars van outside."
+      "revealedGuide": "Head west from the gun store on the western edge of Ambrosia and follow the curving road: a green house on the left has a pizza lying on its roof, like the one Walter White throws. For the second nod, go to south-east Capri, east of the stadium and south of Tortoise Lake, where a house is tented for fumigation with a Leonida Pest Control sign and a Bugstars van outside. Keep an eye out on the roads too: cement trucks branded Grey Matter Ready-Mix, a nod to Gray Matter Technologies, turn up at random around Leonida."
     },
     {
       "id": "ee-72",
@@ -63224,12 +64497,246 @@
       "revealedGuide": "In chapter 3, during a story mission played as Jason, a cutscene inside an unfinished club on Westbrook Dr in Salton shows an older man in a Rockstar T-shirt quietly sweeping the floor. He's widely taken to be a nod to Rockstar's president, Sam Houser, though Rockstar hasn't confirmed it. He doesn't speak, and there's nothing to collect."
     },
     {
+      "id": "ee-76",
+      "title": "Easter egg 76",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "An unsolved mystery hidden in a song on one of the radio stations.",
+      "revealedTitle": "The hidden radio message",
+      "revealedGuide": "Tune in to Michael Bibi's 'Rhythm of the Night' on the CircoLoco Records station. About 1:48 in, a distorted voice talks about a town you aren't meant to see, a lighthouse that comes and goes, and a city under the grass (possibly the Grassrivers wetlands). Players are still hunting for what it points to; nothing has been found or rewarded so far."
+    },
+    {
+      "id": "ee-77",
+      "title": "Easter egg 77",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Millport",
+      "guide": "A nod to an earlier game, on a ship docked in Millport.",
+      "revealedTitle": "The Platypus IV",
+      "revealedGuide": "A container ship docked at Millport carries the name Platypus IV with Liberty City as its home port, a nod to the Platypus that brought Niko Bellic to Liberty City in GTA IV. The number 290428 is marked beneath the name; fans read it as a date, but nothing is confirmed. Nothing to collect."
+    },
+    {
+      "id": "ee-78",
+      "title": "Easter egg 78",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "A bar name in Hamlet that may nod to a cartoon.",
+      "revealedTitle": "Skeeter's (South Park)",
+      "revealedGuide": "The pool bar on the south edge of Hamlet is called Skeeter's, the same name as the bar in South Park. Players take it as a nod to the show, though Rockstar hasn't said so. Nothing to collect, but you can play pool there.",
+      "guideLinks": {
+        "Skeeter's": "po-1"
+      }
+    },
+    {
+      "id": "ee-79",
+      "title": "Easter egg 79",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "A joke game case on a shop shelf in Port Gellhorn.",
+      "revealedTitle": "We Came Together (The Last of Us)",
+      "revealedGuide": "Look along the shelves of the Game Horde store in Port Gellhorn for a game case called We Came Together. It parodies The Last of Us, and its spine pokes fun at how many times that series has been remastered. Nothing to collect."
+    },
+    {
+      "id": "ee-80",
+      "title": "Easter egg 80",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Artwork on a trailer in Key Lento that nods to an earlier game. You can see it from chapter 1.",
+      "revealedTitle": "The GTA IV cover girl as a mermaid",
+      "revealedGuide": "Donnie's trailer in Key Lento has a mermaid painted on its outside wall, modelled on the lollipop girl from GTA IV's cover art. You can see it from chapter 1. Nothing to collect."
+    },
+    {
+      "id": "ee-81",
+      "title": "Easter egg 81",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "guide": "A random roadside encounter that turns into a small delivery job, with a clothing reward.",
+      "revealedTitle": "Sahara driver deliveries",
+      "revealedGuide": "A broken-down Sahara Mirage van sometimes sits on the southbound Vice City highway between Little Cuba and Downtown; it turns up most reliably when one protagonist is driving alone. Help the driver by taking her 3 parcels, in any order, to a duplex in Southside, a mansion in Peacock Estates and Paterson Fruit Farm in Bluegrass. She pays $700 through BuckMe, and a Sahara Mirage cap is then delivered home for both protagonists."
+    },
+    {
+      "id": "ee-82",
+      "title": "Easter egg 82",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "A hidden fight in a Hamlet back yard, with a mask as the prize. If it won't start in chapter 1, come back in chapter 2.",
+      "revealedTitle": "Backyard wrestling match",
+      "revealedGuide": "At the back yard with the wrestling ring in Hamlet, knock on the trailer door (or throw something at it) to call out the wrestler Gentrifier for a match. Don't try it with the police after you. Win, and a Luchador mask waits on the table inside his trailer. If the match won't start in chapter 1, try again in chapter 2. The tattoo magazine and a trading card are also by the ring.",
+      "guideLinks": {
+        "tattoo magazine": "sm-41",
+        "trading card": "cd-11-04"
+      }
+    },
+    {
+      "id": "ee-83",
+      "title": "Easter egg 83",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A late-night encounter outside a Key Lento bar that ends with a weapon. Works after chapter 1.",
+      "revealedTitle": "Jimmy the drunken sailor",
+      "revealedGuide": "Between 2 and 4 AM, a drunk sailor called Jimmy hangs around outside the bar south-west of Jason's house and asks for money. Turn him down, then agree when he asks for just $5, and follow him to the pool. He drops an Arras Bullhead speargun there for you to take. Works after chapter 1."
+    },
+    {
+      "id": "ee-84",
+      "title": "Easter egg 84",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A taped-off beach house in Key Lento with something to collect inside.",
+      "revealedTitle": "Key Lento crime-scene house",
+      "revealedGuide": "Head south along Surfside Dr in Key Lento, not far from Jason's house, to a yellow beachside home sealed off with police tape and evidence markers. Go inside: a trading card lies in the dining area by the broken bookcase.",
+      "guideLinks": {
+        "trading card": "cd-16-04"
+      }
+    },
+    {
+      "id": "ee-85",
+      "title": "Easter egg 85",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "A random encounter at an apartment block in Hamlet. It may take a few reloads to appear.",
+      "revealedTitle": "The Hammer Lady",
+      "revealedGuide": "At the pink apartment block in Hamlet (the middle condo building), a woman shouts from the first-floor balcony. Climb the outside stairs to the upper walkway as Jason to meet her. She doesn't always spawn, so reload or come back later if she's missing; she can also be seen wandering around Hamlet."
+    },
+    {
+      "id": "ee-86",
+      "title": "Easter egg 86",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A friendly roadside stop a short drive south of Jason's house in Key Lento, early in the game. It may be gone once chapter 1 ends.",
+      "revealedTitle": "Ms Sharleen and Gary the gator",
+      "revealedGuide": "Just south of Jason's house in Key Lento, an older woman runs a yard sale under a blue canopy with a Yard Sale sign. Her pet alligator Gary lies on the grass next to her armchair, and she lets you pet him. She also sells a few clothes. Go during chapter 1: one guide says the sale disappears after that."
+    },
+    {
+      "id": "ee-87",
+      "title": "Easter egg 87",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice City",
+      "guide": "A nod to a famous role-playing game series, in a sponsored ad on your phone during chapter 1.",
+      "revealedTitle": "Eris Strife sneakers",
+      "revealedGuide": "In chapter 1, a sponsored Snapmatic post advertises Eris \"Strife\" sneakers: a black and red design, with a slogan and a comment from a user named after Zack that point to Cloud Strife from Final Fantasy VII. Strife sneakers are on sale at the Eris store in Vice City, though not always in the advertised colours."
+    },
+    {
+      "id": "ee-88",
+      "title": "Easter egg 88",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A random encounter while driving alone as Jason around Vice Beach. It isn't marked on the map, and it ends with a wanted level.",
+      "revealedTitle": "The hitman passenger",
+      "revealedGuide": "A nod to the film Collateral. While Jason drives alone on the roads toward Vice Beach, a man in a suit can climb in at gunpoint and order him to run a red light, so the car and Jason's face land on the police database. He then directs you to Harborside Park and guns down the men guarding a drug stash there. You can loot the place afterwards, but you'll pick up a 2-star wanted level. One guide says it can happen from mid chapter 3."
+    },
+    {
+      "id": "ee-89",
+      "title": "Easter egg 89",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "A film nod during a chapter 1 mission.",
+      "revealedTitle": "The box of roses",
+      "revealedGuide": "A nod to Terminator 2. During the hospital escape at the end of chapter 1 (Discharge Time), one attacker walks in carrying a box of roses and pulls a shotgun out of it. Nothing to collect.",
+      "guideLinks": {
+        "Discharge Time": "ms-022"
+      }
+    },
+    {
+      "id": "ee-90",
+      "title": "Easter egg 90",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "A joke about the series' own history, in a post on your phone's social feed.",
+      "revealedTitle": "The Race & Chase 7 post",
+      "revealedGuide": "A meme in the in-game Snapmatic feed jokes that Barnyard Blues got a new game before Race & Chase 7. It pokes fun at the long wait for this game, and Race'n'Chase was the original working title of GTA. One guide says it turns up in the early-morning feed. Nothing to collect."
+    },
+    {
+      "id": "ee-91",
+      "title": "Easter egg 91",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "A nod to an earlier GTA, at a mansion on a gated island in Vice City.",
+      "revealedTitle": "The Vercetti Estate lookalike",
+      "revealedGuide": "At the north-east turnaround of gated Starfish Island stands a cream mansion with white columns, modelled on Tommy Vercetti's estate from GTA Vice City. You can't go in, but you can see the rooms through the windows. Open as soon as you can reach Vice City."
+    },
+    {
+      "id": "ee-92",
+      "title": "Easter egg 92",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A night-time follow-up to a long conspiracy trail (Easter egg 47), at a hotel pool in Ocean Beach. Finish that trail first.",
+      "revealedTitle": "The Russo pool flashback",
+      "revealedGuide": "Once you've finished the President Russo bunker and brainwashing trail, go at night to the pool of the Lampedusa Hotel in Ocean Beach, where Russo was shot. Stand on the memorial plaque beside the pool and play the assassination video on your phone: your vision blurs, rumba music starts and a flashback plays. Nothing to collect.",
+      "guideLinks": {
+        "Easter egg 47": "ee-47"
+      }
+    },
+    {
+      "id": "ee-93",
+      "title": "Easter egg 93",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "guide": "A jump scare deep inside a mine in Lummox County. Save before you go, as it ends badly.",
+      "revealedTitle": "The ghost in the pit",
+      "revealedGuide": "Enter the cave mine just north of Dawson Dam in Lummox County. Follow the green lights and keep to the left until you reach a huge pit. Look down into it and a ghost drags you in, and you're Wasted. Save first. One guide links it to the missing-persons side missions."
+    },
+    {
+      "id": "ee-94",
+      "title": "Easter egg 94",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Downtown",
+      "guide": "A nod to a games console maker, on a store shelf in central Vice City.",
+      "revealedTitle": "PlayStation-style sneakers",
+      "revealedGuide": "In the sneaker section of the Eris store at the Sahara Arena in central Vice City, look for a pair of Eris collab sneakers styled after the PlayStation (guides call them JoyStation or JoySystem). They can be bought.",
+      "guideLinks": {
+        "Eris store": "ee-87"
+      }
+    },
+    {
+      "id": "ee-95",
+      "title": "Easter egg 95",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Shoeless Keys",
+      "guide": "A nod to an older Rockstar game, on a tiny island in the far west of the Shoeless Keys. You'll need a boat.",
+      "revealedTitle": "The Carcer City signpost",
+      "revealedGuide": "Go to the small mangrove island with the Desert Island Piano, in the far west of the Shoeless Keys, west of Key Lento. Walk a short way into the trees behind the piano to find a signpost pointing to Carcer City, the setting of Manhunt. Nothing to collect.",
+      "guideLinks": {
+        "Desert Island Piano": "wc-desert-island-piano"
+      }
+    },
+    {
       "id": "mu-1",
       "title": "Loophole Architecture",
       "category": "murals-1010",
       "spoiler": true,
       "guide": "Rockridge: take the lift in the Parlor Apartments lobby up to the roof and photograph the round structure on the west side.",
-      "region": "Vice City"
+      "region": "Vice City",
+      "area": "Rockridge"
     },
     {
       "id": "mu-2",
@@ -63237,7 +64744,8 @@
       "category": "murals-1010",
       "spoiler": true,
       "guide": "Downtown: get onto the Compliance Theater roof (land a helicopter or take the lift, avoiding security), climb the southern antenna and photograph the roof below.",
-      "region": "Vice City"
+      "region": "Vice City",
+      "area": "Downtown"
     },
     {
       "id": "mu-3",
@@ -63245,7 +64753,8 @@
       "category": "murals-1010",
       "spoiler": true,
       "guide": "Downtown: take the lobby lift to the Extraction Service roof, go to the north-west corner and photograph the roof to the west.",
-      "region": "Vice City"
+      "region": "Vice City",
+      "area": "Downtown"
     },
     {
       "id": "mu-4",
@@ -63264,7 +64773,8 @@
       "category": "murals-1010",
       "spoiler": true,
       "guide": "Crosstown: from the pavement just south of the Mule City Line subway stop, photograph the painted train. It only counts while the train is stopped at the station.",
-      "region": "Vice City"
+      "region": "Vice City",
+      "area": "Crosstown"
     },
     {
       "id": "as-01",
@@ -63364,14 +64874,12 @@
     },
     {
       "id": "as-08",
-      "title": "Plane stunt at Avery Allen airfield",
+      "title": "Plane stunt from Sundown Airfield",
       "category": "audacity-stunts",
       "spoiler": true,
-      "nx": 0.453,
-      "ny": 0.2479,
-      "region": "Kelly County",
-      "area": "North Kelly County",
-      "guide": "Starts at Avery Allen & Co. Aviation Services, Pilot Pete's airfield in North Kelly County. Fly the plane with Papa Audacity riding on its roof: under bridges and through barrel rolls over the rich neighbourhoods, then bail out and land on a boat."
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "Starts at Sundown Airfield in Waning Sands, after the bike and parachute stunts. Fly with Papa Audacity riding on the plane: a lap over Leaf Links golf course, tricks over the harbour, a loop round the island at Tequesta Retreat, a hover by the Downtown courthouse and a circle round the docked cruise ship, then a level run north from the south end of Ocean Beach. He takes the controls, and you bail out near a yacht and parachute down to it."
     }
   ],
   "rules": {
