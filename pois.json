@@ -1,5 +1,5 @@
 {
-  "version": 210,
+  "version": 211,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -49923,7 +49923,7 @@
       "ny": 0.7034,
       "region": "Vice-Dale County",
       "area": "Boone Speedway",
-      "guide": "Hamlet: at Boone Speedway, at the pin."
+      "guide": "Hamlet: under a blue tent at Boone Speedway, close to where you rent race cars."
     },
     {
       "id": "sv-02",
@@ -50055,7 +50055,7 @@
       "ny": 0.8115,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: inside the locked New Wave Custom & Repairs warehouse (dark blue, with fish painted on it) near where Dolphin Dr meets Sunbelt Hwy. You'll need the Snap Gun to get in."
+      "guide": "Key Lento: inside the locked New Wave Custom & Repairs warehouse (dark blue, with fish painted on it) near where Dolphin Dr meets Sunbelt Hwy. You'll need the Snap Gun to get in. Save and reload if it isn't inside."
     },
     {
       "id": "sv-13",
@@ -50067,7 +50067,7 @@
       "ny": 0.2725,
       "region": "Kelly County",
       "area": "North Kelly County",
-      "guide": "At the Thrillbilly Mud Club, at the pin."
+      "guide": "North of the Thrillbilly Mud Club: parked by the river. It's a black and red buggy; save and reload if it isn't there."
     },
     {
       "id": "sv-14",
@@ -50102,7 +50102,7 @@
       "ny": 0.1865,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "Grayson: parked by SR-45, outside a psychic's mobile home."
+      "guide": "Grayson: a purple van with two possible spots, by the big junction in the middle of town or outside the psychic's mobile home just south of it by SR-45. Check both, or save and reload."
     },
     {
       "id": "sv-17",
@@ -50398,7 +50398,7 @@
       "ny": 0.3382,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: hanging from a tree close to a biker bar."
+      "guide": "Belville: hanging from a tree on ropes close to a biker bar. Shoot the ropes to drop it; save and reload if it isn't there."
     },
     {
       "id": "sv-42",
@@ -50481,7 +50481,7 @@
       "ny": 0.2033,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "In a barn near Kalaga Reservoir."
+      "guide": "In a barn in Kalaga National Park, near Kalaga Reservoir."
     },
     {
       "id": "sv-49",
@@ -50493,7 +50493,7 @@
       "ny": 0.6798,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: parked outside a house, at the pin."
+      "guide": "Watson Bay: a pickup parked outside a house on the east side of town."
     },
     {
       "id": "sv-50",
@@ -50695,7 +50695,7 @@
       "ny": 0.5848,
       "region": "Mariana County",
       "area": "North Mariana County",
-      "guide": "North Mariana County: at a large factory."
+      "guide": "North Mariana County: inside the weed-growing hall of a gang operation; go in by the open north door. It's a key valuable, so expect heavy guard."
     },
     {
       "id": "sv-67",
@@ -50766,7 +50766,7 @@
       "ny": 0.4852,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "At a party house near Gellhorn International Raceway."
+      "guide": "South Kelly County, near Gellhorn International Raceway: parked in front of a wall painted with a rainbow and a UFO at a party house. The van has a custom elf paint job."
     },
     {
       "id": "sv-73",
@@ -50790,7 +50790,7 @@
       "ny": 0.3499,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage next to Kolt & Associates."
+      "guide": "Port Gellhorn: at the June Warehouse gang operation run by Kolts & Associates. It's a dark pickup and one of the operation's key valuables. It's only there while the gang holds the site; after a raid, wait for them to come back."
     },
     {
       "id": "sv-75",
@@ -50844,7 +50844,7 @@
       "ny": 0.6748,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at a remote property."
+      "guide": "Watson Bay: at the gang hideout in the north of town. Climb the blue tarp on the west fence; it's in the garage under the house. A big truck and a key valuable."
     },
     {
       "id": "sv-79",
@@ -50958,7 +50958,7 @@
       "ny": 0.3134,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: at the docks."
+      "guide": "Port Gellhorn: at the Brooks Boatworks gang operation docks. An orange truck, and one of the key valuables you need to clear the hideout."
     },
     {
       "id": "sv-84",
@@ -50970,7 +50970,7 @@
       "ny": 0.4937,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "Balsero: at a warehouse."
+      "guide": "Balsero: in the south-east room of the Leonida Carrier Warehouse gang operation. Lots of enemies; it's a big truck and a key valuable."
     },
     {
       "id": "sv-85",
@@ -51228,7 +51228,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: parked outside a home.",
+      "guide": "Capri: parked in front of a brightly painted house. You need the Key Cloner; save and reload or come back later if it's missing.",
       "areas": [
         {
           "nx": 0.3215,
@@ -51291,7 +51291,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a house.",
+      "guide": "Key Lento: on a trailer outside the house with a pink manatee mailbox. The red, white and blue jet ski at the next house isn't the standout one. Save and reload if it's missing.",
       "areas": [
         {
           "nx": 0.5376,
@@ -51320,7 +51320,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a residence.",
+      "guide": "Key Lento: a boat parked behind a house in the middle of the island.",
       "areas": [
         {
           "nx": 0.5376,
@@ -51424,7 +51424,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "Gellhorn: at a party house.",
+      "guide": "Gellhorn: outside a party house by the river. It has a colourful paint job.",
       "areas": [
         {
           "nx": 0.357,
@@ -51516,7 +51516,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: at a gas station.",
+      "guide": "La Perle: a red truck at the gas station. The owner sometimes drives off in it, so save and reload if it's gone.",
       "areas": [
         {
           "nx": 0.6257,
@@ -51655,7 +51655,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rialto Islands",
-      "guide": "Rialto Islands: moored at a dock.",
+      "guide": "Vespucci Island, Rialto Islands: a big yacht with a colourful paint job, moored behind a mansion in the north of the island.",
       "areas": [
         {
           "nx": 0.6948,
@@ -51909,7 +51909,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "Hamlet: in a container at the junkyard.",
+      "guide": "Hamlet: in a yellow container in the junkyard east of Boone Speedway. Cut the lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.5313,
@@ -52249,7 +52249,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: parked outside a home.",
+      "guide": "Wild Hog Point: beside a beach house in the north-west corner, outside the garage. It has a flag print; save and reload if it's missing.",
       "nx": 0.2895,
       "ny": 0.3557
     },
@@ -52472,7 +52472,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Bayside",
-      "guide": "Bayside: in a parking garage.",
+      "guide": "Bayside: in the middle of the parking garage under Panos Plaza, between the stairs. It has colourful patterns; save and reload if it's missing.",
       "areas": [
         {
           "nx": 0.6638,
@@ -52523,7 +52523,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Breakwater Quarry",
-      "guide": "Breakwater Quarry: inside a shipping container.",
+      "guide": "Breakwater Quarry, North Mariana County: a white motorbike in the top yellow container of a stack. Cut the lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.4726,
@@ -52574,7 +52574,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "Southside: at a convenience store.",
+      "guide": "Southside: in the garage of a convenience store. Break the side door or go through the shop; save and reload if it's missing.",
       "areas": [
         {
           "nx": 0.5766,
@@ -52642,7 +52642,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: at a dock.",
+      "guide": "Port Gellhorn: at the docks of the Brooks Boatworks gang operation, and one of its key valuables. If the site has been raided, wait for the gang to come back (yellow map icon).",
       "areas": [
         {
           "nx": 0.3444,
@@ -52994,7 +52994,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at Allied Crystal.",
+      "guide": "Ambrosia: parked on the east side of town. It has an American flag paint job.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53011,7 +53011,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at Allied Crystal.",
+      "guide": "Ambrosia: in the car park in the middle of town. It has an American flag print.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53113,7 +53113,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "Gellhorn: in a roadside crate.",
+      "guide": "Gellhorn: an ATV inside a yellow container. Cut the red lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.357,
@@ -53317,7 +53317,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Moreau",
-      "guide": "Moreau: parked outside a motel.",
+      "guide": "Moreau: parked outside a motel. It's a white golf cart with a bold pattern.",
       "areas": [
         {
           "nx": 0.4917,
@@ -53402,7 +53402,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: somewhere in the park (no exact spot yet).",
+      "guide": "Mount Kalaga, south-west Lummox County: an orange minibus parked at a cliffside.",
       "areas": [
         {
           "nx": 0.4906,
@@ -53521,7 +53521,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Frogswater",
-      "guide": "Frogswater: at a farm.",
+      "guide": "Frogswater: a purple car in the big garage at the farm.",
       "areas": [
         {
           "nx": 0.4603,
@@ -53616,9 +53616,9 @@
       "category": "standout-vehicles",
       "subgroup": "Standout",
       "spoiler": true,
-      "region": "Kelly County",
-      "area": "Ambrosia",
-      "guide": "Ambrosia: a boat moored on the Lake Leonida shore.",
+      "region": "Leonard County",
+      "area": "Belville",
+      "guide": "Lake Leonida, off Ambrosia: a speedboat with an American flag print, on the southern part of the lake. It has an alarm fitted.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53635,7 +53635,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: parked outside a bar on the edge of Lake Leonida.",
+      "guide": "Ambrosia: parked under a small roof at a building on the south-west edge of Lake Leonida. It's white with blue stripes.",
       "areas": [
         {
           "nx": 0.5264,
@@ -54106,10 +54106,12 @@
       "spoiler": true,
       "id": "sv-281",
       "title": "Dinka Ahol Blista",
-      "guide": "The reward for scanning every piece of Ahol street art: an '85 Blista in an Ahol design. Guides don't say yet where it's delivered.",
+      "guide": "The reward for scanning every piece of Ahol street art: an '85 Blista in an Ahol design. Once you have them all, it waits in a garage in Salton. It's white.",
       "guideLinks": {
         "Ahol street art": "category:street-art"
-      }
+      },
+      "region": "Vice-Dale County",
+      "area": "Salton"
     },
     {
       "id": "sv-282",
@@ -54574,7 +54576,7 @@
       "area": "Southwind",
       "subgroup": "Wyman's classic cars",
       "spoiler": true,
-      "guide": "For Wyman's Classic Car Collection: the second car he rebuilds. Scan all three parts with WAiNK: in a carport at the end of Cangrejo St in Southwind (just east of Mile Zero Air Station), west of the Xero station; under a house on Sunset Dr in Key Lento, a few houses south-west of the Christmas House and across from the police impound; and behind the abandoned gas station on Old Fort Rd in Shoreless Keys, north of Grassrivers Cafe & Deli. Wyman then charges $1,500 for the rebuild.",
+      "guide": "For Wyman's Classic Car Collection: the second car he rebuilds. Scan all three parts with WAiNK: in a carport at the end of Cangrejo St in Southwind (just east of Mile Zero Air Station), west of the Xero station; under a house on Sunset Dr in Key Lento, a few houses south-west of the Christmas House and across from the police impound; and behind the abandoned gas station on Old Fort Rd in Shoreless Keys, north of Grassrivers Cafe & Deli. Wyman then charges $1,500 for the rebuild. Once rebuilt it's yours, and it shows in the standout vehicles log as the Survivor Riata.",
       "areas": [
         {
           "nx": 0.356,
@@ -54638,7 +54640,7 @@
       "category": "wyman-classic-cars",
       "subgroup": "Wyman's classic cars",
       "spoiler": true,
-      "guide": "For Wyman's Classic Car Collection: the fifth and last car. No parts to scan: after the Reynolds Kit Car, Wyman calls and asks for a $1,000 mechanic fee through BuckMe. Then collect it at his scrapyard on the edge of Capri (Map > Vehicles > Wyman's Auto Salvage). Register it at a Pay 'n' Spray or park it in a garage to keep it.",
+      "guide": "For Wyman's Classic Car Collection: the fifth and last car. No parts to scan: after the Reynolds Kit Car, Wyman calls and asks for a $1,000 mechanic fee through BuckMe. Then collect it at his scrapyard on the edge of Capri (Map > Vehicles > Wyman's Auto Salvage). Register it at a Pay 'n' Spray or park it in a garage to keep it. It shows in the standout vehicles log as the Born Free Deviant.",
       "needs": "ultimate"
     },
     {
