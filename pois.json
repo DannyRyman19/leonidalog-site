@@ -1,5 +1,5 @@
 {
-  "version": 209,
+  "version": 210,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -12061,7 +12061,7 @@
       "title": "King Gator Adventure Golf",
       "category": "mini-golf",
       "spoiler": true,
-      "guide": "Mini golf course in Buckskin Swamp.",
+      "guide": "18-hole mini golf in Buckskin Swamp, par 42. Pay at the desk: about $10 for nine holes or $15 for all 18. For 100% you need a round at 2 of the 3 mini golf courses; full-size golf doesn't count.",
       "region": "Kelly County",
       "area": "Buckskin Swamp",
       "imageURL": "https://leonidalog.app/images/mini-golf/mg-1.jpg"
@@ -12073,7 +12073,7 @@
       "spoiler": true,
       "nx": 0.6561,
       "ny": 0.3406,
-      "guide": "Mini golf course in Waning Sands.",
+      "guide": "18-hole mini golf in Waning Sands, just west of the go-kart track, par 43. Pay at the desk: about $10 for nine holes or $15 for all 18. For 100% you need a round at 2 of the 3 mini golf courses; full-size golf doesn't count.",
       "region": "Leonard County",
       "area": "Waning Sands",
       "imageURL": "https://leonidalog.app/images/mini-golf/mg-2.jpg"
@@ -12085,7 +12085,7 @@
       "title": "Dino Golf Challenge",
       "category": "mini-golf",
       "spoiler": true,
-      "guide": "Mini golf course in Frogswater.",
+      "guide": "Free, run-down 18-hole course in Frogswater: grab a putter and play the holes in any order. Each hole gives a bronze, silver or gold medal. For 100% you need a round at 2 of the 3 mini golf courses; full-size golf doesn't count.",
       "region": "Kelly County",
       "area": "Frogswater",
       "imageURL": "https://leonidalog.app/images/mini-golf/mg-3.jpg"
@@ -13161,7 +13161,7 @@
       "spoiler": true,
       "nx": 0.5425,
       "ny": 0.7095,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $5,000-15,000. Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Hamlet"
     },
@@ -13172,7 +13172,7 @@
       "spoiler": true,
       "nx": 0.5581,
       "ny": 0.6906,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $5,000-15,000. Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Hamlet"
     },
@@ -13183,7 +13183,7 @@
       "spoiler": true,
       "nx": 0.5873,
       "ny": 0.6298,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $5,000-15,000. Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Southside"
     },
@@ -13194,7 +13194,7 @@
       "spoiler": true,
       "nx": 0.6051,
       "ny": 0.5053,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $15,000-25,000 (the best of the seven). Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Little Cuba"
     },
@@ -13205,7 +13205,7 @@
       "spoiler": true,
       "nx": 0.6122,
       "ny": 0.477,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $5,000-15,000. Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Rockridge"
     },
@@ -13216,7 +13216,7 @@
       "spoiler": true,
       "nx": 0.6389,
       "ny": 0.4455,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $5,000-15,000. Counts towards 100%.",
       "region": "Vice-Dale County",
       "area": "Crosstown"
     },
@@ -13227,7 +13227,7 @@
       "spoiler": true,
       "nx": 0.3498,
       "ny": 0.3319,
-      "guide": "Rob the store and get away.",
+      "guide": "Opens from chapter 3, once you have the gadget that lets you fence marked cash. Pull a gun on the teller, grab the till cash and the safe, then lose the cops. Take is about $2,000-10,000. Counts towards 100%.",
       "region": "Kelly County",
       "area": "Port Gellhorn"
     },
@@ -27173,7 +27173,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Grayson",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27186,7 +27186,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Grayson",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27199,7 +27199,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Dawson Dam",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27212,7 +27212,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Dawson Dam",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27225,7 +27225,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Millport",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27238,7 +27238,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Lummox County",
       "area": "Millport",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27251,7 +27251,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Mariana County",
       "area": "Grassrivers",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27264,7 +27264,7 @@
       "category": "unique-races",
       "subgroup": "Animal Crackers",
       "spoiler": true,
-      "guide": "Win it.",
+      "guide": "One of 8 Animal Crackers off-road races (2 at each of 4 spots). Each race unlocks the next one at that spot; you pay an entry fee and a vehicle rental, and winning turns a profit. Win it.",
       "region": "Mariana County",
       "area": "Grassrivers",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-10.jpg"
@@ -27409,7 +27409,7 @@
       "category": "unique-races",
       "subgroup": "Boone Speedway",
       "spoiler": true,
-      "guide": "Southwest corner of Hamlet. Win it.",
+      "guide": "Southwest corner of Hamlet. An elimination race; each race unlocks the next, with an entry fee and vehicle rental to pay. Win it.",
       "region": "Vice-Dale County",
       "area": "Boone Speedway",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-29.jpg"
@@ -27422,7 +27422,7 @@
       "category": "unique-races",
       "subgroup": "Boone Speedway",
       "spoiler": true,
-      "guide": "Southwest corner of Hamlet. Win it.",
+      "guide": "Southwest corner of Hamlet. An elimination race; each race unlocks the next, with an entry fee and vehicle rental to pay. Win it.",
       "region": "Vice-Dale County",
       "area": "Boone Speedway",
       "imageURL": "https://leonidalog.app/images/unique-races/ur-29.jpg"
@@ -28319,9 +28319,9 @@
       "ny": 0.749,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Fishing Shacks",
-      "revealedGuide": "Run by Kingfishers."
+      "revealedGuide": "Run by Kingfishers. Stilt shacks on an island in Wetman Bay: come by boat (or seaplane/helicopter) and tie up at the jetty, where gunmen open fire. Key valuable: the rifle in a case in the main shack. Cocaine sits in the main shack and in the shed with the dead crocodile outside."
     },
     {
       "id": "go-02",
@@ -28333,7 +28333,7 @@
       "ny": 0.752,
       "region": "Mariana County",
       "area": "Pelican Valley",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Sunrise RV Park",
       "revealedGuide": "Run by Kingfishers. The safe code is 6769."
     },
@@ -28347,9 +28347,9 @@
       "ny": 0.733,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Manatee Motel",
-      "revealedGuide": "Run by Kingfishers."
+      "revealedGuide": "Run by Kingfishers. Roadside in Grassrivers near Sunrise RV Park; expect a fight in the car park. A loose tiger is in a back room. Crack the small safe for cash and grab the sniper rifle from the room next to it."
     },
     {
       "id": "go-04",
@@ -28361,7 +28361,7 @@
       "ny": 0.366,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Kingpin Bowling",
       "revealedGuide": "Run by Kolts & Associates. The safe code is 0300."
     },
@@ -28375,7 +28375,7 @@
       "ny": 0.349,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "June Warehouse",
       "revealedGuide": "Run by Kolts & Associates."
     },
@@ -28389,7 +28389,7 @@
       "ny": 0.329,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "La Cascara Motel",
       "revealedGuide": "Run by Kolts & Associates. The safe code is 6969."
     },
@@ -28403,7 +28403,7 @@
       "ny": 0.31,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Brooks Boatworks",
       "revealedGuide": "Run by Kolts & Associates. The safe code is 6823."
     },
@@ -28417,7 +28417,7 @@
       "ny": 0.3116,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Stash House",
       "revealedGuide": "Run by Kolts & Associates."
     },
@@ -28431,7 +28431,7 @@
       "ny": 0.698,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "M7 Compound",
       "revealedGuide": "Run by M7. Also known as the Nova Auto junkyard. The safe in the garage office opens with 7777, the number on the plate of the lowrider parked in that garage."
     },
@@ -28445,7 +28445,7 @@
       "ny": 0.1719,
       "region": "Lummox County",
       "area": "East Lummox County",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Weed Grow",
       "revealedGuide": "Run by M7."
     },
@@ -28459,7 +28459,7 @@
       "ny": 0.684,
       "region": "Mariana County",
       "area": "Bobcat Key",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Palmer Fishing Warehouse",
       "revealedGuide": "Run by La Polilla Negra, on the southern tip of Bobcat Key west of Watson Bay. Get in through the gap in the west fence and head for the main building in the middle. The computer on the ground floor gives the safe code, 1886. Upstairs are the safe, the La Polilla Negra KZ-59 rifle on the north side and a Crowex Octane 'Elite' watch for Lucia on the table. Cash is usually around $4,400 to $6,400.",
       "guideLinks": {
@@ -28472,7 +28472,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 4",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Watson Bay Safehouse",
       "revealedGuide": "Run by La Polilla Negra.",
       "nx": 0.4411,
@@ -28490,7 +28490,7 @@
       "ny": 0.341,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Farm Fix Meth Lab",
       "revealedGuide": "Run by Final Chapter. The safe code is 2121."
     },
@@ -28504,7 +28504,7 @@
       "ny": 0.3318,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Biker Hideout",
       "revealedGuide": "Run by Final Chapter. The safe code is 1982."
     },
@@ -28518,7 +28518,7 @@
       "ny": 0.329,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Irons Building Supply",
       "revealedGuide": "Run by Final Chapter."
     },
@@ -28528,7 +28528,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 5",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Hog Stars Garage",
       "revealedGuide": "Run by Final Chapter.",
       "nx": 0.5315,
@@ -28546,9 +28546,9 @@
       "ny": 0.431,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Sound4Sound Studio",
-      "revealedGuide": "Run by San4San."
+      "revealedGuide": "Run by San4San. On NE 5th Ave in Stockyard. Go in quietly with a suppressed gun via the front gate or the back alley gate. The safe is in the recording booth and the key pistol is in the storage room. The car outside is worth stealing."
     },
     {
       "id": "go-18",
@@ -28560,9 +28560,9 @@
       "ny": 0.4421,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "La Perle Trap House",
-      "revealedGuide": "Run by San4San."
+      "revealedGuide": "Run by San4San. Yellow bungalow on NW 10th Ave near the fire station. Slip in from the side or back; guards in the lounge and kitchen and a dog in the yard. The key SMG is on the bed. No safe; there's hidden cash under a floor tile by the stove. Leave in the car out front."
     },
     {
       "id": "go-19",
@@ -28574,7 +28574,7 @@
       "ny": 0.453,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Illegal Sneaker Trade",
       "revealedGuide": "Run by San4San. The safe code is 4124."
     },
@@ -28588,7 +28588,7 @@
       "ny": 0.467,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "JanJak's Garage",
       "revealedGuide": "Run by San4San. The safe code is 4444."
     },
@@ -28602,9 +28602,9 @@
       "ny": 0.4926,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Parlor Apartments",
-      "revealedGuide": "Run by San4San."
+      "revealedGuide": "Run by San4San. Pink building near the gun shop in Rockridge; guards fill the hallway, so a suppressed gun helps. Key shotgun in a case in the kitchen; the living-room safe needs no code; a stash bag is near the computer or on a gang member."
     },
     {
       "id": "go-22",
@@ -28616,7 +28616,7 @@
       "ny": 0.626,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Kamar Devon Community Center",
       "revealedGuide": "Run by PTT Youngin$."
     },
@@ -28630,7 +28630,7 @@
       "ny": 0.6355,
       "region": "Vice-Dale County",
       "area": "Southside",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Southside Trap House",
       "revealedGuide": "Run by PTT Youngin$."
     },
@@ -28644,7 +28644,7 @@
       "ny": 0.5185,
       "region": "Vice-Dale County",
       "area": "Little Cuba",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Saber Shipping Yard",
       "revealedGuide": "Run by The Guardia Brothers. The safe code is 8046."
     },
@@ -28658,7 +28658,7 @@
       "ny": 0.5081,
       "region": "Vice-Dale County",
       "area": "Little Cuba",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Casa Guardia",
       "revealedGuide": "Run by The Guardia Brothers. The safe code is 1965."
     },
@@ -28672,7 +28672,7 @@
       "ny": 0.4986,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Saber Shipping Facility",
       "revealedGuide": "Run by The Guardia Brothers. The safe code is 1122."
     },
@@ -28686,7 +28686,7 @@
       "ny": 0.826,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Exotic Animals Front",
       "revealedGuide": "Run by other criminals, behind the Three Sheets liquor store in Key Lento. Once the goons are dealt with, talk to the caged parrot in the yard: it points you to a hidden cash stash (Easter egg 5).",
       "guideLinks": {
@@ -28703,7 +28703,7 @@
       "ny": 0.594,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Slator Towing Inc",
       "revealedGuide": "Run by other criminals."
     },
@@ -28717,7 +28717,7 @@
       "ny": 0.5095,
       "region": "Vice-Dale County",
       "area": "Waxman Island",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Chatfield Storage & Logistics",
       "revealedGuide": "Run by other criminals."
     },
@@ -28731,7 +28731,7 @@
       "ny": 0.4925,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Leonida Carrier Warehouse",
       "revealedGuide": "Run by other criminals."
     },
@@ -28745,7 +28745,7 @@
       "ny": 0.464,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Cigar Import Front",
       "revealedGuide": "Run by other criminals."
     },
@@ -28759,7 +28759,7 @@
       "ny": 0.386,
       "region": "Kelly County",
       "area": "Emerald Springs",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Gas Station Meth Front",
       "revealedGuide": "Run by other criminals."
     },
@@ -28773,7 +28773,7 @@
       "ny": 0.3633,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Backroom Weed Front",
       "revealedGuide": "Run by other criminals. A weed grow hidden in the back room of a hairdresser's.",
       "revealedImageURL": "https://leonidalog.app/images/gang-ops/go-33.jpg"
@@ -28788,7 +28788,7 @@
       "ny": 0.098,
       "region": "Lummox County",
       "area": "Bonanza",
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Carter Mining Boathouse",
       "revealedGuide": "Run by other criminals. The code is 9360."
     },
@@ -28798,7 +28798,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 9",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Vespucci Mansion",
       "revealedGuide": "Run by other criminals.",
       "nx": 0.6945,
@@ -28812,7 +28812,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 9",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Industrial Weed Grow",
       "revealedGuide": "Run by other criminals.",
       "nx": 0.4029,
@@ -28826,7 +28826,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 9",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Mill Station Radar Base",
       "revealedGuide": "Run by other criminals. Worth a look inside: in the lab, on a tray beside a patient's chair, is an experimental drug. Taking it permanently raises the maximum health of the character who takes it (only that character). Open from chapter 1.",
       "nx": 0.4225,
@@ -28840,7 +28840,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 9",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Walker Farm",
       "revealedGuide": "Run by other criminals.",
       "nx": 0.4341,
@@ -28854,7 +28854,7 @@
       "category": "gang-ops",
       "subgroup": "Gang 9",
       "spoiler": true,
-      "guide": "Clear the operation.",
+      "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Ocean Beach Lab",
       "revealedGuide": "Run by other criminals.",
       "nx": 0.7605,
@@ -41454,7 +41454,7 @@
       "subgroup": "Off-road vehicles",
       "imageURL": "https://leonidalog.app/images/vehicles/67-vapid-dominator-buggy-v2.jpg",
       "spoiler": true,
-      "guide": "Old muscle car rebuilt for the dirt on lifted suspension.",
+      "guide": "Old muscle car rebuilt for the dirt on lifted suspension. Ultimate Edition owners get one from Wyman: a day after an optional chapter 2 side mission he gets in touch, and it waits in a garage in Watson Bay marked with a purple quest marker.",
       "stats": [
         {
           "label": "Era",
@@ -50126,7 +50126,7 @@
       "ny": 0.6943,
       "region": "Vice-Dale County",
       "area": "Hamlet",
-      "guide": "Hamlet: inside a garage, at the pin."
+      "guide": "Hamlet: in a locked garage in south-west Hamlet near Boone Speedway; break the white garage door open with the screwdriver. At the pin."
     },
     {
       "id": "sv-19",
@@ -50172,7 +50172,7 @@
       "ny": 0.2999,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: parked outside a house, at the pin."
+      "guide": "Ambrosia: parked in a driveway outside a house in the north of Ambrosia, at the pin."
     },
     {
       "id": "sv-23",
@@ -50219,7 +50219,7 @@
       "ny": 0.6462,
       "region": "Mariana County",
       "area": "Bobcat Key",
-      "guide": "Bobcat Key: at the airport."
+      "guide": "Bobcat Key: a green army plane on the grass behind the northernmost hangar, north of the airstrip."
     },
     {
       "id": "sv-27",
@@ -50469,7 +50469,7 @@
       "ny": 0.6736,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: outside a shack on the waterfront."
+      "guide": "Watson Bay: an orange off-road bike leaning against a wooden shack on the waterfront."
     },
     {
       "id": "sv-48",
@@ -50529,7 +50529,7 @@
       "ny": 0.4624,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: owned by an alligator trainer, at the pin."
+      "guide": "Buckskin Swamp: owned by an alligator trainer, tied up at a small wooden dock in the middle of the swamp, at the pin."
     },
     {
       "id": "sv-53",
@@ -50588,7 +50588,7 @@
       "ny": 0.1259,
       "region": "Lummox County",
       "area": "MacAlister Gold Mine",
-      "guide": "At Grady's General Store."
+      "guide": "Moreau: parked under the awning of the abandoned Grady's store on Rockledge Rd. It's a white van."
     },
     {
       "id": "sv-58",
@@ -50624,7 +50624,7 @@
       "ny": 0.3405,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: on the ground floor of the Farm Fix meth lab off Chastity Ave, in the north of town."
+      "guide": "Belville: on the ground floor of the Farm Fix meth lab off Chastity Ave, in the north of town. A gold bike and one of the gang compound's key valuables, so expect guards."
     },
     {
       "id": "sv-61",
@@ -50659,7 +50659,7 @@
       "ny": 0.5105,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a mansion, at the pin."
+      "guide": "Starfish Island: a green sports car parked at the side of a mansion, at the pin."
     },
     {
       "id": "sv-64",
@@ -50683,7 +50683,7 @@
       "ny": 0.1882,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A one-off Zombie Bobber in emerald paint, parked in Grayson right next to the Third Eye Youga."
+      "guide": "Grayson: a green motorcycle parked behind a house, right next to the Third Eye Youga."
     },
     {
       "id": "sv-66",
@@ -50707,7 +50707,7 @@
       "ny": 0.331,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: in the open shed behind The Thirsty Wolf biker bar on SR-27, north of town."
+      "guide": "Belville: in the north-west shed of a gang compound behind The Thirsty Wolf biker bar on SR-27, north of town. A purple bike and one of the compound's key valuables, so expect guards."
     },
     {
       "id": "sv-68",
@@ -50754,7 +50754,7 @@
       "ny": 0.3399,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at a home next to a factory."
+      "guide": "Ambrosia: a red car in a small white garage at a home next to a factory."
     },
     {
       "id": "sv-72",
@@ -51054,7 +51054,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage.",
+      "guide": "Port Gellhorn: in a garage on the north-east side of town. It's a purple truck.",
       "nx": 0.388,
       "ny": 0.3031
     },
@@ -51066,7 +51066,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a lock-up.",
+      "guide": "Port Gellhorn: in a garage in the north of town, shared with a green buggy. This one is white with red side stripes.",
       "nx": 0.3504,
       "ny": 0.3063
     },
@@ -51124,7 +51124,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at a mansion.",
+      "guide": "Capri: in a mansion garage. Move the boxes blocking the brown back door, then break it open (break-ins open up in chapter 3).",
       "areas": [
         {
           "nx": 0.3215,
@@ -51216,7 +51216,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: in a garage.",
+      "guide": "Capri: in the north, behind the brown garage door of a villa. If another car is parked there instead, drive it out, then save and reload until this one appears.",
       "nx": 0.2977,
       "ny": 0.497
     },
@@ -51245,7 +51245,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: at an antique store.",
+      "guide": "Capri: parked out front of the antique store in the middle of town. It's a white classic with a bright blue side stripe.",
       "areas": [
         {
           "nx": 0.3215,
@@ -51308,7 +51308,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: at a house left wrecked after a party.",
+      "guide": "Key Lento: in the locked garage of a house left wrecked after a party (its mailbox is a green manatee wearing a traffic cone). The keypad behind the garage takes code 092319.",
       "nx": 0.5764,
       "ny": 0.7946
     },
@@ -51487,7 +51487,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: inside a shipping container.",
+      "guide": "La Perle: inside a yellow shipping container in a car park; cut off the red lock.",
       "nx": 0.6202,
       "ny": 0.4612
     },
@@ -51563,7 +51563,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: parked outside a restaurant.",
+      "guide": "Ocean Beach: on the street outside the Cirque De Cuisine restaurant. If it's not there, save and reload or come back later.",
       "areas": [
         {
           "nx": 0.7572,
@@ -51671,8 +51671,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Vice-Dale County",
-      "area": "Rialto Islands",
-      "guide": "Rialto Islands: at a residence.",
+      "area": "Casanova Island",
+      "guide": "Casanova Island: in a garage in the south of the island. A gold super-SUV, at the pin.",
       "nx": 0.7144,
       "ny": 0.4631
     },
@@ -51683,8 +51683,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Vice-Dale County",
-      "area": "Rialto Islands",
-      "guide": "Rialto Islands: parked outside a mansion.",
+      "area": "Catalan Island",
+      "guide": "Catalan Island: a gold mobility scooter by the front door of a mansion.",
       "areas": [
         {
           "nx": 0.6948,
@@ -51725,7 +51725,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: in a garage.",
+      "guide": "Starfish Island: in the open garage left of a mansion's front entrance. It's purple; save and reload if it's missing.",
       "nx": 0.7117,
       "ny": 0.505
     },
@@ -51766,7 +51766,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a wealthy residence.",
+      "guide": "Starfish Island: in the white, locked garage of a mansion, at the pin.",
       "nx": 0.6999,
       "ny": 0.5044
     },
@@ -51812,7 +51812,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a lock-up.",
+      "guide": "VCIA: in garage Section A on the west side of the lock-up; press the button beside the door to open it.",
       "areas": [
         {
           "nx": 0.5401,
@@ -51880,7 +51880,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: at a viewing platform.",
+      "guide": "Buckskin Swamp: white and yellow, docked by the swamp meditation spot in the north of the swamp.",
       "areas": [
         {
           "nx": 0.4772,
@@ -51977,7 +51977,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: at Emilio's Auto Center.",
+      "guide": "Rockridge: in the garage behind the gas station (Emilio's Auto Center). Go in through the red garage door or through the shop.",
       "areas": [
         {
           "nx": 0.6007,
@@ -52096,7 +52096,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Grassrivers: in the back room of a convenience store.",
+      "guide": "Grassrivers: in a locked garage behind a convenience store; open the white garage door at the back. A motorbike is parked in there too.",
       "areas": [
         {
           "nx": 0.4505,
@@ -52147,7 +52147,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Leaf Links",
-      "guide": "Leaf Links: in the garage of a large property.",
+      "guide": "Leaf Links: in the garage on the west side of a large mansion, with a security guard out front.",
       "areas": [
         {
           "nx": 0.6973,
@@ -52164,7 +52164,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "North Mariana County",
-      "guide": "North Mariana County: in a container.",
+      "guide": "North Mariana County: inside a yellow container at a ruined house. Open it with the lock-cutting tool.",
       "nx": 0.475,
       "ny": 0.6304
     },
@@ -52175,15 +52175,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Vice-Dale County",
-      "area": "Salton",
-      "guide": "Salton: in a warehouse.",
-      "areas": [
-        {
-          "nx": 0.5813,
-          "ny": 0.5423,
-          "r": 0.0291
-        }
-      ]
+      "area": "Balsero",
+      "guide": "Balsero: a green bike behind a red garage door. If it hasn't spawned, save and reload."
     },
     {
       "id": "sv-164",
@@ -52268,7 +52261,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: by a residence.",
+      "guide": "Wild Hog Point: parked outside a house just south of the airstrip.",
       "areas": [
         {
           "nx": 0.2881,
@@ -52285,7 +52278,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Wild Hog Point",
-      "guide": "Wild Hog Point: in a hangar.",
+      "guide": "Wild Hog Point: a silver plane in the hangar at the Wild Hog airstrip.",
       "nx": 0.3093,
       "ny": 0.3535
     },
@@ -52377,7 +52370,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Frogswater",
-      "guide": "Frogswater: at a farm.",
+      "guide": "Frogswater: Kyle's plane, which you get to fly in the first mission of his side questline at a farm here.",
       "areas": [
         {
           "nx": 0.4603,
@@ -52411,7 +52404,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "South Kelly County: at a gas station.",
+      "guide": "South Kelly County: in the garage of a gas station shop; get in through the store.",
       "areas": [
         {
           "nx": 0.3855,
@@ -52445,7 +52438,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "Washington Beach: at a luxury apartment building.",
+      "guide": "Washington Beach: in a car park behind a wall lined with green shrubs, by a luxury apartment building. A black SUV with gold rims; if it's missing, save and reload.",
       "areas": [
         {
           "nx": 0.7464,
@@ -52513,7 +52506,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Big Pine",
-      "guide": "Big Pine: at the gator meat restaurant.",
+      "guide": "Big Pine: parked outside the Gator Shack, the gator meat restaurant. It's a green pickup.",
       "areas": [
         {
           "nx": 0.425,
@@ -52632,7 +52625,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage.",
+      "guide": "Port Gellhorn: in a garage in the north of town, shared with a white truck. This one is a green buggy.",
       "areas": [
         {
           "nx": 0.3444,
@@ -52666,7 +52659,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at Ambrosia Raceway Park.",
+      "guide": "Ambrosia: at Ambrosia Raceway Park. It can also turn up in Port Vice City, inside a yellow shipping container on the ground at the port; open it with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.5264,
@@ -52699,8 +52692,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "guide": "Waning Sands: at a large property.",
+      "area": "Vinewood Beach",
+      "guide": "Vinewood Beach: in a mansion garage in the south of the area. A black-and-gold luxury saloon.",
       "areas": [
         {
           "nx": 0.651,
@@ -52733,8 +52726,8 @@
       "subgroup": "Standout",
       "spoiler": true,
       "region": "Leonard County",
-      "area": "Waning Sands",
-      "guide": "Waning Sands: at a huge property.",
+      "area": "Vinewood Beach",
+      "guide": "Vinewood Beach: parked outside a mansion in the south of the area. A gold sports car.",
       "areas": [
         {
           "nx": 0.651,
@@ -52785,7 +52778,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "Grayson: behind a house.",
+      "guide": "Grayson: parked outside a house. Look for the big white skull with flaming eyes on the back.",
       "areas": [
         {
           "nx": 0.393,
@@ -52819,7 +52812,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: parked outside a bar.",
+      "guide": "Millport: parked outside Jacob's Tavern.",
       "areas": [
         {
           "nx": 0.6091,
@@ -52836,7 +52829,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: in a barn.",
+      "guide": "Has more than one spawn spot: in a barn at Mount Kalaga, or parked outside Boone Speedway in Hamlet. Try another spot if it isn't at the first.",
       "areas": [
         {
           "nx": 0.4906,
@@ -52853,7 +52846,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: at a dock.",
+      "guide": "Buckskin Swamp: a green sea helicopter sitting in the water in the south-west of the swamp.",
       "areas": [
         {
           "nx": 0.4772,
@@ -52967,7 +52960,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: inside a shipping container at a construction site.",
+      "guide": "Port Gellhorn: in a yellow Scoop container at a construction site just east of town. Shift it with the bulldozer, then cut the red lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.3444,
@@ -53052,7 +53045,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: at Ambrosia Raceway.",
+      "guide": "Ambrosia: just south of Ambrosia Raceway. PowerPyx also lists a second spot, a yellow container at Gellhorn International Raceway opened with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53069,7 +53062,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: parked outside a suburban home.",
+      "guide": "Ambrosia: parked in front of a house in the north of Ambrosia.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53086,7 +53079,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: in a garage.",
+      "guide": "Ambrosia: in a garage in the north of town, near the Blood Sugar tattoo parlour.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53103,7 +53096,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: by a trailer.",
+      "guide": "Ambrosia: parked beside a trailer home. It's a black and white truck.",
       "areas": [
         {
           "nx": 0.5264,
@@ -53137,7 +53130,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn International Raceway",
-      "guide": "Gellhorn International Raceway: somewhere at the raceway (no exact spot yet).",
+      "guide": "Gellhorn International Raceway: in a garage in the middle of the raceway. It's pink with white rally stripes.",
       "areas": [
         {
           "nx": 0.3268,
@@ -53154,7 +53147,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: in a boathouse.",
+      "guide": "Waning Sands: inside a big storage building, a gold boat sitting on a trailer.",
       "areas": [
         {
           "nx": 0.651,
@@ -53188,7 +53181,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: somewhere in the area (no exact spot yet).",
+      "guide": "Waning Sands: at a house. It may only show up once Alvan's side jobs are done; if it isn't there, save and reload or come back later.",
       "areas": [
         {
           "nx": 0.651,
@@ -53239,7 +53232,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: in the garage of a suburban home.",
+      "guide": "Belville: in the garage of a suburban home in the south of Belville.",
       "areas": [
         {
           "nx": 0.6111,
@@ -53273,7 +53266,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "Grayson: at a house on the coast.",
+      "guide": "Grayson: beside a house on the coast, next to the outside stairs. It's blue and orange.",
       "areas": [
         {
           "nx": 0.393,
@@ -53341,7 +53334,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Moreau",
-      "guide": "Moreau: at a gas station.",
+      "guide": "Moreau: at the pump of Buck Creek Country Store. It doesn't always spawn and the owner may drive off in it, so save and reload or come back later.",
       "areas": [
         {
           "nx": 0.4917,
@@ -53358,7 +53351,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: in a garage.",
+      "guide": "Moreau: in a garage near Mount Kalaga, in the north of Lummox County.",
       "areas": [
         {
           "nx": 0.4906,
@@ -53426,7 +53419,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: by a hut.",
+      "guide": "Buckskin Swamp: by a hut in the north-east of the swamp.",
       "areas": [
         {
           "nx": 0.4772,
@@ -53443,7 +53436,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: moored at a pier.",
+      "guide": "Buckskin Swamp: moored at a pier in the north of the swamp.",
       "areas": [
         {
           "nx": 0.4772,
@@ -53477,7 +53470,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
-      "guide": "Mount Hailes Country Club: at the country club (no exact spot yet).",
+      "guide": "Mount Hailes Country Club, Waning Sands: a gold golf cart parked at the club.",
       "areas": [
         {
           "nx": 0.6154,
@@ -53511,7 +53504,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Draper Island",
-      "guide": "Draper Island: inside a shipping container.",
+      "guide": "Draper Island: inside a yellow shipping container stacked on top of blue ones, so climb up to it, then cut the lock off.",
       "areas": [
         {
           "nx": 0.2809,
@@ -53545,7 +53538,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Manifest Canyon",
-      "guide": "Manifest Canyon: by a hiking trail.",
+      "guide": "Manifest Canyon: a mobility scooter parked in front of a house.",
       "areas": [
         {
           "nx": 0.3958,
@@ -53562,7 +53555,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "South Kelly County: in a barn.",
+      "guide": "South Kelly County: in a small garage. It's black.",
       "areas": [
         {
           "nx": 0.3855,
@@ -53579,7 +53572,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: in the water outside Swampy Sal's.",
+      "guide": "Buckskin Swamp: in the water outside Swampy Sal's, in the north-east of the swamp.",
       "areas": [
         {
           "nx": 0.4772,
@@ -53596,7 +53589,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "guide": "Buckskin Swamp: at Swampy Sal's.",
+      "guide": "Buckskin Swamp: outside a garage at Swampy Sal's in the east of the swamp, next to yellow forklifts and a blue skip.",
       "areas": [
         {
           "nx": 0.4772,
@@ -53710,7 +53703,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "North Leonard County",
-      "guide": "North Leonard County: reward from a side questline, kept in the fenced bunker compound on the west side.",
+      "guide": "North Leonard County: reward from a side questline, kept inside the bunker in the fenced compound on the west side. A gold luxury off-roader.",
       "areas": [
         {
           "nx": 0.5637,
@@ -54119,6 +54112,15 @@
       }
     },
     {
+      "id": "sv-282",
+      "title": "Maibatsu Highwayman Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "guide": "Comes from a chapter 2 side mission, where it's handed to you to ride. Park it in your garage afterwards (and register it) to keep it.",
+      "revealedGuide": "Billy's second side mission in chapter 2 gives you this dirt bike for the armored truck job. Store it in a garage when it's over to keep it."
+    },
+    {
       "id": "sv-nagasaki-tormentor-street-blazer",
       "imageURL": "https://leonidalog.app/images/vehicles/sv-nagasaki-tormentor-street-blazer.jpg",
       "title": "Nagasaki Tormentor Street Blazer",
@@ -54508,7 +54510,7 @@
       "area": "Gellhorn",
       "subgroup": "Wyman's classic cars",
       "spoiler": true,
-      "guide": "For Wyman's Classic Car Collection: the third car he rebuilds. Scan all four wrecked parts of this car with WAiNK: in the garage of a grey farmhouse on the east edge of Gellhorn, north of the state prison; sunk in the pond just east of the Thrillbilly Mud Club dirt track; behind a grey garage door on a green building in the alley beside the Xero station in Ambrosia; and in the water under the broken bridge in north Moreau, north of Buck Creek Country Store (you can scan it from the bridge). Wyman then charges $1,500 through BuckMe for the rebuild. Register it at a Pay 'n' Spray or park it in your garage to keep it.",
+      "guide": "For Wyman's Classic Car Collection: the third car he rebuilds. Scan all four wrecked parts of this car with WAiNK: in the garage of a grey farmhouse on the east edge of Gellhorn, north of the state prison; sunk in the pond just east of the Thrillbilly Mud Club dirt track; behind a grey garage door on a green building in the alley beside the Xero station in Ambrosia; and in the water under the broken bridge in north Moreau, north of Buck Creek Country Store (you can scan it from the bridge). Wyman then charges $1,500 through BuckMe for the rebuild. Register it at a Pay 'n' Spray or park it in your garage to keep it. Once rebuilt it's yours, and it shows in the standout vehicles log as the Endurance Mamba GT.",
       "areas": [
         {
           "nx": 0.4209,
@@ -54600,7 +54602,7 @@
       "area": "Wild Hog Point",
       "subgroup": "Wyman's classic cars",
       "spoiler": true,
-      "guide": "For Wyman's Classic Car Collection: the fourth car he rebuilds. Ultimate Edition only. Scan all five parts with WAiNK: in a locked Scoop shipping container near the beach at Wild Hog Point (you need the lock-cutting tool from chapter 3); in the locked garage of a white house in the north-west of Capri, the one with two bins outside, opposite the construction site; behind Donnies Auto Repair in Watson Bay, down the gravel track beside it; behind the wooden gate of a house on the north of Casanova Island in the Rialto Islands, next to an empty plot; and inside Willie's Service Center on SW 7th Ave in Salton, just north of the 7th Avenue Garage (breaking in sets off the alarm). Wyman then charges $1,500 for the rebuild.",
+      "guide": "For Wyman's Classic Car Collection: the fourth car he rebuilds. Ultimate Edition only. Scan all five parts with WAiNK: in a locked Scoop shipping container near the beach at Wild Hog Point (you need the lock-cutting tool from chapter 3); in the locked garage of a white house in the north-west of Capri, the one with two bins outside, opposite the construction site; behind Donnies Auto Repair in Watson Bay, down the gravel track beside it; behind the wooden gate of a house on the north of Casanova Island in the Rialto Islands, next to an empty plot; and inside Willie's Service Center on SW 7th Ave in Salton, just north of the 7th Avenue Garage (breaking in sets off the alarm). Wyman then charges $1,500 for the rebuild. Once rebuilt it's yours, and it shows in the standout vehicles log as the Revival Kit Car.",
       "areas": [
         {
           "nx": 0.2826,
@@ -55872,7 +55874,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Burst-fire SMG for precise shooting.",
+      "guide": "Burst-fire SMG for precise shooting. Sold at Ammu-Nation for about $1,350.",
       "stats": [
         {
           "label": "Mag size",
@@ -56130,7 +56132,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Refined British hunting shotgun.",
+      "guide": "Refined British hunting shotgun. Sold at Ammu-Nation for about $1,425.",
       "stats": [
         {
           "label": "Mag size",
@@ -56233,7 +56235,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Short, light semi-auto shotgun.",
+      "guide": "Short, light semi-auto shotgun. Sold at Ammu-Nation for about $2,700.",
       "stats": [
         {
           "label": "Mag size",
@@ -56386,7 +56388,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Classic side-by-side hunting shotgun.",
+      "guide": "Classic side-by-side hunting shotgun. Sold at Ammu-Nation for about $1,150.",
       "stats": [
         {
           "label": "Mag size",
@@ -56488,7 +56490,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Shotgun that fires explosive shells.",
+      "guide": "Shotgun that fires explosive shells. Fires explosive shells. Sold at Ammu-Nation for about $1,625.",
       "stats": [
         {
           "label": "Brand",
@@ -57224,7 +57226,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Military sniper rifle.",
+      "guide": "Military sniper rifle. Only sold at the bigger gun shops (Big Shots in Hamlet, Woodhatch in Capri, Prestige Firearms in Ocean Beach and the like), about $2,950.",
       "stats": [
         {
           "label": "Mag size",
@@ -57559,7 +57561,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Single-shot military grenade launcher.",
+      "guide": "Single-shot military grenade launcher. Only sold at the bigger gun shops (Big Shots in Hamlet, Woodhatch in Capri, Prestige Firearms in Ocean Beach and the like), about $12,000.",
       "stats": [
         {
           "label": "Mag size",
@@ -64727,6 +64729,24 @@
       "revealedGuide": "Go to the small mangrove island with the Desert Island Piano, in the far west of the Shoeless Keys, west of Key Lento. Walk a short way into the trees behind the piano to find a signpost pointing to Carcer City, the setting of Manhunt. Nothing to collect.",
       "guideLinks": {
         "Desert Island Piano": "wc-desert-island-piano"
+      }
+    },
+    {
+      "id": "ee-96",
+      "title": "Easter egg 96",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "area": "Bonanza",
+      "guide": "A nod to a famous outlaw couple, spread over a shed and an old cabin on the far north-west coast. Three hidden items are part of it.",
+      "revealedTitle": "The Bonnie and Clyde hideout",
+      "revealedGuide": "In Bonanza off Rockledge Rd, slip into the old shed by its side door: inside are Martha's Vamos and a scrapbook, and the car's trunk holds Lyle's H&L .38 (open it before you sell or register the car). Then head east to the derelict Outlaw's Cabin, go in through the open cellar hatch, climb the ladder and use the fireplace: Martha's 1922 falls down the chimney. The Brianna Blue - Pink card is in the same room.",
+      "guideLinks": {
+        "Martha's Vamos": "sv-43",
+        "Lyle's H&L .38": "wp-lyles-h-l-38",
+        "Martha's 1922": "wp-marthas-1922",
+        "Brianna Blue - Pink": "cd-14-02",
+        "Outlaw's Cabin": "wl-outlaw-s-cabin"
       }
     },
     {
