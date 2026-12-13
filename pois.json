@@ -1,5 +1,5 @@
 {
-  "version": 211,
+  "version": 212,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -49935,7 +49935,7 @@
       "ny": 0.5258,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: parked at a house, at the pin."
+      "guide": "Capri: a Halloween-themed car outside the decorated black house, at the pin."
     },
     {
       "id": "sv-03",
@@ -50043,7 +50043,7 @@
       "ny": 0.3431,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in the home garage of a newlywed couple, covered in vandalism."
+      "guide": "Port Gellhorn: at a newlywed couple's house. Visit three times a few in-game days apart; it then turns into a vandalised black pickup with 'Scum' sprayed on the side, in their home garage."
     },
     {
       "id": "sv-12",
@@ -50144,7 +50144,7 @@
       "title": "Maibatsu Speedy Boomazoom",
       "category": "standout-vehicles",
       "subgroup": "Standout",
-      "guide": "Little Cuba: parked inside the garage at the pin.",
+      "guide": "Little Cuba: inside a locked garage, at the pin.",
       "spoiler": true,
       "nx": 0.6151,
       "ny": 0.5295,
@@ -50231,7 +50231,7 @@
       "ny": 0.8352,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: parked outside the Christmas House where Sunset Dr meets Laguna Dr, west of the Fleeca bank."
+      "guide": "Key Lento: a Christmas-decorated boat outside the Christmas House (Santa, snowmen and reindeer) where Sunset Dr meets Laguna Dr, west of the Fleeca bank. Save and reload if it's missing."
     },
     {
       "id": "sv-28",
@@ -50291,7 +50291,7 @@
       "ny": 0.1769,
       "region": "Lummox County",
       "area": "East Lummox County",
-      "guide": "Parked by the roadside, at the pin."
+      "guide": "East Lummox County: a blue pickup by the roadside next to a 'Diner' sign, with a fish hanging off a rod in the back. Save and reload if it's missing."
     },
     {
       "id": "sv-33",
@@ -50541,7 +50541,7 @@
       "ny": 0.216,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: parked outside a home, at the pin."
+      "guide": "Millport: a van parked in front of a green house, at the pin."
     },
     {
       "id": "sv-54",
@@ -51025,7 +51025,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: parked outside a house.",
+      "guide": "Port Gellhorn: a black pickup parked in front of a house.",
       "areas": [
         {
           "nx": 0.3444,
@@ -51078,7 +51078,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: outside a bargain store.",
+      "guide": "Port Gellhorn: a golf cart with balloons outside Sarena's Bargain Store by the western main road. Save and reload if it's missing.",
       "nx": 0.3423,
       "ny": 0.3476
     },
@@ -51395,7 +51395,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at the RV park.",
+      "guide": "Watson Bay: an RV with a pink flamingo on the roof, at the RV park.",
       "areas": [
         {
           "nx": 0.4317,
@@ -51470,7 +51470,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: at an apartment building.",
+      "guide": "La Perle: a brown car with a black pattern, in the car park outside Tyrone's apartment building.",
       "areas": [
         {
           "nx": 0.6257,
@@ -51713,7 +51713,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Starfish Island",
-      "guide": "Starfish Island: at a luxury residence.",
+      "guide": "Starfish Island: a leopard-print supercar at the entrance of a mansion in the north-east corner of the island.",
       "nx": 0.7146,
       "ny": 0.4955
     },
@@ -51960,7 +51960,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: inside a shipping container.",
+      "guide": "Rockridge: a red ATV inside a yellow shipping container. Cut the red lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.6007,
@@ -52489,7 +52489,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Belpoint",
-      "guide": "Belpoint: at the ranger station.",
+      "guide": "Belpoint: a red pickup full of flamingos on the south beach of the island, near the ranger station. Scan it with WAiNK.",
       "areas": [
         {
           "nx": 0.2493,
@@ -52943,7 +52943,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: inside a shipping container.",
+      "guide": "Port Gellhorn: inside a yellow shipping container. Cut the red lock with the lock-cutting tool.",
       "areas": [
         {
           "nx": 0.3444,
@@ -52977,7 +52977,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: behind a thrift store.",
+      "guide": "Port Gellhorn: a blue and red mobility scooter behind the Dirt Merchants shop in the south of town. Save and reload if it's missing.",
       "areas": [
         {
           "nx": 0.3444,
@@ -53198,7 +53198,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: on the Cellerica campus.",
+      "guide": "Belville: from chapter 3 it comes with one of Andy's Cellerica side jobs, handed over right after the initiation ritual.",
       "areas": [
         {
           "nx": 0.6111,
@@ -53300,7 +53300,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Moreau",
-      "guide": "Moreau: on a mountain road.",
+      "guide": "Moreau: a long green camper bus at the side of a mountain road. It turns up more reliably by day; save and reload if it's missing.",
       "areas": [
         {
           "nx": 0.4917,
@@ -53453,7 +53453,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
-      "guide": "Mount Hailes Country Club: in the country club garage.",
+      "guide": "Mount Hailes Country Club: a golf cart with balloons in the club's garage. Rubble blocks the door, so ram it with another vehicle to clear it.",
       "areas": [
         {
           "nx": 0.6154,
@@ -53487,7 +53487,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
-      "guide": "Mount Hailes Country Club: at the country club (no exact spot yet).",
+      "guide": "Mount Hailes Country Club: a golf cart parked on the grass at the club.",
       "areas": [
         {
           "nx": 0.6154,
@@ -54121,6 +54121,27 @@
       "spoiler": true,
       "guide": "Comes from a chapter 2 side mission, where it's handed to you to ride. Park it in your garage afterwards (and register it) to keep it.",
       "revealedGuide": "Billy's second side mission in chapter 2 gives you this dirt bike for the armored truck job. Store it in a garage when it's over to keep it."
+    },
+    {
+      "id": "sv-283",
+      "title": "Maibatsu Audacity Sanchez",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "guide": "A reward from a side questline: you get it during the stunt part of the strand. Park it in your garage to keep it.",
+      "revealedGuide": "Papa Audacity's fourth job, the AudaCity stunts, hands you this dirt bike.",
+      "guideLinks": {
+        "AudaCity stunts": "category:audacity-stunts"
+      }
+    },
+    {
+      "id": "sv-284",
+      "title": "Vapid Audacity Sandking",
+      "category": "standout-vehicles",
+      "subgroup": "Standout",
+      "spoiler": true,
+      "guide": "A reward from a side questline. Park it in your garage to keep it.",
+      "revealedGuide": "Papa Audacity's third job gives you this truck."
     },
     {
       "id": "sv-nagasaki-tormentor-street-blazer",
