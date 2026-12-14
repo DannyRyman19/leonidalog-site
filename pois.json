@@ -1,5 +1,5 @@
 {
-  "version": 213,
+  "version": 214,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -9429,10 +9429,10 @@
       "category": "cards",
       "subgroup": "Delights Dancers",
       "spoiler": true,
-      "nx": 0.578,
-      "ny": 0.6298,
+      "nx": 0.6352,
+      "ny": 0.5357,
       "region": "Vice-Dale County",
-      "area": "Southside",
+      "area": "Downtown",
       "guide": "One of the 18 cards in the Delights Dancers set. At the very top of the Driscoll Tower: on the railed platform looking out over Downtown, inside the open orange box on the post.",
       "artImageURL": "https://leonidalog.app/images/cards/art/cd-13-18.jpg",
       "slot": 1
