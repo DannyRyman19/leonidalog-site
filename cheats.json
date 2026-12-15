@@ -1,14 +1,15 @@
 {
-  "version": 3,
+  "version": 5,
   "cheats": [
     {
       "id": "cash-250k",
       "group": "player",
+      "tab": "player",
       "name": {
         "en": "$250,000"
       },
       "detail": {
-        "en": "Adds $250,000 to your cash."
+        "en": "Instantly gives you $250,000."
       },
       "note": {
         "en": "Finish the story."
@@ -25,13 +26,40 @@
       ]
     },
     {
+      "id": "drunk",
+      "group": "player",
+      "tab": "player",
+      "name": {
+        "en": "Drunk"
+      },
+      "detail": {
+        "en": "Instantly makes you and your partner drunk."
+      },
+      "note": {
+        "en": "Spend $2,500 on alcohol."
+      },
+      "pad": [
+        "UP",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "RIGHT"
+      ]
+    },
+    {
       "id": "raise-heat",
       "group": "player",
+      "tab": "player",
       "name": {
         "en": "Raise Heat Level"
       },
       "detail": {
-        "en": "Raises the heat level across the map."
+        "en": "Raises your level of heat across the map."
       },
       "note": {
         "en": "Lose a 3-star wanted level 25 times."
@@ -49,11 +77,12 @@
     {
       "id": "raise-wanted",
       "group": "player",
+      "tab": "player",
       "name": {
         "en": "Raise Wanted Level"
       },
       "detail": {
-        "en": "Raises your wanted level."
+        "en": "Raises your wanted level across the map."
       },
       "note": {
         "en": "Lose a 3-star wanted level 50 times."
@@ -71,6 +100,7 @@
     {
       "id": "unlimited-focus",
       "group": "player",
+      "tab": "player",
       "name": {
         "en": "Unlimited Focus"
       },
@@ -94,8 +124,59 @@
       ]
     },
     {
+      "id": "no-fall-damage",
+      "group": "player",
+      "tab": "player",
+      "name": {
+        "en": "No Fall Damage"
+      },
+      "detail": {
+        "en": "You are immune to fall damage."
+      },
+      "note": {
+        "en": "Survive a freefall from 40 feet 20 times."
+      },
+      "pad": [
+        "DOWN",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "UP",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "parachute",
+      "group": "player",
+      "tab": "player",
+      "name": {
+        "en": "Parachute"
+      },
+      "detail": {
+        "en": "Adds a parachute to your loadout."
+      },
+      "note": {
+        "en": "Complete 50 skydives or base jumps from 300 feet or higher."
+      },
+      "pad": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
       "id": "body-armor",
       "group": "player",
+      "tab": "player",
       "name": {
         "en": "Body Armor"
       },
@@ -119,38 +200,69 @@
       ]
     },
     {
-      "id": "drunk",
+      "id": "repair-vehicle",
       "group": "player",
+      "tab": "player",
       "name": {
-        "en": "Drunk"
+        "en": "Repair Vehicle"
       },
       "detail": {
-        "en": "Makes your character drunk."
+        "en": "Fully repairs your current vehicle."
       },
       "note": {
-        "en": "Spend $2,500 on alcohol."
+        "en": "Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway."
       },
       "pad": [
-        "UP",
-        "LEFT",
         "RIGHT",
-        "UP",
-        "UP",
-        "LEFT",
+        "DOWN",
+        "DOWN",
         "RIGHT",
-        "UP",
-        "LEFT",
-        "RIGHT"
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "unlimited-nitrous",
+      "group": "player",
+      "tab": "player",
+      "name": {
+        "en": "Unlimited Nitrous"
+      },
+      "detail": {
+        "en": "Nitrous and fuel never runs out on vehicles."
+      },
+      "note": {
+        "en": "Complete 50 stunt jumps."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "category",
+          "category": "stunt-jumps"
+        },
+        "atLeast": 50
+      },
+      "pad": [
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "LEFT"
       ]
     },
     {
       "id": "max-ammo",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "Max Ammo"
       },
       "detail": {
-        "en": "Fills every weapon's ammo."
+        "en": "Fills all ammo to maximum."
       },
       "note": {
         "en": "Win 25 medals, bronze or better, at shooting ranges."
@@ -171,6 +283,7 @@
     {
       "id": "infinite-ammo",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "Infinite Ammo"
       },
@@ -196,11 +309,12 @@
     {
       "id": "no-reload",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "No Reload"
       },
       "detail": {
-        "en": "Ammo never runs out and you never reload."
+        "en": "Ammo never runs out with no need to reload."
       },
       "note": {
         "en": "Win 25 gold medals at shooting ranges."
@@ -216,16 +330,151 @@
         "DOWN",
         "DOWN",
         "UP"
+      ],
+      "unlockedBy": {
+        "link": {
+          "type": "category",
+          "category": "shooting-ranges"
+        },
+        "atLeast": 25
+      }
+    },
+    {
+      "id": "all-explosive-weapons",
+      "group": "weapons",
+      "tab": "combat",
+      "name": {
+        "en": "All Explosive Weapons"
+      },
+      "detail": {
+        "en": "Adds all explosive weapons to your loadout with full ammo."
+      },
+      "note": {
+        "en": "Throw 100 grenades."
+      },
+      "pad": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "incendiary-ammo",
+      "group": "weapons",
+      "tab": "combat",
+      "name": {
+        "en": "Incendiary Ammo"
+      },
+      "detail": {
+        "en": "All ammo is incendiary."
+      },
+      "note": {
+        "en": "Burn 100 enemies with fire damage."
+      },
+      "pad": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "exploding-bottles",
+      "group": "weapons",
+      "tab": "combat",
+      "name": {
+        "en": "Exploding Bottles"
+      },
+      "detail": {
+        "en": "All bottles explode when damaged."
+      },
+      "note": {
+        "en": "Throw 100 molotovs."
+      },
+      "pad": [
+        "DOWN",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "explosive-shotgun",
+      "group": "weapons",
+      "tab": "combat",
+      "name": {
+        "en": "Explosive Shotgun"
+      },
+      "detail": {
+        "en": "Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells."
+      },
+      "note": {
+        "en": "Hit 100 enemies with explosive damage."
+      },
+      "pad": [
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "hauners-h-at",
+      "group": "weapons",
+      "tab": "combat",
+      "name": {
+        "en": "Hauners H-AT"
+      },
+      "detail": {
+        "en": "Adds a Hauners H-AT to your loadout."
+      },
+      "note": {
+        "en": "Blow up 100 vehicles."
+      },
+      "pad": [
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "UP",
+        "UP"
       ]
     },
     {
       "id": "attack-force",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "Attack Force"
       },
       "detail": {
-        "en": "Bullets and melee hits launch whatever they hit."
+        "en": "Bullets and melee attacks launch targets on impact."
       },
       "note": {
         "en": "Finish the story."
@@ -245,6 +494,7 @@
     {
       "id": "exploding-balls",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "Exploding Balls"
       },
@@ -269,11 +519,12 @@
     {
       "id": "vehicle-force",
       "group": "weapons",
+      "tab": "combat",
       "name": {
         "en": "Vehicle Force"
       },
       "detail": {
-        "en": "Anything your vehicle hits is launched."
+        "en": "Vehicle collisions launch targets."
       },
       "note": {
         "en": "Kill 25 enemies with a vehicle."
@@ -291,13 +542,148 @@
       ]
     },
     {
+      "id": "spawn-interstate-ambulance",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Interstate Ambulance"
+      },
+      "detail": {
+        "en": "Spawns an Interstate Ambulance."
+      },
+      "note": {
+        "en": "Discover the Interstate Ambulance in the Progress menu."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "allCollected",
+          "ids": [
+            "vh-interstate-ambulance"
+          ]
+        }
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "spawn-airboat-09",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Airboat 09"
+      },
+      "detail": {
+        "en": "Spawns an Airboat 09."
+      },
+      "note": {
+        "en": "Complete 5 survival challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Survival"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "spawn-bravado-banshee",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Bravado Banshee"
+      },
+      "detail": {
+        "en": "Spawns a Bravado Banshee."
+      },
+      "note": {
+        "en": "Complete all combat challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Combat"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "spawn-tuff-bmx",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Tuff BMX"
+      },
+      "detail": {
+        "en": "Spawns a Tuff BMX."
+      },
+      "note": {
+        "en": "Complete 5 fitness challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Fitness"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
       "id": "spawn-boomazoom",
       "group": "vehicles",
+      "tab": "spawn-vehicle",
       "name": {
         "en": "Maibatsu Boomazoom"
       },
       "detail": {
-        "en": "Spawns a Maibatsu Boomazoom."
+        "en": "Spawns a Maibatsu Boomazoom at your current location."
       },
       "note": {
         "en": "Complete 5 shopping challenges."
@@ -311,16 +697,153 @@
         "LEFT",
         "UP",
         "LEFT"
+      ],
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Shopping"
+          ]
+        },
+        "atLeast": 5
+      }
+    },
+    {
+      "id": "spawn-nagasaki-carbon-rs",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Nagasaki Carbon RS"
+      },
+      "detail": {
+        "en": "Spawns a Nagasaki Carbon RS."
+      },
+      "note": {
+        "en": "Complete all exploration challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Exploration"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-65-vapid-dominator",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "'65 Vapid Dominator"
+      },
+      "detail": {
+        "en": "Spawns a '65 Vapid Dominator."
+      },
+      "note": {
+        "en": "Complete all fitness challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Fitness"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "spawn-progen-emerus",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Progen Emerus"
+      },
+      "detail": {
+        "en": "Spawns a Progen Emerus."
+      },
+      "note": {
+        "en": "Complete all vehicle challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Vehicle"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "spawn-inflatable-flamingo",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Inflatable Flamingo"
+      },
+      "detail": {
+        "en": "Spawns an Inflatable Flamingo."
+      },
+      "note": {
+        "en": "Destroy 50 cocaine flamingos."
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "DOWN"
       ]
     },
     {
       "id": "spawn-mtl-pumper",
       "group": "vehicles",
+      "tab": "spawn-vehicle",
       "name": {
         "en": "MTL Pumper"
       },
       "detail": {
-        "en": "Spawns an MTL Pumper."
+        "en": "Spawns an MTL Pumper at your current location."
       },
       "pad": [
         "LEFT",
@@ -334,13 +857,79 @@
       ]
     },
     {
+      "id": "spawn-vapid-stanier-g2-taxi",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Vapid Stanier G2 Taxi"
+      },
+      "detail": {
+        "en": "Spawns a Vapid Stanier G2 Taxi."
+      },
+      "note": {
+        "en": "Complete 5 sports challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Sports"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "RIGHT",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "spawn-hauners-p-996-lazer",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Hauners P-996 LAZER"
+      },
+      "detail": {
+        "en": "Spawns a Hauners P-996 LAZER."
+      },
+      "note": {
+        "en": "Complete all challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "category",
+          "category": "game-challenges"
+        },
+        "atLeast": 80
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "UP",
+        "DOWN"
+      ]
+    },
+    {
       "id": "spawn-hvy-bulldozer",
       "group": "vehicles",
+      "tab": "spawn-vehicle",
       "name": {
         "en": "HVY Bulldozer"
       },
       "detail": {
-        "en": "Spawns an HVY Bulldozer."
+        "en": "Spawns an HVY Bulldozer at your current location."
       },
       "note": {
         "en": "Discover the HVY Bulldozer in the Progress menu."
@@ -354,19 +943,360 @@
         "RIGHT",
         "RIGHT",
         "DOWN"
+      ],
+      "unlockedBy": {
+        "link": {
+          "type": "allCollected",
+          "ids": [
+            "vh-hvy-bulldozer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "spawn-lapwing-mallard",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Lapwing Mallard"
+      },
+      "detail": {
+        "en": "Spawns a Lapwing Mallard."
+      },
+      "note": {
+        "en": "Complete 5 vehicle challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Vehicle"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-brimstone-golfer",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Brimstone Golfer"
+      },
+      "detail": {
+        "en": "Spawns a Brimstone Golfer."
+      },
+      "note": {
+        "en": "Complete all sports challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Sports"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "spawn-hauners-rhino-tank",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Hauners Rhino Tank"
+      },
+      "detail": {
+        "en": "Spawns a Hauners Rhino Tank."
+      },
+      "note": {
+        "en": "Complete all survival challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Survival"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "LEFT",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-maibatsu-sanchez",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Maibatsu Sanchez"
+      },
+      "detail": {
+        "en": "Spawns a Maibatsu Sanchez."
+      },
+      "note": {
+        "en": "Complete 5 criminal challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Criminal"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-nagasaki-sea-sparrow",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Nagasaki Sea Sparrow"
+      },
+      "detail": {
+        "en": "Spawns a Nagasaki Sea Sparrow."
+      },
+      "note": {
+        "en": "Complete 5 exploration challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Exploration"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "UP",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "spawn-speeder-700-gt",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Speeder 700 GT"
+      },
+      "detail": {
+        "en": "Spawns a Speeder 700 GT."
+      },
+      "note": {
+        "en": "Complete 5 combat challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Combat"
+          ]
+        },
+        "atLeast": 5
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "DOWN",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-truffade-thrax",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Truffade Thrax"
+      },
+      "detail": {
+        "en": "Spawns a Truffade Thrax."
+      },
+      "note": {
+        "en": "Complete all shopping challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Shopping"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "RIGHT",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "spawn-western-zombie-bobber",
+      "group": "vehicles",
+      "tab": "spawn-vehicle",
+      "name": {
+        "en": "Western Zombie Bobber"
+      },
+      "detail": {
+        "en": "Spawns a Western Zombie Bobber."
+      },
+      "note": {
+        "en": "Complete all criminal challenges."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "game-challenges",
+          "subgroups": [
+            "Criminal"
+          ]
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "LEFT",
+        "UP",
+        "RIGHT",
+        "DOWN",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "move-time-forward",
+      "group": "world",
+      "tab": "environment",
+      "name": {
+        "en": "Move Time Forward"
+      },
+      "detail": {
+        "en": "Moves the time of day forward."
+      },
+      "note": {
+        "en": "Find 10 collectible watches."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "category",
+          "category": "watches"
+        },
+        "atLeast": 10
+      },
+      "pad": [
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "pause-time-of-day",
+      "group": "world",
+      "tab": "environment",
+      "name": {
+        "en": "Pause Time of Day"
+      },
+      "detail": {
+        "en": "Pauses the current time of day."
+      },
+      "note": {
+        "en": "Find 20 collectible watches."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "category",
+          "category": "watches"
+        },
+        "atLeast": 20
+      },
+      "pad": [
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "DOWN",
+        "RIGHT",
+        "UP",
+        "LEFT"
       ]
     },
     {
       "id": "cycle-weather",
       "group": "world",
+      "tab": "environment",
       "name": {
         "en": "Cycle Weather"
       },
       "detail": {
-        "en": "Changes the weather."
+        "en": "Adjusts the weather conditions."
       },
       "note": {
-        "en": "Finish the story."
+        "en": "Reveal the entire map."
       },
       "pad": [
         "DOWN",
@@ -379,13 +1309,152 @@
       ]
     },
     {
+      "id": "filter-golden-hour",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Golden Hour"
+      },
+      "detail": {
+        "en": "Applies a golden filter with a widescreen aspect ratio."
+      },
+      "note": {
+        "en": "Spend 4 hours holding hands."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "UP"
+      ]
+    },
+    {
+      "id": "filter-powdered-sugar",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Powdered Sugar"
+      },
+      "detail": {
+        "en": "Turns the world white with sparkling highlights."
+      },
+      "note": {
+        "en": "Scan all space debris with WAiNK."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "RIGHT"
+      ]
+    },
+    {
+      "id": "filter-pinhole",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Pinhole"
+      },
+      "detail": {
+        "en": "Applies a pinhole camera filter."
+      },
+      "note": {
+        "en": "Clear 25 gang operations with your partner."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "filter-neon-jungle",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Neon Jungle"
+      },
+      "detail": {
+        "en": "Applies neon highlights to the world."
+      },
+      "note": {
+        "en": "Discover all 16 Girlypop Vehicles."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "UP",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "filter-yesteryear",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Yesteryear"
+      },
+      "detail": {
+        "en": "Applies a black & white CRT TV filter."
+      },
+      "note": {
+        "en": "Discover the Ridgway."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "allCollected",
+          "ids": [
+            "vh-hauners-ridgway"
+          ]
+        }
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "UP"
+      ]
+    },
+    {
       "id": "filter-cataclysm",
       "group": "world",
+      "tab": "screen-filters",
       "name": {
         "en": "Cataclysm"
       },
       "detail": {
-        "en": "Screen filter: fills the world with murky smoke."
+        "en": "Fills the world with murky smoke."
       },
       "note": {
         "en": "Discover Martha's Vamos in the Progress menu."
@@ -404,13 +1473,89 @@
       ]
     },
     {
+      "id": "filter-videotape",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Videotape"
+      },
+      "detail": {
+        "en": "Applies a videotape-style filter."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "filter-dark-mirror",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Dark Mirror"
+      },
+      "detail": {
+        "en": "Flips the world upside down and turns it black."
+      },
+      "note": {
+        "en": "Make $500,000 selling vehicles."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "RIGHT",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "filter-migraine",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Migraine"
+      },
+      "detail": {
+        "en": "Applies a blurred, distorted filter."
+      },
+      "note": {
+        "en": "Survive 6 minutes with a 6-star wanted level."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "UP"
+      ]
+    },
+    {
       "id": "filter-dollhouse",
       "group": "world",
+      "tab": "screen-filters",
       "name": {
         "en": "Dollhouse"
       },
       "detail": {
-        "en": "Screen filter: vivid colours in a narrow frame."
+        "en": "Applies a vivid filter with a narrow aspect ratio."
       },
       "note": {
         "en": "Spend 8 hours with your partner."
@@ -429,13 +1574,102 @@
       ]
     },
     {
+      "id": "filter-bubblegum",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Bubblegum"
+      },
+      "detail": {
+        "en": "Turns the world purple and yellow with sparkling highlights."
+      },
+      "note": {
+        "en": "Find all 24 collectible cards for the Vice City Flamingos."
+      },
+      "unlockedBy": {
+        "link": {
+          "type": "inSubgroups",
+          "category": "cards",
+          "subgroups": [
+            "Vice City Flamingos"
+          ]
+        },
+        "atLeast": 24
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "DOWN"
+      ]
+    },
+    {
+      "id": "filter-fast-forward",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Fast Forward"
+      },
+      "detail": {
+        "en": "Applies a motion blur and accelerates cloud movements."
+      },
+      "note": {
+        "en": "Complete 50 meditations."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "DOWN",
+        "LEFT"
+      ]
+    },
+    {
+      "id": "filter-fisheye",
+      "group": "world",
+      "tab": "screen-filters",
+      "name": {
+        "en": "Fisheye"
+      },
+      "detail": {
+        "en": "Applies a fisheye filter."
+      },
+      "note": {
+        "en": "Catch 100 fish."
+      },
+      "pad": [
+        "DOWN",
+        "DOWN",
+        "UP",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "LEFT",
+        "LEFT",
+        "LEFT",
+        "UP"
+      ]
+    },
+    {
       "id": "filter-faded-glory",
       "group": "world",
+      "tab": "screen-filters",
       "name": {
         "en": "Faded Glory"
       },
       "detail": {
-        "en": "Screen filter: an old colour TV look."
+        "en": "Applies a color CRT TV filter."
       },
       "note": {
         "en": "Rob 50 stores with your partner."
@@ -454,16 +1688,17 @@
       ]
     },
     {
-      "id": "filter-videotape",
+      "id": "filter-pixel-art",
       "group": "world",
+      "tab": "screen-filters",
       "name": {
-        "en": "Videotape"
+        "en": "Pixel Art"
       },
       "detail": {
-        "en": "Screen filter."
+        "en": "Applies a pixelated filter."
       },
       "note": {
-        "en": "How to unlock it isn't confirmed yet."
+        "en": "Make $250,000 selling collectibles."
       },
       "pad": [
         "DOWN",
@@ -474,21 +1709,22 @@
         "UP",
         "LEFT",
         "LEFT",
-        "RIGHT",
+        "LEFT",
         "DOWN"
       ]
     },
     {
-      "id": "filter-dark-mirror",
+      "id": "filter-hellscape",
       "group": "world",
+      "tab": "screen-filters",
       "name": {
-        "en": "Dark Mirror"
+        "en": "Hellscape"
       },
       "detail": {
-        "en": "Screen filter."
+        "en": "Turns the world red and orange with a heat haze."
       },
       "note": {
-        "en": "How to unlock it isn't confirmed yet."
+        "en": "Steal 100 cop vehicles."
       },
       "pad": [
         "DOWN",
@@ -499,7 +1735,7 @@
         "UP",
         "LEFT",
         "LEFT",
-        "RIGHT",
+        "LEFT",
         "LEFT"
       ]
     }
