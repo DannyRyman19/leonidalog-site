@@ -1,5 +1,5 @@
 {
-  "version": 215,
+  "version": 216,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -15301,7 +15301,7 @@
       "spoiler": true,
       "nx": 0.4625,
       "ny": 0.8989,
-      "guide": "Abismo Key: on the southeast shore.",
+      "guide": "Abismo Key: on the southeast shore. It's in a group of plastic lawn flamingos: the real one is the upright bird with the white beak.",
       "region": "Mariana County",
       "area": "Abismo Key"
     },
@@ -16993,7 +16993,7 @@
       "spoiler": true,
       "nx": 0.6388,
       "ny": 0.4316,
-      "guide": "La Perle: magazine rack at Xero Food Mart.",
+      "guide": "La Perle: magazine rack at Xero Food Mart. Another copy is on the rack at the Ron Stop'n'Snack in Little Cuba.",
       "region": "Vice City",
       "area": "La Perle"
     },
@@ -17005,7 +17005,7 @@
       "spoiler": true,
       "nx": 0.6391,
       "ny": 0.432,
-      "guide": "La Perle: magazine rack at Xero Food Mart.",
+      "guide": "La Perle: magazine rack at Xero Food Mart. Another copy is on the rack at the 24/7 in Hamlet.",
       "region": "Vice City",
       "area": "La Perle"
     },
@@ -20285,7 +20285,7 @@
       "ny": 0.891,
       "region": "Mariana County",
       "area": "Abismo Key",
-      "guide": "A makeup magazine for Lucia in the house on the west side of Abismo Key, next to Key Lento: it's on the floor beside a chair at the back of the house."
+      "guide": "A makeup magazine for Lucia in the lifeguard office by the Abismo Key State Park car park on Cascade Dr (Abismo Key, next to Key Lento). Go in through the staff entrance: it's on the floor beside a folding chair."
     },
     {
       "id": "sm-08",
@@ -21213,7 +21213,7 @@
       "area": "Ocean Beach",
       "nx": 0.746,
       "ny": 0.5416,
-      "guide": "Optional bonus challenge: Land it with your partner."
+      "guide": "Use the small incline between the park and the marina. Optional bonus challenge: Land it with your partner."
     },
     {
       "id": "sj-mile-zero-air-station-south",
@@ -21440,7 +21440,7 @@
       "area": "Balsero",
       "nx": 0.5731,
       "ny": 0.487,
-      "guide": "Optional bonus challenge: Land it in a personal vehicle."
+      "guide": "Under the Apollo Aggregates plant by the freighter dock: hit the dark mound between the red barriers at the fence. Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-gellhorn-roadworks-east",
@@ -21581,7 +21581,7 @@
       "area": "VCIA",
       "nx": 0.5866,
       "ny": 0.5634,
-      "guide": "Optional bonus challenge: Land it in a personal vehicle."
+      "guide": "Drive up to the top deck of the Banner Hotel & Spa garage and launch off the plank at the edge, towards Bayside Dr. Optional bonus challenge: Land it in a personal vehicle."
     },
     {
       "id": "sj-gellhorn-campsite",
@@ -21657,7 +21657,7 @@
       "area": "VCIA",
       "nx": 0.5091,
       "ny": 0.5797,
-      "guide": "Optional bonus challenge: Land it at over 100 mph."
+      "guide": "Use the red-and-white checkered ramp by the runway, near the Go Postal warehouse. Optional bonus challenge: Land it at over 100 mph."
     },
     {
       "id": "sj-west-vice-dale-county-landfill",
@@ -21694,7 +21694,7 @@
       "area": "Kalaga National Park",
       "nx": 0.466,
       "ny": 0.1909,
-      "guide": "Optional bonus challenge: Land a double backflip on a Maibatsu Sanchez."
+      "guide": "In the north of Mount Kalaga National Park: follow the dirt trail to the wooden ramp at its end. Optional bonus challenge: Land a double backflip on a Maibatsu Sanchez."
     },
     {
       "id": "sj-gator-plaza-parking",
@@ -21731,7 +21731,7 @@
       "area": "VCIA Terminals",
       "nx": 0.5742,
       "ny": 0.5734,
-      "guide": "Optional bonus challenge: Land it in a yellow taxi."
+      "guide": "On the upper level of the VCIA Circular, beside the Concourse: hit the dirt rise behind the cones. Optional bonus challenge: Land it in a yellow taxi."
     },
     {
       "id": "sj-lake-leonida-lock-west",
@@ -21857,7 +21857,7 @@
       "area": "North Leonard County",
       "nx": 0.5475,
       "ny": 0.227,
-      "guide": "Optional bonus challenge: Chain both jumps on the National Park Trail."
+      "guide": "Drive up the tree-lined hill path above the farm and launch off the dirt ledge at the top. Optional bonus challenge: Chain both jumps on the National Park Trail."
     },
     {
       "id": "sj-richard-barebone-overpass-north",
@@ -21959,7 +21959,7 @@
       "area": "South West Lummox County",
       "nx": 0.4185,
       "ny": 0.176,
-      "guide": "Optional bonus challenge: Land it over a train."
+      "guide": "Ramp off the small dirt hill by Rockledge Rd where a service road crosses the railway, on the Grayson side, and clear the tracks. Optional bonus challenge: Land it over a train."
     },
     {
       "id": "sj-vice-beach-police-headquarters",
@@ -21984,7 +21984,7 @@
       "area": "La Perle",
       "nx": 0.6427,
       "ny": 0.4234,
-      "guide": "Optional bonus challenge: Land it on Interstate 97."
+      "guide": "Take off from the cones on the east side of the curving I-97 to US-10 connector in La Perle. Optional bonus challenge: Land it on Interstate 97."
     },
     {
       "id": "sj-macalister-gold-mine",
@@ -22009,7 +22009,7 @@
       "area": "Gellhorn",
       "nx": 0.3702,
       "ny": 0.3316,
-      "guide": "Optional bonus challenge: Land with a 2-star wanted level on a Maibatsu Sanchez."
+      "guide": "Among the new roadworks just north of US-183: ramp off the dirt mound. Optional bonus challenge: Land with a 2-star wanted level on a Maibatsu Sanchez."
     },
     {
       "id": "sj-us-route-82-construction",
@@ -22211,7 +22211,7 @@
       "area": "Corsair Key",
       "nx": 0.5998,
       "ny": 0.7618,
-      "guide": "Optional bonus challenge: Land it at over 70 mph on a motorcycle."
+      "guide": "Ramp off the dumpster at the end of the construction area by Ocean Sound Rd, on the south side of Corsair Key. Optional bonus challenge: Land it at over 70 mph on a motorcycle."
     },
     {
       "id": "sj-vice-city-parking-department-ocean-beach",
@@ -22299,7 +22299,7 @@
       "area": "Decor District",
       "nx": 0.673,
       "ny": 0.4136,
-      "guide": "Optional bonus challenge: Land with your partner in a personal vehicle."
+      "guide": "Behind the unfinished Opulence condo by the canal: ramp off the sand and dirt and fly over the water. Optional bonus challenge: Land with your partner in a personal vehicle."
     },
     {
       "id": "sj-goliath-global-quarry-heap",
@@ -26251,7 +26251,7 @@
       "spoiler": true,
       "nx": 0.519,
       "ny": 0.6703,
-      "guide": "Hamlet Correctional Institution, yard in front of A-wing.",
+      "guide": "Hamlet Correctional Institution, yard in front of A-wing. The easiest way into the prison yards is by helicopter.",
       "region": "Vice-Dale County",
       "area": "Hamlet"
     },
@@ -26263,7 +26263,7 @@
       "spoiler": true,
       "nx": 0.5197,
       "ny": 0.6689,
-      "guide": "Hamlet Correctional Institution, yard in front of B-wing.",
+      "guide": "Hamlet Correctional Institution, yard in front of B-wing. The easiest way into the prison yards is by helicopter.",
       "region": "Vice-Dale County",
       "area": "Hamlet"
     },
@@ -39083,7 +39083,7 @@
       "category": "animals",
       "subgroup": "Other",
       "spoiler": true,
-      "guide": "A house cat dyed head to toe with the American flag.",
+      "guide": "A house cat dyed head to toe with the American flag. Look on the porch by the doormat of a flag-covered house with a red front door on Tallaloko Lake Rd, east of Lake Tallaloko and north-east of Millport. Petting it gives a Focus boost.",
       "stats": [
         {
           "label": "Category",
@@ -39094,7 +39094,9 @@
           "value": "1 of 23"
         }
       ],
-      "slot": 1
+      "slot": 1,
+      "area": "Tallaloko",
+      "region": "Lummox County"
     },
     {
       "id": "an-ride-em-chihuahua",
@@ -50795,8 +50797,8 @@
       "nx": 0.4474,
       "ny": 0.1566,
       "region": "Lummox County",
-      "area": "MacAlister Gold Mine",
-      "guide": "MacAlister Gold Mine: left abandoned at the end of a rail bridge over the water, linking South West Lummox County and Moreau. Unlocked."
+      "area": "Moreau",
+      "guide": "Moreau: a black bike lying on its side on the tracks of the rail bridge over the water, where South West Lummox County meets Moreau. Unlocked. If it isn't there, save and reload."
     },
     {
       "id": "sv-43",
@@ -51286,7 +51288,7 @@
       "region": "Lummox County",
       "area": "Grayson",
       "spoiler": true,
-      "guide": "A one-off Gauntlet in Driveshaft livery, parked at this spot in Grayson."
+      "guide": "A one-off Gauntlet in Driveshaft livery, parked behind a house at this spot in Grayson. It's a nod to the hero muscle car from a famous street-racing film series."
     },
     {
       "id": "sv-nagasaki-azalea-street-blazer",
@@ -52627,9 +52629,9 @@
       "ny": 0.3352,
       "subgroup": "Standout",
       "spoiler": true,
-      "region": "Vice-Dale County",
-      "area": "Vice Beach",
-      "guide": "Vice Beach: along the coast, with a white lounge chair right beside it."
+      "region": "Leonard County",
+      "area": "Vinewood Beach",
+      "guide": "Vinewood Beach: a turquoise mobility scooter with a purple seat, parked at the entrance of a house."
     },
     {
       "id": "sv-180",
@@ -53690,7 +53692,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: at the Dwindle Wood retirement community."
+      "guide": "Waning Sands: a turquoise golf cart at the Dwindle Wood retirement community on Vinewood Beach, by the side of the road."
     },
     {
       "id": "sv-253",
@@ -53714,7 +53716,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: parked outside a house in Dwindle Wood."
+      "guide": "Waning Sands: outside a home in Dwindle Wood, in the south of Vinewood Beach. Save and reload if it's missing."
     },
     {
       "id": "sv-255",
@@ -58897,7 +58899,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Kalinga .50 found in a safe during a story mission.",
+      "guide": "Kalinga .50 inside the safe you take from a mansion in a chapter 3 story mission: crack it at the end of the mission. Missable.",
       "stats": [
         {
           "label": "Category",
@@ -58918,7 +58920,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "SM-69 that Bret Vogel gives you on his hunting jobs.",
+      "guide": "SM-69 that Bret Vogel gives you automatically after his first hunting side job.",
       "stats": [
         {
           "label": "Category",
@@ -59213,7 +59215,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "K17 variant picked up while raiding the Sound4Sound Studio Illegal Operation in Stockyard, at Vice City's northern tip.",
+      "guide": "K17 variant in the small storage room in the south-west corner of the Sound4Sound Studio in La Perle, picked up while you rob the place.",
       "stats": [
         {
           "label": "Category",
@@ -59227,7 +59229,7 @@
       "nx": 0.65,
       "ny": 0.431,
       "region": "Vice-Dale County",
-      "area": "Stockyard"
+      "area": "La Perle"
     },
     {
       "id": "wp-nite-raptor-k17",
@@ -59739,7 +59741,7 @@
       "ny": 0.7316,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Akulus variant lying on the floor of the bigger waterfront shack in the marsh southwest of Hamlet.",
+      "guide": "Akulus variant on the floor of a small shack with bodies inside, out in the middle of Gullet Marsh, Grassrivers.",
       "stats": [
         {
           "label": "Category",
@@ -59751,7 +59753,7 @@
         }
       ],
       "region": "Mariana County",
-      "area": "Pelican Valley"
+      "area": "Grassrivers"
     },
     {
       "id": "wp-bae-luxs-w-10",
@@ -59879,7 +59881,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "W-10 variant sold for $1,557 at Tequesta Guns & Ammo in southwest Tequesta.",
+      "guide": "W-10 variant sold for $1,730 at Tequesta Guns & Ammo in south-west Tequesta.",
       "stats": [
         {
           "label": "Category",
@@ -59967,7 +59969,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "DSG variant picked up while raiding the Illegal Goods Store Illegal Operation at the north end of Southside, Vice City.",
+      "guide": "Ultimate Edition only. DSG variant picked up while raiding the Illegal Goods Store Illegal Operation at the north end of Southside, Vice City: it's in the smaller office on the east side.",
       "stats": [
         {
           "label": "Category",
@@ -60073,7 +60075,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "DW-9 variant offered as a reward (instead of $12,500) after helping a costumed furry cornered by police on Miramar Dr, Crosstown, between 9 PM and 4 AM on a random night. Missable if the furry dies.",
+      "guide": "DW-9 variant offered as a reward after helping a costumed furry cornered by police, a random night encounter from about 9 PM to 4 AM. It usually appears on Miramar Dr, Crosstown, across from the chapter 3 apartment; some players find it on the waterside road in nearby Bayside instead. Offer him a ride straight away: standing around or driving off gets him shot and fails it for good. You can take up to $15,000 in cash instead of the gun.",
       "stats": [
         {
           "label": "Category",
@@ -60305,7 +60307,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Hobo variant in a weapon case inside the warehouse behind the pawn shop in Hamlet.",
+      "guide": "Hobo variant that only appears during a random event at a Hamlet warehouse, where gang members are holding a shop owner: it's in the side office on the right. Missable if you skip the event.",
       "stats": [
         {
           "label": "Category",
@@ -60327,7 +60329,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Hobo variant sold for $2,502 at Zenon's Pawn Shop in La Perle, north Vice City.",
+      "guide": "Hobo variant sold for $2,780 at Zenon's Pawn Shop in La Perle, north Vice City.",
       "stats": [
         {
           "label": "Category",
@@ -60618,7 +60620,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Raul hands it to you during one of his story missions.",
+      "guide": "Raul hands it to you during a chapter 4 story mission.",
       "stats": [
         {
           "label": "Category",
@@ -60636,7 +60638,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Location not confirmed yet.",
+      "guide": "Given to you automatically during a chapter 4 story mission, the same one that gives Raul's CQB 556.",
       "stats": [
         {
           "label": "Category",
@@ -60818,7 +60820,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "KZ-59 variant lying on a table in a pilot's hangar at Sundown Private Airfield, Waning Sands, during a chapter 4 story mission for Jason.",
+      "guide": "KZ-59 variant at the back of a pilot's hangar at Sundown Private Airfield, Waning Sands, picked up during the pilot's first side job when you collect his plane. Missable.",
       "stats": [
         {
           "label": "Category",
@@ -60977,7 +60979,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "M306 TMR variant in a case inside the Black Eagle warehouse in Balsero, reached by squeezing past boxes behind the barred door, a gap only Lucia fits through; staff will call the cops.",
+      "guide": "M306 TMR variant in a caged area of the warehouse just west of the Black Eagle gun shop in Balsero. Use the forklift to shift the two stacks of boxes in the way; staff may call the cops.",
       "stats": [
         {
           "label": "Category",
@@ -61043,7 +61045,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "SM-69 variant on the boardwalk between the two buildings of a hunter's cabin in the Pelican Valley marsh, near some gator carcasses.",
+      "guide": "SM-69 variant at a small shack in the middle of Gullet Marsh, Grassrivers, with bodies outside and a man hanging from a window.",
       "stats": [
         {
           "label": "Category",
@@ -61054,7 +61056,7 @@
           "value": "108 of 130"
         }
       ],
-      "area": "Pelican Valley",
+      "area": "Grassrivers",
       "region": "Mariana County",
       "nx": 0.4914,
       "ny": 0.7316
@@ -61264,7 +61266,7 @@
     },
     {
       "id": "wp-brontasaurus-bat",
-      "title": "Brontasaurus Bat",
+      "title": "Buntosaurus Bat",
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
@@ -61492,7 +61494,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Tactical rifle in tropical colours. Buy it at Richardson Hunting Supplies in Big Pine.",
+      "guide": "Tactical rifle in tropical colours. Buy it at Richardson Hunting Supplies in Grassrivers (Big Pine) for $2,940.",
       "stats": [
         {
           "label": "Mag size",
@@ -61526,7 +61528,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Donnie's old knife, recovered from the Big Pine farm in North Mariana County where he died.",
+      "guide": "Donnie's old knife. After chapter 1, go back to the slaughterhouse in Big Pine, Grassrivers, where he died: it's stuck in a table in the north-western building.",
       "stats": [
         {
           "label": "Category",
@@ -61592,7 +61594,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Signed bat from adult star Candy Suxxx, at Gil Reynolds' mansion in Peacock Estates.",
+      "guide": "Signed bat from adult star Candy Suxxx, inside Gil Reynolds' mansion in Peacock Estates. You can only grab it while searching the house for the safe during a chapter 3 story mission. Missable.",
       "stats": [
         {
           "label": "Category",
@@ -64313,9 +64315,10 @@
       "category": "easter-eggs",
       "spoiler": true,
       "region": "Leonard County",
-      "guide": "A nod to an earlier GTA, inside an ordinary-looking house in Belville. Guides don't give the exact street yet.",
+      "guide": "A nod to an earlier GTA, inside an ordinary-looking house on the northern row of homes in Belville. Any time, no mission needed.",
       "revealedTitle": "The San Andreas house",
-      "revealedGuide": "Look for a house with a white picket fence and two palm trees in the south-west residential streets of Belville. Break into its garage to find a conspiracy board, along with a trading card and a magazine to collect."
+      "revealedGuide": "On the northern row of houses in Belville, find a pale yellow single-storey house with a white picket fence, two palm trees, a For Sale sign and a wide garage door. Open the garage from the driveway in daytime to find a conspiracy board claiming it's all a simulation, plus a trading card, a magazine and a meteorite under the bed. Watch out for a dog near the front path.",
+      "area": "Belville"
     },
     {
       "id": "ee-21",
@@ -64337,9 +64340,9 @@
       "ny": 0.8291,
       "spoiler": true,
       "region": "Mariana County",
-      "guide": "Something unsettling happens if you start trouble from the top of a radio tower in Key Lento.",
+      "guide": "Something unsettling happens if you watch people too closely from the top of a radio tower in Key Lento.",
       "revealedTitle": "The immortal man",
-      "revealedGuide": "Climb the radio tower near Donnie's Caravan in southern Key Lento, take the sniper rifle at the top and shoot at people around the houses below. Sooner or later one of them stares back, draws a finger across his throat, shrugs off every bullet and comes after you, sometimes appearing right behind you. It isn't always the same person and there's no reward: just try to survive."
+      "revealedGuide": "Climb the radio tower near Donnie's Caravan in southern Key Lento, take the sniper rifle at the top and hold the scope on a lone pedestrian below who isn't holding anything (no phone, cigarette or vape) for a second or two. There's no need to shoot. If it works, he stares back, draws a finger across his throat, soaks up bullets and comes after you, sometimes appearing right behind you. It isn't always the same person. He can be killed, but it's hard: land several Focus headshots while he approaches, or wait until he's on the level just below the top platform and blast him through the grate with a shotgun. Keep your back to a corner, as a hit from behind kills you in one punch. Loot his body at the foot of the tower for $2,000, then lose the 3-star wanted level that kicks in."
     },
     {
       "id": "ee-23",
@@ -64559,7 +64562,7 @@
       "area": "Manifest Canyon",
       "guide": "A nod to an old GTA mountain mystery, north of Port Gellhorn.",
       "revealedTitle": "Monument of Leonidan Supremacy",
-      "revealedGuide": "Manifest Canyon: north of Port Gellhorn, west of SR-73, a 1982 monument with four horse statues (wildlife, corruption, humanity and yeyo) is the game's Mount Chiliad-style mystery. It's also a WAiNK sculpture. Solving it: after chapter 2, take photos (with the phone camera, not just reading) of two emails: Zanda Burg's on the computer by the BURG sign at the underwater research site west of Mile Zero Air Station (bring scuba gear), and Marcus Fielding's on the back-office computer behind the Employees Only door at Poppers Convenience in Watson Bay. Symbols at four spots give the digits: Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater bell (0) and this monument (4). Enter 7304 on the keypad upstairs in the Evergreen cabin on Lake Tallaloko's west side, inside the gated lakeside resort, to open a hidden room with the Tallaloko Knife and a haul of jewellery.",
+      "revealedGuide": "Manifest Canyon: north of Port Gellhorn, west of SR-73, a 1982 monument with four horse statues (wildlife, corruption, humanity and yeyo) is the game's Mount Chiliad-style mystery. It's also a WAiNK sculpture. Solving it: after chapter 2, take photos (with the phone camera, not just reading) of two emails: Zanda Burg's on the computer by the BURG sign at the underwater research site west of Mile Zero Air Station (bring scuba gear), and Marcus Fielding's on the back-office computer behind the Employees Only door at Poppers Convenience in Watson Bay. Symbols at four spots give the digits: Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater bell (0) and this monument (4). Enter 7304 on the keypad upstairs in the Evergreen cabin on Lake Tallaloko's west side, inside the gated lakeside resort, to open a hidden ritual room: a summoning circle on the floor, a slide projector flicking through unsettling images, the Tallaloko Knife lying on the floor and a haul of jewellery.",
       "guideLinks": {
         "WAiNK sculpture": "ws-23",
         "Tallaloko Knife": "wp-tallaloko-knife"
@@ -65356,6 +65359,249 @@
         "Brianna Blue - Pink": "cd-14-02",
         "Outlaw's Cabin": "wl-outlaw-s-cabin"
       }
+    },
+    {
+      "id": "ee-97",
+      "title": "Easter egg 97",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "A superhero-parody costume hidden in a mansion basement. You can only reach it during a chapter 4 story mission.",
+      "revealedTitle": "The Ratface suit",
+      "revealedGuide": "In chapter 4, while you're inside Dante Fresh's Starfish Island mansion, take the private lift down to the basement. In a side room off it hangs a purple rat-eared suit with a mask, chest emblem and utility belt, a nod to the Ratface cards and a Batman parody. You can look but there's no confirmed way to take or wear it.",
+      "guideLinks": {
+        "Ratface": "category:cards"
+      }
+    },
+    {
+      "id": "ee-98",
+      "title": "Easter egg 98",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "guide": "A grim discovery on a muddy bank in the swamp beside the Pelican River. There's no marker, so you have to look for it in free roam. A boat makes it easier to reach.",
+      "revealedTitle": "The influencer eaten by a python",
+      "revealedGuide": "On a muddy, grassy bank in the Gullet Marsh wetlands, just south of the Pelican River, a huge python lies with a woman's body in its jaws. Look in the grass near its tail for her phone and examine it to play her last video, filmed by the water just before something grabbed her. You can reach it by boat or on foot from the nearest road."
+    },
+    {
+      "id": "ee-99",
+      "title": "Easter egg 99",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "guide": "A political joke in a restaurant window in Little Cuba. You can't go inside, so look at it from the street.",
+      "revealedTitle": "The 'officials must pay' note",
+      "revealedGuide": "At the Antoinette restaurant in Little Cuba (the game's take on a famous Miami Cuban restaurant), look in the front window beside the big chicken statue. A note there says government officials have to pay, a dig at a real 2023 incident involving Donald Trump. The restaurant can't be entered."
+    },
+    {
+      "id": "ee-100",
+      "title": "Easter egg 100",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Something large has washed up on a beach at the northern tip just above Capri, south-west of the raceway. There's no map icon. Get close and see what happens.",
+      "revealedTitle": "The exploding whale",
+      "revealedGuide": "A dead whale lies on the beach at the far northern tip above Capri, where the sand meets the sound, south-west of Gellhorn Raceway. Walk up to its belly, or shoot or ram it, and it bursts. It drops three packets of cocaine you can sell to a fence for about $3,600, and some players report a meteorite too. You can do it early in the game."
+    },
+    {
+      "id": "ee-101",
+      "title": "Easter egg 101",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "An overheard conversation early in the story. Stop and listen to the people talking outside a bar during one of the first missions.",
+      "revealedTitle": "The secret mountain bunker chat",
+      "revealedGuide": "During an early mission with Donny and Brian, two men outside a bar talk about a secret bunker full of jetpacks hidden under a mountain, a nod to the long-running Mount Chiliad mystery from GTA V. Hang around and let them finish talking."
+    },
+    {
+      "id": "ee-102",
+      "title": "Easter egg 102",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "South Kelly County",
+      "guide": "A dark discovery at a farmhouse in south Kelly County. Start by talking to the woman working the farm. Any time, no mission needed.",
+      "revealedTitle": "The cats who ate their owner",
+      "revealedGuide": "At a farm in the South Gellhorn Hills area of south Kelly County, near the hog farm, a woman drives a tractor in circles. Talk to her and she sends you inside to find her husband, who she says is feeding the cats. The house is full of cats, and in the living room you find what they've left of him, with a phone video beside the body."
+    },
+    {
+      "id": "ee-103",
+      "title": "Easter egg 103",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Shoeless Keys",
+      "guide": "A set of six items washed up on the small islands and sandbars of the Shoeless Keys, west and north of Key Lento. A boat helps. Find all six to finish the story they tell.",
+      "revealedTitle": "Messages in a bottle",
+      "revealedGuide": "Six bottles lie on the islets and sandbars of the Shoeless Keys, west and north of Key Lento; one is beside a wrecked blue boat on an island west of central Key Lento. Each holds a letter from a man stuck in a sunken boat a few hundred metres offshore, and in the last one he decides to swim for land. Collecting all six gives a completion notice but no other reward."
+    },
+    {
+      "id": "ee-104",
+      "title": "Easter egg 104",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A comic-book nod on the magazine rack of the 24/7 store in Key Lento, east of the Rusty Anchor. Available from chapter 1.",
+      "revealedTitle": "The RX-Men comic",
+      "revealedGuide": "In the 24/7 store east of the Rusty Anchor in Key Lento, check the left-hand magazine rack: in the second row, first slot, is an RX-Men comic, a send-up of the X-Men. You can see it from the start of chapter 1."
+    },
+    {
+      "id": "ee-105",
+      "title": "Easter egg 105",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Pelican Valley",
+      "guide": "A camp on a mangrove island in Pelican Valley, just north of the RV park. There's no road in, so take a boat. Not marked on the map.",
+      "revealedTitle": "The nudist camp",
+      "revealedGuide": "On a mangrove island between the channels just north of the Sunrise RV Park in Pelican Valley, a group of nudists has set up camp. Turn up dressed and they'll attack you. There's weed in a red bucket in the camp. It's a random encounter with no map marker, and a boat is the easiest way in."
+    },
+    {
+      "id": "ee-106",
+      "title": "Easter egg 106",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Emerald Springs",
+      "guide": "A roadside conspiracy stall just west of Emerald Springs, on the road from Port Gellhorn, that changes as the story goes on. Visit early in chapter 1, then again from chapter 2.",
+      "revealedTitle": "The Hollow Earth digger",
+      "revealedGuide": "Just west of Emerald Springs, a man called Andrew runs a Hollow Earth stall by his trailer: buy his T-shirt or give him $20. Don't take the stash by his bed while he's around or he turns on you. In chapter 1 his dig is a shallow pit; come back from chapter 2 and it has become a huge sinkhole with his body at the bottom. A second Hollow Earth stall sits in the lobby of the Hotel Sapphire on Oldby Island, with a cap and a globe basketball on display."
+    },
+    {
+      "id": "ee-107",
+      "title": "Easter egg 107",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A neighbour's garage just south of The Rusty Anchor in Key Lento is hiding something. Break in to see. Adult content.",
+      "revealedTitle": "The neighbour's secret garage",
+      "revealedGuide": "In the house just south of The Rusty Anchor in Key Lento, break into the garage to find a hidden room kitted out with straps, whips and adult toys. It's a different garage from the kill-room one nearby. There's nothing to collect."
+    },
+    {
+      "id": "ee-108",
+      "title": "Easter egg 108",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Manifest Canyon",
+      "guide": "A cave in the walls of Manifest Canyon with a nod to a famous TV show. It's easiest to spot from a helicopter.",
+      "revealedTitle": "Vecna's cave",
+      "revealedGuide": "In a cave in Manifest Canyon (easiest to find from the air), there's rubbish, chalk tally marks on the wall and a bike like Will's from Stranger Things. In a back room, a hole in the ground gives off a flickering blue-white light, like a gateway to the Upside Down."
+    },
+    {
+      "id": "ee-109",
+      "title": "Easter egg 109",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Washington Beach",
+      "guide": "A night-time scene on top of a parking garage in northern Washington Beach. Some loot nearby.",
+      "revealedTitle": "The Washington Beach sniper and UFO",
+      "revealedGuide": "At night, go up to the top deck of the parking garage beside Aichi Condominiums on Northside Ave, northern Washington Island. A man in a blue convertible starts making threats, a sniper takes him out, and a UFO appears over the red-lit tower nearby. His trunk holds cash and cocaine, and he drops a Willard '90 Lasso. Three sniper rifles are left on the surrounding rooftops, one on the Aichi Condominiums roof (see the IAA SMS-01, Internal Affairs FF-SR and FIB SM-69 weapon entries)."
+    },
+    {
+      "id": "ee-110",
+      "title": "Easter egg 110",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "An unmarked night-time encounter on the east side of Cottonmouth Lake. Listen out after dark, and come back later for a second visit.",
+      "revealedTitle": "The Swamp Witch",
+      "revealedGuide": "After dark, go to the east bank of Cottonmouth Lake beside Longneck Trail in Grassrivers and follow the howling. A witch living in the swamp talks to you and asks you to come back. Return a few in-game days later for a second encounter involving cane toads and a swamp brew. It isn't marked on the map and gives no reward."
+    },
+    {
+      "id": "ee-111",
+      "title": "Easter egg 111",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Belpoint",
+      "guide": "Something grim happened on the small island west of Capri. Visit after dark and follow the lights.",
+      "revealedTitle": "The Belpoint Island massacre",
+      "revealedGuide": "At night, head to Belpoint Island west of Capri and follow the party lights to the stage, where the aftermath of a party gone wrong is scattered around. At the locked cabin on the island's north edge, look through the left window and hold aim to talk to the lone survivor, Max Manhours, who explains what set the partygoers against each other. No reward; the meteorite under the pier is nearby."
+    },
+    {
+      "id": "ee-112",
+      "title": "Easter egg 112",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Frogswater",
+      "guide": "A farm in Kelly County offers an odd snack once you've helped its owner a couple of times. Eating it gives a small permanent boost.",
+      "revealedTitle": "The mutated strawberry",
+      "revealedGuide": "At McKittrick Farm in Frogswater, after you finish Kyle's second job (Collect Chemicals for Kyle), go back to the red barn where Kyle sits in his chair. He offers you one of his oversized strawberries: accept and eat it, and your maximum stamina goes up a little. There's a tray of spares by his chair, but eating more in the same visit does nothing extra. The boost seems to go only to the character who did that job."
+    },
+    {
+      "id": "ee-113",
+      "title": "Easter egg 113",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Capri",
+      "guide": "Another nod to a street-racing film series: a famous muscle car tucked away in a waterfront garage on the western side of Capri.",
+      "revealedTitle": "Dom's Chevelle",
+      "revealedGuide": "In western Capri, follow the coastal residential road to its dead end. On the last bend, by the water, is a cream two-storey mansion with an arched entrance and supercars in the driveway. Break in through the big brown garage door to the left of the entrance: inside is a red '74 Declasse Vamos with twin black stripes and a supercharger poking through the bonnet, styled after Dom Toretto's Chevelle. If the car is locked, use the Slim Jim. Register it if you want to keep it.",
+      "guideLinks": {
+        "'74 Declasse Vamos": "vh-74-declasse-vamos"
+      }
+    },
+    {
+      "id": "ee-114",
+      "title": "Easter egg 114",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A nod to a classic Vice City unit. A clue in a downtown police station points to a hotel rooftop in Ocean Beach, with a small cash reward.",
+      "revealedTitle": "The Vice Squad mystery",
+      "revealedGuide": "In the lobby of the downtown Vice City police station in Tequesta, read the memorial plaque honouring the old Vice Squad (1979 to 1988, unit of the year in 1986). It describes a 1986 raid that ended in an arrest on a hotel rooftop. Head to the Hotel Shelby in Ocean Beach, which is under renovation: climb the outer fence and the front of the building, then take the stairs up to the roof. Open the small circuit box near the hotel sign to find a photo of two officers, with the mole named on the back, and $1,000 in cash."
+    },
+    {
+      "id": "ee-115",
+      "title": "Easter egg 115",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Leonard County",
+      "area": "Waning Sands",
+      "guide": "A nod to a classic time-travel film. A special car is parked outside a beachfront mansion at the north end of Waning Sands.",
+      "revealedTitle": "The time-machine Blista",
+      "revealedGuide": "Go to the north end of Waning Sands and walk through the gates of the beachfront mansion. On your left, by the fountain next to the garages, sits a 1985 Dinka Blista with the plate FLX PWRD, a nod to the flux capacitor. It is locked and alarmed but has no tracker: break in with a Slim Jim or lockpick and hot-wire it, or smash a window. Registering it at the Waning Sands Pay 'n' Spray costs $2,750 and swaps the plate, and fitting the full upgrade kit removes its metal finish. The rumoured '1985' vending-machine code at the drive-in does nothing."
+    },
+    {
+      "id": "ee-116",
+      "title": "Easter egg 116",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Balsero",
+      "guide": "An odd encounter that follows a strong result at the shooting range in north-west Vice City, with a cash reward. Not needed for 100%.",
+      "revealedTitle": "The bulletproof underwear pitch",
+      "revealedGuide": "Earn all three gold medals in one challenge at the Griffin Shooting Range in Balsero, with either character. Outside the gun shop an inventor named Jackson stops you and asks for a lift to an investor meeting at a nearby office. There he strips down and has you shoot him in the crotch to prove his underwear stops bullets. The investors buy in and you get paid, reportedly between about $6,000 and $10,000. It is not a mission and doesn't count towards 100%."
+    },
+    {
+      "id": "ee-117",
+      "title": "Easter egg 117",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A roadside encounter in Kelly County from chapter 2 that ends with a clothing reward.",
+      "revealedTitle": "The tractor revenge",
+      "revealedGuide": "From chapter 2, look out for a drunk farmer named Caleb driving a tractor on the highway between the Starlet Motel and Frogswater. Stop and help him: he wants to get even with someone, so take him where he asks and keep it out of sight. When it's done he hands you a Stanley Engines cap to wear."
+    },
+    {
+      "id": "ee-118",
+      "title": "Easter egg 118",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A random street crash in Vice City that turns into a shady money offer. Keep an eye on busy junctions.",
+      "revealedTitle": "The insurance fraudster",
+      "revealedGuide": "Cruise busy junctions in Vice City (it has been seen in Balsero and Vice Beach) until a Sahara delivery truck slams into a car and sets it on fire. Pull the trapped driver out. Once he realises who hit him, he makes his burns look worse so he can sue, and asks you to back up his story for a bribe. Stay nearby after the chat and he phones a friend: you can play along for the bribe (about $10,000) or blackmail him for more (up to about $18,000). The money arrives by text and BuckMe a few in-game days later."
     },
     {
       "id": "mu-1",
