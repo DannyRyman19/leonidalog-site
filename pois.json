@@ -1,5 +1,5 @@
 {
-  "version": 216,
+  "version": 217,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -19716,7 +19716,7 @@
       "spoiler": true,
       "nx": 0.35,
       "ny": 0.366,
-      "guide": "Kingpin Bowling, a Kolts & Associates gang operation in Port Gellhorn: in the south-east office. One of its 3 key valuables, with a shotgun and the safe.",
+      "guide": "Kingpin Bowling, a Kolts & Associates gang operation in Port Gellhorn, from chapter 2: in the south-east office. One of its 3 key valuables, with a shotgun and the safe.",
       "region": "Kelly County",
       "area": "Port Gellhorn",
       "guideLinks": {
@@ -19865,7 +19865,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "A key valuable in a gang operation on the south-east edge of Balsero, Vice City: it's on a table in the room at the bottom of the stairs, the room with the safe.",
+      "guide": "A key valuable at the Saber Shipping Facility, a Guardia Brothers gang operation off Westbrook Dr on the south-east edge of Balsero, Vice City. Go in through the roof door to the upstairs office: it's on the sideboard near the stairs and the safe (code 1122, which only holds extra cash).",
       "guideLinks": {
         "gang operation": "go-26"
       },
@@ -19987,7 +19987,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "In the penthouse of an Ocean Beach hotel: take the west lift up, then go out through the south-west door.",
+      "guide": "In the penthouse of the Luxx Artemis Heights hotel on Koko Blvd, Ocean Beach: take the west lift up, then go out through the south-west door.",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "areas": [
@@ -20017,7 +20017,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "In the airport terminal lost-and-found, on the public side before security.",
+      "guide": "In the airport terminal's lost-and-found: the restricted baggage room behind the Lost & Found counter, watched by airport security. Check the tables in the middle of the room.",
       "region": "Vice-Dale County",
       "area": "VCIA Terminals",
       "areas": [
@@ -20088,7 +20088,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "The big mansion in the north of Vespucci Island, the same house as the Endowed magazine.",
+      "guide": "The big mansion on Neptune Circle in the north of Vespucci Island, the same house as the Endowed magazine.",
       "region": "Vice-Dale County",
       "area": "Vespucci Island",
       "guideLinks": {
@@ -20103,7 +20103,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "The residence at the south-east end of Vespucci Island: on a table on an upper floor.",
+      "guide": "The residence on Neptune Circle at the south-east end of Vespucci Island: on a table on an upper floor.",
       "region": "Vice-Dale County",
       "area": "Vespucci Island",
       "areas": [
@@ -20120,7 +20120,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "In the north-west storage area of the port.",
+      "guide": "In the Terminal E storage and baggage room in the north-west of the port.",
       "region": "Vice-Dale County",
       "area": "Port VC",
       "areas": [
@@ -20149,7 +20149,7 @@
       "ny": 0.5365,
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "On the rooftop terrace of the Condatis building on Coco Blvd, Ocean Beach: on a small corner sofa in the southwest part of the terrace.",
+      "guide": "On the rooftop terrace of the Condatis building on Koko Blvd, Ocean Beach: on a small corner sofa in the southwest part of the terrace.",
       "region": "Vice-Dale County",
       "area": "Ocean Beach"
     },
@@ -39608,7 +39608,7 @@
       "subgroup": "Deck 1: Adrenal Glands and Venison",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park, along the Kalaga River and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-whitetail-deer"
       ]
@@ -39621,7 +39621,7 @@
       "subgroup": "Deck 1: Adrenal Glands and Venison",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 1 target. Hunt it in Mount Kalaga National Park, along the Kalaga River and around the abandoned concrete plant, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-whitetail-deer"
       ]
@@ -39660,7 +39660,7 @@
       "subgroup": "Deck 2: Hog Endocrine Glands",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 2 target. Hunt it in Adler Creek, Bonanza and Mount Kalaga National Park, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-wild-boar"
       ]
@@ -39782,7 +39782,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
       "spoiler": true,
-      "guide": "Deck 6 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 6 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-american-crocodile"
       ]
@@ -39865,7 +39865,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
       "spoiler": true,
-      "guide": "They move in groups. Deck 8 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "They move in groups. Deck 8 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-spotted-wild-boar"
       ]
@@ -39877,7 +39877,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
       "spoiler": true,
-      "guide": "Look in the forest. Deck 8 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Look in the forest. Deck 8 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-american-black-bear"
       ]
@@ -39888,7 +39888,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
       "spoiler": true,
-      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 9 target. Hunt it around Bobcat Key, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-gulf-coast-box-turtle"
       ]
@@ -39900,7 +39900,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
       "spoiler": true,
-      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 9 target. Hunt it around Bobcat Key, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-blue-axanthic-iguana"
       ]
@@ -39911,7 +39911,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 9: Turtle Shells and Iguana Genes",
       "spoiler": true,
-      "guide": "Deck 9 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 9 target. Hunt it around Bobcat Key, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-leonida-black-bobcat"
       ]
@@ -39923,7 +39923,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
       "spoiler": true,
-      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 10 target. Hunt it around Buckskin Swamp, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-round-tailed-muskrat"
       ]
@@ -39935,7 +39935,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
       "spoiler": true,
-      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 10 target. Hunt it around Buckskin Swamp, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-albino-american-alligator"
       ]
@@ -39947,7 +39947,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 10: Musk Glands and Gator Skin",
       "spoiler": true,
-      "guide": "Deck 10 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 10 target. Hunt it around Buckskin Swamp, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-mosaic-mottled-duck"
       ]
@@ -39959,7 +39959,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
       "spoiler": true,
-      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 11 target. Hunt it around Corsair Key and Hamlet, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-super-red-iguana"
       ]
@@ -39971,7 +39971,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
       "spoiler": true,
-      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 11 target. Hunt it around Corsair Key and Hamlet, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-softshell-turtle"
       ]
@@ -39983,7 +39983,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 11: Iguana Glands and Turtle Meat",
       "spoiler": true,
-      "guide": "Deck 11 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 11 target. Hunt it around Corsair Key and Hamlet, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-piebald-whitetail-buck"
       ]
@@ -39995,7 +39995,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
       "spoiler": true,
-      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 12 target. Hunt it around Gullet Marsh and the Pelican River, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-northern-silver-coyote"
       ]
@@ -40007,7 +40007,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
       "spoiler": true,
-      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 12 target. Hunt it around Gullet Marsh and the Pelican River, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-soot-spotted-cottontail-rabbit"
       ]
@@ -40018,7 +40018,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 12: Rare Pelts and Rarer Glands",
       "spoiler": true,
-      "guide": "Deck 12 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 12 target. Hunt it around Gullet Marsh and the Pelican River, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-albino-spectacled-caiman"
       ]
