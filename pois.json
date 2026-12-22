@@ -1,5 +1,5 @@
 {
-  "version": 217,
+  "version": 218,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -63324,6 +63324,7 @@
     },
     {
       "id": "sa-056",
+      "imageURL": "https://leonidalog.app/images/street-art/sa-056.jpg",
       "title": "Container 338 (Stockyard)",
       "category": "street-art",
       "nx": 0.648,
@@ -63498,9 +63499,13 @@
       "id": "sa-072",
       "title": "Cone 162 (Ocean Beach)",
       "category": "street-art",
+      "nx": 0.7511,
+      "ny": 0.5085,
       "subgroup": "Cones",
       "spoiler": true,
-      "guide": "Beside Accum Tower's rear entrance on Thompson Ct, Ocean Beach. Scan it with WAiNK."
+      "guide": "Beside Accum Tower's rear entrance on Thompson Ct, Ocean Beach. Scan it with WAiNK.",
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach"
     },
     {
       "id": "sa-073",
@@ -63850,6 +63855,7 @@
     },
     {
       "id": "sa-104",
+      "imageURL": "https://leonidalog.app/images/street-art/sa-104.jpg",
       "title": "Chair 337 (Decor District)",
       "category": "street-art",
       "nx": 0.6608,
