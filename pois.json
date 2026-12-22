@@ -1,5 +1,5 @@
 {
-  "version": 218,
+  "version": 219,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -175,7 +175,7 @@
       "symbol": "building.columns.fill",
       "colorHex": "7BD389",
       "verb": "done",
-      "intro": "22 banks to rob: 14 small banks (cash drawer and safe) open up in chapter 3, and 8 large banks with a vault open up in chapter 4. 100% needs every one fully done.",
+      "intro": "22 banks to rob: 14 small banks (cash drawer and safe) open up in chapter 3, and 8 large banks with a vault open up in chapter 4. 100% needs every one fully done. A small bank only counts once both the cash drawer and the safe are emptied. Vault doors can't be forced: follow a security van and slip in while the guard has the vault open, which brings an instant 4-star wanted level. Cameras with a cloud icon upload their footage straight away, so shoot them on the way in.",
       "complete": true,
       "gameIcon": "bank",
       "gameIcons": {
@@ -197,7 +197,7 @@
       "symbol": "diamond.fill",
       "colorHex": "7BD389",
       "verb": "done",
-      "intro": "35 pawn shops and jewelry stores. Pawn shops open up in chapter 2, jewelry stores in chapter 3. 100% needs 34 of the 35.",
+      "intro": "35 pawn shops and jewelry stores. Pawn shops open up in chapter 2, jewelry stores in chapter 3. 100% needs 34 of the 35. A store only counts once you've emptied its back-room safe. Outside the story the safe codes are random: look for a sticky note or the computer, or threaten the clerk. A sticky bomb opens the safe too, but it's loud.",
       "gameIcon": "smash-grab",
       "gameIcons": {
         "Pawn shops": "smash-pawn"
@@ -364,7 +364,7 @@
       "symbol": "flag.checkered",
       "colorHex": "FF9E4A",
       "verb": "won",
-      "intro": "40 unique races in 8 groups. 100% needs 30 wins; the [Earn Cash, Not Kudos](poi:tr-19) trophy needs 20.",
+      "intro": "40 unique races in 8 groups. 100% needs 30 wins; the [Earn Cash, Not Kudos](poi:tr-19) trophy needs 20. A win means first place. Prizes listed are the early-game amounts; they go up later in the story.",
       "complete": true,
       "gameIcon": "race-street",
       "gameIcons": {
@@ -528,7 +528,7 @@
       "collectible": true,
       "extra": true,
       "complete": true,
-      "intro": "15 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. 5 more come with the story, one of them hidden in chapter 3, and 2 are rewards for side activities. Each parking spot lets you register one more vehicle.",
+      "intro": "21 garages. 8 are for sale in the Vice City Real Estate app, which arrives in chapter 2: the [Little Boxes](poi:tr-54) trophy needs all 8, $160,000 in all. 6 more come with the story, one of them hidden in chapter 3 and one that only opens after the story ends, 4 are rewards for side activities, and 3 need bonus content (Ultimate Edition, a bonus pack or GTA+). Each parking spot lets you register one more vehicle.",
       "gameIcon": "garage"
     },
     {
@@ -1390,7 +1390,7 @@
         }
       ],
       "tallyTarget": 8,
-      "revealedGuide": "Finish 8 strangers' mission strands. Only some strands count: the side work of main contacts such as Moses, Tyrone, Yasmani, Andy, Billy and Eddie doesn't. Confirmed so far are Kirk, Kyle, Yago, Pilot Pete, Freddie, Alvan, Dr. Merle and Papa Audacity; the rest are still being worked out. The game's own trophy list shows your count. Everything stays open after the story."
+      "revealedGuide": "Finish 8 strangers' mission strands. Only some strands count: the side work of main contacts such as Moses, Tyrone, Yasmani, Andy, Billy and Eddie doesn't. Nine strands are confirmed to count, so you have at least one to spare: Kirk, Kyle, Yago, Pilot Pete, Freddie, Alvan, Dr. Merle, Papa Audacity and Dodos Rising. The game's own trophy list shows your count. Everything stays open after the story."
     },
     {
       "id": "tr-26",
@@ -1982,7 +1982,7 @@
         }
       ],
       "tallyTarget": 8,
-      "revealedGuide": "Buy all 8 garages for sale in the Vice City Real Estate app, $160,000 in all. The app arrives soon after the chapter 2 mission Daily Driver. The 4 garages the story gives you don't count.",
+      "revealedGuide": "Buy all 8 garages for sale in the Vice City Real Estate app, $160,000 in all. The app arrives soon after the chapter 2 mission Daily Driver. The 6 garages the story gives you don't count.",
       "guideLinks": {
         "garages": "category:garages#For sale",
         "Daily Driver": "ms-028"
@@ -4020,7 +4020,7 @@
       "guide": "Strangers & Freaks side mission, strand 15. Unlocks in chapter 1.",
       "revealedTitle": "Search the Dive Sites",
       "revealedGivenBy": "Kenton",
-      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, Kenton asks you back to his shop (Check in with Kenton), and then sends you to the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Disputes. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, Kenton asks you back to his shop (Check in with Kenton), and then sends you to the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Disputes. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Island Dreams": "ms-009",
@@ -4094,7 +4094,7 @@
       "guide": "Strangers & Freaks side mission, strand 15. Unlocks in chapter 1, partway through the strand.",
       "revealedTitle": "Check in with Kenton",
       "revealedGivenBy": "Kenton",
-      "revealedGuide": "Kenton's strand, between the treasure dives. Chapter 1, Jason only. Once the first three dive sites are cleared, Kenton asks Jason to come back to his shop in Key Lento. It's just a cutscene, with Todd giving Kenton trouble again; afterwards Kenton marks the next three dive sites. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "revealedGuide": "Kenton's strand, between the treasure dives. Chapter 1, Jason only. Once the first three dive sites are cleared, Kenton asks Jason to come back to his shop in Key Lento. It's just a cutscene, with Todd giving Kenton trouble again; afterwards Kenton marks the next three dive sites. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       },
@@ -4112,7 +4112,7 @@
       "guide": "Strangers & Freaks side mission, strand 15. Comes after the strand's earlier mission.",
       "revealedTitle": "Maritime Disputes",
       "revealedGivenBy": "Kenton",
-      "revealedGuide": "Kenton's strand, the final mission, after his treasure dives. Finishing it unlocks the This Was No Boat Accident trophy and gives you the Rugger Fortune, a second dive boat alongside Kenton's Huntress at Island Dreams. Guides describe it as a showdown at sea; exactly when it unlocks isn't confirmed yet. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Still open after the story.",
+      "revealedGuide": "Kenton's strand, the final mission, after his treasure dives. Finishing it unlocks the This Was No Boat Accident trophy and gives you the Rugger Fortune, a second dive boat alongside Kenton's Huntress at Island Dreams. Guides describe it as a showdown at sea. It opens in chapter 3, once you've done at least 3 dive sites and checked in with Kenton: he gets in touch with Jason later in the chapter, and you start it at his shop. Doesn't count towards the Strangers & Freaks trophy. Still open after the story.",
       "guideLinks": {
         "This Was No Boat Accident": "tr-23",
         "Strangers & Freaks": "tr-25",
@@ -4198,7 +4198,7 @@
       "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Sisters of the Sea",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 1 of 4. Can start in any chapter. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a small protest outside the Vice City Oceanarium, in the north-east of Catalan Key; watch for a purple question mark, which can take a few in-game days to show up. Offer Rosebud, the green-haired activist, your help and she saves your number, then texts you a few days later. Bring something non-lethal for the guards, use Focus to spot the crystal she drops in the manatee pool, then take the orca's truck and drive it to the sea. It pays nothing. Do it before or after Bring Out the Chimp; once both are done, Twin Flames follows. On the freeways you may also run into Dodos Rising blocking an animal services truck: shooting its lock lets a polar bear loose. That encounter is optional and isn't needed to start the strand. The map circle covers the Oceanarium grounds roughly.",
+      "revealedGuide": "Dodos Rising's strand, mission 1 of 4. Can start in any chapter. Counts towards the Strangers & Freaks trophy. It begins at a small protest outside the Vice City Oceanarium, in the north-east of Catalan Key; watch for a purple question mark, which can take a few in-game days to show up. Offer Rosebud, the green-haired activist, your help and she saves your number, then texts you a few days later. Bring something non-lethal for the guards, use Focus to spot the crystal she drops in the manatee pool, then take the orca's truck and drive it to the sea. It pays nothing. Do it before or after Bring Out the Chimp; once both are done, Twin Flames follows. On the freeways you may also run into Dodos Rising blocking an animal services truck: shooting its lock lets a polar bear loose. That encounter is optional and isn't needed to start the strand. The map circle covers the Oceanarium grounds roughly.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Bring Out the Chimp": "sf-45",
@@ -4223,7 +4223,7 @@
       "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Bring Out the Chimp",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 2 of 4. Can start in any chapter. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. It begins at a protest under a yellow gazebo beside the freeway on the south side of VCIA, outside a primate lab: talk to Noah, the man with the megaphone, and wait for his text. The job is a night break-in at the monkey lab, photographing the cages and getting the chimp's cage out with a forklift. Do it before or after Sisters of the Sea; once both are done, Twin Flames follows.",
+      "revealedGuide": "Dodos Rising's strand, mission 2 of 4. Can start in any chapter. Counts towards the Strangers & Freaks trophy. It begins at a protest under a yellow gazebo beside the freeway on the south side of VCIA, outside a primate lab: talk to Noah, the man with the megaphone, and wait for his text. The job is a night break-in at the monkey lab, photographing the cages and getting the chimp's cage out with a forklift. Do it before or after Sisters of the Sea; once both are done, Twin Flames follows.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Sisters of the Sea": "sf-44",
@@ -4243,7 +4243,7 @@
       "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Twin Flames",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 3 of 4. Can be played in any chapter, once Sisters of the Sea and Bring Out the Chimp are both done. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Tyler texts you to meet in Watson Bay, north of Key Lento and west of Hamlet. The target is a fracking site: pull the fire alarm to clear the workers, stay with the \"Christmas tree\" wellhead and turn its valves, then retract the drill. Leads to the finale, Dodo, Rise!",
+      "revealedGuide": "Dodos Rising's strand, mission 3 of 4. Can be played in any chapter, once Sisters of the Sea and Bring Out the Chimp are both done. Counts towards the Strangers & Freaks trophy. Tyler texts you to meet in Watson Bay, north of Key Lento and west of Hamlet. The target is a fracking site: pull the fire alarm to clear the workers, stay with the \"Christmas tree\" wellhead and turn its valves, then retract the drill. Leads to the finale, Dodo, Rise!",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Sisters of the Sea": "sf-44",
@@ -4262,7 +4262,7 @@
       "guide": "Optional side mission, strand 17. Can start in any chapter.",
       "revealedTitle": "Dodo, Rise!",
       "revealedGivenBy": "Dodos Rising",
-      "revealedGuide": "Dodos Rising's strand, mission 4 of 4, the finale. Can be played in any chapter, soon after Twin Flames. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Played as Lucia: a text from an unknown number sends her to the zoo in Emerald Springs, east of Port Gellhorn. Follow the trail through the zoo to the egg, steal it and get away, then head for the watchtower to collect the dodo. Yvonne texts afterwards and sends $5,000.",
+      "revealedGuide": "Dodos Rising's strand, mission 4 of 4, the finale. Can be played in any chapter, soon after Twin Flames. Counts towards the Strangers & Freaks trophy. Played as Lucia: a text from an unknown number sends her to the zoo in Emerald Springs, east of Port Gellhorn. Follow the trail through the zoo to the egg, steal it and get away, then head for the watchtower to collect the dodo. Yvonne texts afterwards and sends $5,000.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Twin Flames": "sf-46"
@@ -4280,7 +4280,7 @@
       "guide": "Strangers & Freaks side mission, strand 18. Unlocks in chapter 3.",
       "revealedTitle": "The Unknown Stuntman",
       "revealedGivenBy": "Papa Audacity",
-      "revealedGuide": "Papa Audacity's strand, mission 1 of 6. Unlocks in chapter 3. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Jason or Lucia. A flyer in the lobby of Jason and Lucia's Vice City apartment block points to the stuntman in white at the park on the south end of Ocean Beach. Fix the gas canister on the side of the ramp, walk back to the start and light the fuse on his bike, then talk to the AudaCity engineer and agree to help with the promotion. It pays nothing, but the engineer texts afterwards to open the rest of the strand, starting with Trial by Tire. The map circle is approximate.",
+      "revealedGuide": "Papa Audacity's strand, mission 1 of 6. Unlocks in chapter 3. Counts towards the Strangers & Freaks trophy. Jason or Lucia. A flyer in the lobby of Jason and Lucia's Vice City apartment block points to the stuntman in white at the park on the south end of Ocean Beach. Fix the gas canister on the side of the ramp, walk back to the start and light the fuse on his bike, then talk to the AudaCity engineer and agree to help with the promotion. It pays nothing, but the engineer texts afterwards to open the rest of the strand, starting with Trial by Tire. The map circle is approximate.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Trial by Tire": "sf-49"
@@ -4306,7 +4306,7 @@
       "guide": "Strangers & Freaks side mission, strand 18. Comes after the strand's earlier mission.",
       "revealedTitle": "Trial by Tire",
       "revealedGivenBy": "Papa Audacity",
-      "revealedGuide": "Papa Audacity's strand, mission 2 of 6. Unlocks after The Unknown Stuntman, once the AudaCity engineer gets in touch. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Another stunt to promote Papa Audacity's coin. Leads to Quit Your Job, Sell Your House.",
+      "revealedGuide": "Papa Audacity's strand, mission 2 of 6. Unlocks after The Unknown Stuntman, once the AudaCity engineer gets in touch. Counts towards the Strangers & Freaks trophy. Another stunt to promote Papa Audacity's coin. Leads to Quit Your Job, Sell Your House.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "The Unknown Stuntman": "sf-48",
@@ -4327,7 +4327,7 @@
       "guide": "Strangers & Freaks side mission, strand 18. Comes after the strand's earlier missions.",
       "revealedTitle": "Quit Your Job, Sell Your House",
       "revealedGivenBy": "Papa Audacity",
-      "revealedGuide": "Papa Audacity's strand, mission 3 of 6. Unlocks after Trial by Tire. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet. Another AudaCity promo stunt (the title is the coin's slogan): fly the helicopter, then jump out after Papa Audacity and follow him down onto the tennis court. The chase ends with him leaping off a roof, ripping his trousers and hurting himself, and you have to drive him to the hospital. Next come the AudaCity stunts and Catching a Whale, then the finale, The Audacity.",
+      "revealedGuide": "Papa Audacity's strand, mission 3 of 6. Unlocks after Trial by Tire. Counts towards the Strangers & Freaks trophy. Another AudaCity promo stunt (the title is the coin's slogan): fly the helicopter, then jump out after Papa Audacity and follow him down onto the tennis court. The chase ends with him leaping off a roof, ripping his trousers and hurting himself, and you have to drive him to the hospital. Next come the AudaCity stunts and Catching a Whale, then the finale, The Audacity.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Trial by Tire": "sf-49",
@@ -4591,7 +4591,7 @@
       "guide": "Strangers & Freaks side mission, strand 24. Can start in any chapter.",
       "revealedTitle": "Scarlet Sun",
       "revealedGivenBy": "Scarlet",
-      "revealedGuide": "Scarlet's strand, a single mission. Jason or Lucia, any chapter. Scarlet, a spirit medium, stands on the main road in Grayson: visit her once and accept an aura reading. A few in-game days later she sends the results and offers a second reading. Go back and sit in her chair for it; she then leaves. There's no reward, though you can take $30 from her tip jar. Whether it counts towards the Strangers & Freaks trophy isn't confirmed yet.",
+      "revealedGuide": "Scarlet's strand, a single mission. Jason or Lucia, any chapter. Scarlet, a spirit medium, stands on the main road in Grayson: visit her once and accept an aura reading. A few in-game days later she sends the results and offers a second reading. Go back and sit in her chair for it; she then leaves. There's no reward, though you can take $30 from her tip jar. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       }
@@ -13028,9 +13028,15 @@
       "spoiler": true,
       "nx": 0.5355,
       "ny": 0.835,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Mariana County",
-      "area": "Key Lento"
+      "area": "Key Lento",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "bj-02",
@@ -13040,9 +13046,15 @@
       "spoiler": true,
       "nx": 0.4172,
       "ny": 0.6912,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "bj-03",
@@ -13052,9 +13064,15 @@
       "spoiler": true,
       "nx": 0.3233,
       "ny": 0.5139,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, high security: empty the cash drawer and the safe.",
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$10,000 - $30,000"
+        }
+      ]
     },
     {
       "id": "bj-04",
@@ -13064,9 +13082,15 @@
       "spoiler": true,
       "nx": 0.6041,
       "ny": 0.6176,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Peacock Bay"
+      "area": "Peacock Bay",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "bj-05",
@@ -13076,9 +13100,15 @@
       "spoiler": true,
       "nx": 0.6068,
       "ny": 0.6124,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, high security: empty the cash drawer and the safe. It's inside the Bounty Plaza Mall.",
       "region": "Vice-Dale County",
-      "area": "Peacock Bay"
+      "area": "Peacock Bay",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "bj-06",
@@ -13088,9 +13118,15 @@
       "spoiler": true,
       "nx": 0.6319,
       "ny": 0.5389,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Downtown"
+      "area": "Downtown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $15,000"
+        }
+      ]
     },
     {
       "id": "bj-07",
@@ -13100,9 +13136,15 @@
       "spoiler": true,
       "nx": 0.6023,
       "ny": 0.4873,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Rockridge"
+      "area": "Rockridge",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "bj-08",
@@ -13112,9 +13154,15 @@
       "spoiler": true,
       "nx": 0.6525,
       "ny": 0.4467,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Bayside"
+      "area": "Bayside",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$15,000 - $45,000"
+        }
+      ]
     },
     {
       "id": "bj-09",
@@ -13124,9 +13172,15 @@
       "spoiler": true,
       "nx": 0.7451,
       "ny": 0.4368,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, high security: empty the cash drawer and the safe. A chapter 3 story job brings you here first.",
       "region": "Vice-Dale County",
-      "area": "Oldby Island"
+      "area": "Oldby Island",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$10,000 - $30,000"
+        }
+      ]
     },
     {
       "id": "bj-10",
@@ -13136,9 +13190,15 @@
       "spoiler": true,
       "nx": 0.7574,
       "ny": 0.4617,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, high security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$15,000 - $45,000"
+        }
+      ]
     },
     {
       "id": "bj-11",
@@ -13148,9 +13208,15 @@
       "spoiler": true,
       "nx": 0.7601,
       "ny": 0.5018,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $15,000"
+        }
+      ]
     },
     {
       "id": "bj-12",
@@ -13160,9 +13226,15 @@
       "spoiler": true,
       "nx": 0.7511,
       "ny": 0.5159,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, low security: empty the cash drawer and the safe.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $15,000"
+        }
+      ]
     },
     {
       "id": "bj-13",
@@ -13172,9 +13244,15 @@
       "spoiler": true,
       "nx": 0.6003,
       "ny": 0.3874,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, high security: empty the cash drawer and the safe.",
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$15,000 - $45,000"
+        }
+      ]
     },
     {
       "id": "bj-14",
@@ -13184,9 +13262,15 @@
       "spoiler": true,
       "nx": 0.5318,
       "ny": 0.3087,
-      "guide": "Bank without a vault: empty the cash drawer and the safe.",
+      "guide": "Bank without a vault, medium security: empty the cash drawer and the safe.",
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$5,000 - $15,000"
+        }
+      ]
     },
     {
       "id": "bj-15",
@@ -13196,12 +13280,18 @@
       "spoiler": true,
       "nx": 0.5837,
       "ny": 0.5519,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "VCIA",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$100,000 - $150,000"
+        }
+      ]
     },
     {
       "id": "bj-16",
@@ -13211,12 +13301,18 @@
       "spoiler": true,
       "nx": 0.6229,
       "ny": 0.5826,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Tequesta",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$65,000 - $110,000"
+        }
+      ]
     },
     {
       "id": "bj-17",
@@ -13226,12 +13322,18 @@
       "spoiler": true,
       "nx": 0.6407,
       "ny": 0.5429,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Downtown",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$135,000 - $205,000"
+        }
+      ]
     },
     {
       "id": "bj-18",
@@ -13241,12 +13343,18 @@
       "spoiler": true,
       "nx": 0.6339,
       "ny": 0.5362,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Downtown",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$100,000 - $150,000"
+        }
+      ]
     },
     {
       "id": "bj-19",
@@ -13256,12 +13364,18 @@
       "spoiler": true,
       "nx": 0.7525,
       "ny": 0.5259,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$135,000 - $205,000"
+        }
+      ]
     },
     {
       "id": "bj-20",
@@ -13271,12 +13385,18 @@
       "spoiler": true,
       "nx": 0.7543,
       "ny": 0.525,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$75,000 - $135,000"
+        }
+      ]
     },
     {
       "id": "bj-21",
@@ -13286,12 +13406,18 @@
       "spoiler": true,
       "nx": 0.7404,
       "ny": 0.5097,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, medium security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$75,000 - $135,000"
+        }
+      ]
     },
     {
       "id": "bj-22",
@@ -13301,12 +13427,18 @@
       "spoiler": true,
       "nx": 0.7584,
       "ny": 0.4702,
-      "guide": "Large bank: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
+      "guide": "Large bank, high security: hit the vault as well as the cash drawer and the safe. Vaults count towards the Maximum Withdrawal trophy (5 of the 8).",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
       "guideLinks": {
         "Maximum Withdrawal": "tr-40"
-      }
+      },
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$95,000 - $140,000"
+        }
+      ]
     },
     {
       "id": "pd-1",
@@ -13395,7 +13527,13 @@
       "ny": 0.8606,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Mariana County",
-      "area": "Key Lento"
+      "area": "Key Lento",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-02",
@@ -13407,7 +13545,13 @@
       "ny": 0.6987,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Mariana County",
-      "area": "Watson Bay"
+      "area": "Watson Bay",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-03",
@@ -13419,7 +13563,13 @@
       "ny": 0.5161,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Mariana County",
-      "area": "Capri"
+      "area": "Capri",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-04",
@@ -13431,7 +13581,13 @@
       "ny": 0.7086,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Hamlet"
+      "area": "Hamlet",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-05",
@@ -13443,7 +13599,13 @@
       "ny": 0.6381,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Southside"
+      "area": "Southside",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-06",
@@ -13455,7 +13617,13 @@
       "ny": 0.6316,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Southside"
+      "area": "Southside",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-07",
@@ -13465,9 +13633,15 @@
       "spoiler": true,
       "nx": 0.6092,
       "ny": 0.6132,
-      "guide": "Jewelry store: smash the cases and grab the jewelry.",
+      "guide": "Jewelry store. A chapter 3 story job brings you here first: the safe (code 0104 on that visit) is down the long back hallway, and the alarm panel and CCTV box are in the small office at the rear. Later visits use a random code.",
       "region": "Vice-Dale County",
-      "area": "Peacock Bay"
+      "area": "Peacock Bay",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-08",
@@ -13479,7 +13653,13 @@
       "ny": 0.5794,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Tequesta"
+      "area": "Tequesta",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-09",
@@ -13491,7 +13671,13 @@
       "ny": 0.5574,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Salton"
+      "area": "Salton",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-10",
@@ -13503,7 +13689,13 @@
       "ny": 0.5365,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Downtown"
+      "area": "Downtown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-11",
@@ -13513,9 +13705,15 @@
       "spoiler": true,
       "nx": 0.6359,
       "ny": 0.5325,
-      "guide": "Jewelry store: smash the cases and grab the jewelry.",
+      "guide": "Jewelry store near the I-397, by Icegem. A chapter 3 story job brings you here first: the safe (code 6815 on that visit) is in the north-east corner of the middle room, with the alarm panel just to the right of that room's door. Later visits use a random code.",
       "region": "Vice-Dale County",
-      "area": "Downtown"
+      "area": "Downtown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-12",
@@ -13527,7 +13725,13 @@
       "ny": 0.5228,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Downtown"
+      "area": "Downtown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-13",
@@ -13539,7 +13743,13 @@
       "ny": 0.5189,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Downtown"
+      "area": "Downtown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-14",
@@ -13551,7 +13761,13 @@
       "ny": 0.5162,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Little Cuba"
+      "area": "Little Cuba",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-15",
@@ -13563,7 +13779,13 @@
       "ny": 0.4896,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Balsero"
+      "area": "Balsero",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-16",
@@ -13575,7 +13797,13 @@
       "ny": 0.4914,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Balsero"
+      "area": "Balsero",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-17",
@@ -13587,7 +13815,13 @@
       "ny": 0.4922,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Rockridge"
+      "area": "Rockridge",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-18",
@@ -13599,7 +13833,13 @@
       "ny": 0.472,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Rockridge"
+      "area": "Rockridge",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-19",
@@ -13611,7 +13851,13 @@
       "ny": 0.4825,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Rockridge"
+      "area": "Rockridge",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-20",
@@ -13623,7 +13869,13 @@
       "ny": 0.4688,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "Crosstown"
+      "area": "Crosstown",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-21",
@@ -13635,7 +13887,13 @@
       "ny": 0.4442,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Vice-Dale County",
-      "area": "La Perle"
+      "area": "La Perle",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-22",
@@ -13648,7 +13906,13 @@
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
       "area": "Decor District",
-      "gameIcon": "smash-diamond"
+      "gameIcon": "smash-diamond",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-23",
@@ -13659,9 +13923,15 @@
       "nx": 0.6535,
       "ny": 0.4146,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
-      "region": "Leonard County",
-      "area": "Belville",
-      "gameIcon": "smash-diamond"
+      "region": "Vice-Dale County",
+      "area": "Decor District",
+      "gameIcon": "smash-diamond",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-24",
@@ -13672,9 +13942,15 @@
       "nx": 0.6545,
       "ny": 0.4124,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
-      "region": "Leonard County",
-      "area": "Belville",
-      "gameIcon": "smash-diamond"
+      "region": "Vice-Dale County",
+      "area": "Decor District",
+      "gameIcon": "smash-diamond",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-25",
@@ -13687,7 +13963,13 @@
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "gameIcon": "smash-diamond"
+      "gameIcon": "smash-diamond",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-26",
@@ -13699,7 +13981,13 @@
       "ny": 0.4604,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Washington Beach"
+      "area": "Washington Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-27",
@@ -13709,9 +13997,15 @@
       "spoiler": true,
       "nx": 0.7587,
       "ny": 0.4765,
-      "guide": "Pawn shop: smash the cases and grab the goods.",
+      "guide": "Pawn shop. A chapter 3 story job brings you here first (safe code 1680 on that visit). There's no back door, so this one is always loud. Finishing that job unlocks the Snap Gun for quiet back-door entries elsewhere.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "sg-28",
@@ -13723,7 +14017,13 @@
       "ny": 0.4945,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-29",
@@ -13735,7 +14035,13 @@
       "ny": 0.516,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Vice-Dale County",
-      "area": "Ocean Beach"
+      "area": "Ocean Beach",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-30",
@@ -13747,7 +14053,13 @@
       "ny": 0.3827,
       "guide": "Jewelry store: smash the cases and grab the jewelry.",
       "region": "Leonard County",
-      "area": "Belville"
+      "area": "Belville",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$9,000 - $20,000"
+        }
+      ]
     },
     {
       "id": "sg-31",
@@ -13757,9 +14069,15 @@
       "spoiler": true,
       "nx": 0.6634,
       "ny": 0.3293,
-      "guide": "Jewelry store: smash the cases and grab the jewelry.",
+      "guide": "Jewelry store inside the Evergreen Shopping Mall: smash the cases and grab the jewelry.",
       "region": "Leonard County",
-      "area": "Waning Sands"
+      "area": "Waning Sands",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-32",
@@ -13769,10 +14087,16 @@
       "spoiler": true,
       "nx": 0.6599,
       "ny": 0.3245,
-      "guide": "Jewelry store: smash the cases and grab the jewelry.",
+      "guide": "Jewelry store inside the Evergreen Shopping Mall: smash the cases and grab the jewelry.",
       "region": "Leonard County",
       "area": "Waning Sands",
-      "gameIcon": "smash-diamond"
+      "gameIcon": "smash-diamond",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$14,000 - $25,000"
+        }
+      ]
     },
     {
       "id": "sg-33",
@@ -13784,7 +14108,13 @@
       "ny": 0.3744,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-34",
@@ -13796,7 +14126,13 @@
       "ny": 0.3352,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Kelly County",
-      "area": "Port Gellhorn"
+      "area": "Port Gellhorn",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$1,000 - $10,000"
+        }
+      ]
     },
     {
       "id": "sg-35",
@@ -13808,7 +14144,13 @@
       "ny": 0.2991,
       "guide": "Pawn shop: smash the cases and grab the goods.",
       "region": "Kelly County",
-      "area": "Ambrosia"
+      "area": "Ambrosia",
+      "stats": [
+        {
+          "label": "Take",
+          "value": "$4,500 - $12,000"
+        }
+      ]
     },
     {
       "id": "rc-01",
@@ -14544,7 +14886,7 @@
       "category": "game-challenges",
       "subgroup": "Fitness",
       "spoiler": true,
-      "guide": "Fitness challenge. Use every type of gym equipment in one in-game day. The checklist is every type found so far; it isn't confirmed complete yet, so if the challenge doesn't tick, look for equipment you haven't used. Only possible from Chapter 5 or after the story, as Lucia: tire flips are only in the Pegassi Residences penthouse and the EZ bar only on Ajax Gym's Trauma Floor, which Jason can't enter. Sleep to midnight, do the penthouse equipment first, then Ajax's leg press, hip thrusts, EZ bar, chest flys, lat pulldowns, leg extensions and cable crossovers; treadmill, exercise bike and punching bag are at both.",
+      "guide": "Fitness challenge. Use every type of gym equipment in one in-game day. There are 19 types in all, listed below. Only possible from Chapter 5 or after the story, as Lucia: tire flips are only in the Pegassi Residences penthouse and the EZ bar only on Ajax Gym's Trauma Floor, which Jason can't enter. Sleep to midnight, do the penthouse equipment first, then Ajax's leg press, hip thrusts, EZ bar, chest flys, lat pulldowns, leg extensions and cable crossovers; treadmill, exercise bike and punching bag are at both.",
       "iconURL": "https://leonidalog.app/images/challenges/ch-35.jpg",
       "objectives": [
         "Punch bag",
@@ -19855,7 +20197,7 @@
       "ny": 0.457,
       "region": "Vice-Dale County",
       "area": "Casanova Island",
-      "guide": "In a mansion on the north side of Casanova Island in the Rialto Islands, between Vice City and Vice Beach: it's on the table in an upstairs bedroom."
+      "guide": "In a mansion on the north side of Casanova Island in the Rialto Islands, between Vice City and Vice Beach: go upstairs to the bedroom on the left; it's on the round table."
     },
     {
       "id": "wt-13",
@@ -20071,7 +20413,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "The mansion on the roundabout at the south tip of Catalan Key: climb onto the roof and drop onto the balcony to get in.",
+      "guide": "The mansion on the roundabout at the south tip of Catalan Key: climb onto the roof and drop onto the second-floor balcony above the pool. The watch is on the blue couch on that balcony.",
       "region": "Vice-Dale County",
       "area": "Catalan Key",
       "areas": [
@@ -20088,7 +20430,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "The big mansion on Neptune Circle in the north of Vespucci Island, the same house as the Endowed magazine.",
+      "guide": "The big mansion on Neptune Circle in the north of Vespucci Island, the same house as the Endowed magazine: break in through the front door and head upstairs to the bedroom.",
       "region": "Vice-Dale County",
       "area": "Vespucci Island",
       "guideLinks": {
@@ -20120,7 +20462,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "In the Terminal E storage and baggage room in the north-west of the port.",
+      "guide": "In the Terminal E storage and baggage room in the north-west of the port, beside the big docked yacht.",
       "region": "Vice-Dale County",
       "area": "Port VC",
       "areas": [
@@ -20137,7 +20479,7 @@
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "In the office safe at Augie's Accounting Solutions on NW 8th St, where Rockridge meets Crosstown. Intimidate the staff first.",
+      "guide": "In the office safe at Augie's Accounting Solutions on NW 8th St, where Rockridge meets Crosstown. Intimidate the staff first; the safe sits on a cabinet in the back office behind reception.",
       "region": "Vice-Dale County",
       "area": "Crosstown"
     },
@@ -20161,7 +20503,7 @@
       "ny": 0.1701,
       "subgroup": "Lummox County",
       "spoiler": true,
-      "guide": "Millport port, off US-28: inside a yellow SCOOP shipping container on top of a stack. You need the Cut-Off Tool to open it.",
+      "guide": "Millport port, off US-28: inside a yellow SCOOP shipping container on top of a stack. Climb up using the telehandler and the vehicles parked by the stack. You need the Cut-Off Tool, available from chapter 3, to open it.",
       "region": "Lummox County",
       "area": "Millport"
     },
@@ -20900,7 +21242,7 @@
       "spoiler": true,
       "nx": 0.3379,
       "ny": 0.8778,
-      "guide": "Mile Zero Air Station, southeast side. Optional bonus challenge: Land it while listening to The Chamber 106.6.",
+      "guide": "Take the southern access road to the base's south-east corner, past the concrete checkpoint barriers, and hit the big dirt mound by the barbed-wire fence at speed to clear the fence onto the airfield. Expect the soldiers inside to open fire. Optional bonus challenge: Land it while listening to The Chamber 106.6.",
       "region": "Mariana County",
       "area": "Mile Zero Air Station"
     },
@@ -20912,7 +21254,7 @@
       "spoiler": true,
       "nx": 0.3665,
       "ny": 0.8772,
-      "guide": "Saltrock Bridge, west end. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
+      "guide": "On the old, closed Saltrock Bridge that runs beside the newer road bridge: ride west along the broken span from Abismo Key toward Mile Zero and launch off the gap at its western end. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
       "region": "Mariana County",
       "area": "Mile Zero Air Station"
     },
@@ -20924,7 +21266,7 @@
       "spoiler": true,
       "nx": 0.3936,
       "ny": 0.8896,
-      "guide": "Saltrock Bridge, east end. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
+      "guide": "The eastern section of the old, closed Saltrock Bridge beside the road bridge, at the far western edge of Abismo Key just south of the Sunbelt Hwy. Optional bonus challenge: Chain both jumps on Saltrock Bridge.",
       "region": "Mariana County",
       "area": "Abismo Key"
     },
@@ -21568,7 +21910,7 @@
       "area": "Tequesta",
       "nx": 0.6308,
       "ny": 0.5874,
-      "guide": "Optional bonus challenge: Land it at over 50 mph."
+      "guide": "Start on the top deck of the parking garage and drive out through the gap in the north wall, marked by construction signs. Optional bonus challenge: Land it at over 50 mph."
     },
     {
       "id": "sj-banner-hotel-spa-parking",
@@ -21706,7 +22048,7 @@
       "area": "Southside",
       "nx": 0.5753,
       "ny": 0.6492,
-      "guide": "Optional bonus challenge: Land it in a stolen Vapid Dominator GT."
+      "guide": "Drive up to the roof of the parking garage; the ramp is at the roof edge and sends you north, down onto the avenue below. Optional bonus challenge: Land it in a stolen Vapid Dominator GT."
     },
     {
       "id": "sj-kalaga-river",
@@ -21819,7 +22161,7 @@
       "area": "Ocean Beach",
       "nx": 0.7539,
       "ny": 0.5116,
-      "guide": "Optional bonus challenge: Chain both jumps from Sixth & Harper."
+      "guide": "From the top level of the parking garage, drive through the glass panel at the edge and drop onto the street below. Optional bonus challenge: Chain both jumps from Sixth & Harper."
     },
     {
       "id": "sj-north-kelly-county-railroad",
@@ -21946,7 +22288,7 @@
       "area": "Ocean Beach",
       "nx": 0.7627,
       "ny": 0.5074,
-      "guide": "Optional bonus challenge: Land a front flip."
+      "guide": "The ramp is on the top deck of the parking garage. Optional bonus challenge: Land a front flip."
     },
     {
       "id": "sj-grayson-rail-tunnel",
@@ -22223,7 +22565,7 @@
       "area": "Ocean Beach",
       "nx": 0.7604,
       "ny": 0.4932,
-      "guide": "Optional bonus challenge: Land it in a stolen vehicle."
+      "guide": "The ramp is on the roof of the parking garage built over the shops. Optional bonus challenge: Land it in a stolen vehicle."
     },
     {
       "id": "sj-south-ambrosia-water-treatment",
@@ -22274,7 +22616,7 @@
       "area": "Washington Beach",
       "nx": 0.7726,
       "ny": 0.4396,
-      "guide": "Optional bonus challenge: Land it with your partner."
+      "guide": "The ramp is inside the construction site, and the workers there open fire, so come in fast; a sport or dirt bike works well. Optional bonus challenge: Land it with your partner."
     },
     {
       "id": "sj-manifest-canyon",
@@ -22438,7 +22780,7 @@
       "area": "Ocean Beach",
       "nx": 0.744,
       "ny": 0.503,
-      "guide": "Optional bonus challenge: Land in a Grotti Cheetah while listening to Vice City FM."
+      "guide": "Launch off the edge of the car park that sits above the restaurant and drop onto the street below. Optional bonus challenge: Land in a Grotti Cheetah while listening to Vice City FM."
     },
     {
       "id": "sj-harrison-harbor-parking",
@@ -27298,7 +27640,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "Salton"
     },
@@ -27310,7 +27652,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "Salton"
     },
@@ -27322,7 +27664,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "Salton"
     },
@@ -27334,7 +27676,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "La Perle"
     },
@@ -27346,7 +27688,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "La Perle"
     },
@@ -27358,7 +27700,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice Beach",
       "area": "Ocean Beach"
     },
@@ -27370,7 +27712,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice Beach",
       "area": "Ocean Beach"
     },
@@ -27382,7 +27724,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "Gloriana Key"
     },
@@ -27394,7 +27736,7 @@
       "category": "unique-races",
       "subgroup": "Vice City street races",
       "spoiler": true,
-      "guide": "Street races open up in chapter 3. Win it.",
+      "guide": "Street races open up in chapter 3, once you're added to a street-racing group chat and do its optional first job. Win it.",
       "region": "Vice City",
       "area": "Gloriana Key"
     },
@@ -27510,9 +27852,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a road car rated 500 to 780. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "5"
+        },
+        {
+          "label": "Base prize",
+          "value": "$2,500"
+        }
+      ]
     },
     {
       "id": "ur-19",
@@ -27522,9 +27874,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a road car rated 500 to 780. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "3"
+        },
+        {
+          "label": "Base prize",
+          "value": "$2,500"
+        }
+      ]
     },
     {
       "id": "ur-20",
@@ -27534,9 +27896,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a road car rated 500 to 780. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "3"
+        },
+        {
+          "label": "Base prize",
+          "value": "$3,150"
+        }
+      ]
     },
     {
       "id": "ur-21",
@@ -27546,9 +27918,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a road car rated 500 to 780. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "2"
+        },
+        {
+          "label": "Base prize",
+          "value": "$3,750"
+        }
+      ]
     },
     {
       "id": "ur-22",
@@ -27558,9 +27940,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring an off-road car rated 500 to 780; motorbikes aren't allowed. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "3"
+        },
+        {
+          "label": "Base prize",
+          "value": "$3,750"
+        }
+      ]
     },
     {
       "id": "ur-23",
@@ -27570,9 +27962,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Motorbikes only, rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "3"
+        },
+        {
+          "label": "Base prize",
+          "value": "$4,000"
+        }
+      ]
     },
     {
       "id": "ur-24",
@@ -27582,9 +27984,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Motorbikes only, rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "2"
+        },
+        {
+          "label": "Base prize",
+          "value": "$5,000"
+        }
+      ]
     },
     {
       "id": "ur-25",
@@ -27594,9 +28006,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Motorbikes only, rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "2"
+        },
+        {
+          "label": "Base prize",
+          "value": "$6,000"
+        }
+      ]
     },
     {
       "id": "ur-26",
@@ -27606,9 +28028,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a car rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "5"
+        },
+        {
+          "label": "Base prize",
+          "value": "$4,000"
+        }
+      ]
     },
     {
       "id": "ur-27",
@@ -27618,9 +28050,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a car rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "3"
+        },
+        {
+          "label": "Base prize",
+          "value": "$5,000"
+        }
+      ]
     },
     {
       "id": "ur-28",
@@ -27630,9 +28072,19 @@
       "spoiler": true,
       "nx": 0.3355,
       "ny": 0.4111,
-      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Win it.",
+      "guide": "South of Port Gellhorn. Start with the introduction race and the 5-race amateur series to open up the rest. Bring a car rated 700 to 999. Win it.",
       "region": "Kelly County",
-      "area": "Gellhorn International Raceway"
+      "area": "Gellhorn International Raceway",
+      "stats": [
+        {
+          "label": "Laps",
+          "value": "2"
+        },
+        {
+          "label": "Base prize",
+          "value": "$6,000"
+        }
+      ]
     },
     {
       "id": "ur-29",
@@ -27668,7 +28120,7 @@
       "category": "unique-races",
       "subgroup": "Ambrosia Raceway",
       "spoiler": true,
-      "guide": "North Ambrosia; it opens when you go near its marker. Win it.",
+      "guide": "North Ambrosia; it opens when you go near its marker. Finish first or wreck every other car. Win it.",
       "region": "Kelly County",
       "area": "Ambrosia"
     },
@@ -27680,7 +28132,7 @@
       "category": "unique-races",
       "subgroup": "Ambrosia Raceway",
       "spoiler": true,
-      "guide": "North Ambrosia; it opens when you go near its marker. Win it.",
+      "guide": "North Ambrosia; it opens when you go near its marker. Finish first or wreck every other car. Win it.",
       "region": "Kelly County",
       "area": "Ambrosia"
     },
@@ -27692,7 +28144,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27704,7 +28156,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27716,7 +28168,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27728,7 +28180,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27740,7 +28192,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27752,7 +28204,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27764,7 +28216,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -27776,7 +28228,7 @@
       "category": "unique-races",
       "subgroup": "Mud Club",
       "spoiler": true,
-      "guide": "North Kelly County; opens in chapter 2. Win it.",
+      "guide": "North Kelly County; opens in chapter 2 through an optional job from Billy. Win it.",
       "region": "Kelly County",
       "area": "Thrillbilly Mud Club"
     },
@@ -28596,7 +29048,7 @@
       "area": "Port Gellhorn",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Kingpin Bowling",
-      "revealedGuide": "Run by Kolts & Associates. The safe code is 0300."
+      "revealedGuide": "Run by Kolts & Associates. The safe code is 0300. Key valuables: a Crowex Octane 'Orca' watch and the Gutterball Moreland 850 shotgun."
     },
     {
       "id": "go-05",
@@ -28610,7 +29062,7 @@
       "area": "Port Gellhorn",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "June Warehouse",
-      "revealedGuide": "Run by Kolts & Associates."
+      "revealedGuide": "Run by Kolts & Associates. Slip in through the gap in the fence to the left of the gate. Key valuables: the Kolt Vatra SMG with a safe beside it that needs no code, and the Vapid Truth & Justice Caracara."
     },
     {
       "id": "go-06",
@@ -28624,7 +29076,7 @@
       "area": "Port Gellhorn",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "La Cascara Motel",
-      "revealedGuide": "Run by Kolts & Associates. The safe code is 6969."
+      "revealedGuide": "Run by Kolts & Associates. The safe code is 6969. Heavily guarded; the side stairs are the quieter way up. Key valuables: the Scrapper VF5C SMG, the safe on the top floor and the car parked out front."
     },
     {
       "id": "go-07",
@@ -28638,7 +29090,7 @@
       "area": "Port Gellhorn",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Brooks Boatworks",
-      "revealedGuide": "Run by Kolts & Associates. The safe code is 6823."
+      "revealedGuide": "Run by Kolts & Associates. The safe code is 6823. Key valuables: the Clunker 556 rifle, the Vapid Smuggler Caracara and the safe."
     },
     {
       "id": "go-08",
@@ -28652,7 +29104,7 @@
       "area": "Port Gellhorn",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Stash House",
-      "revealedGuide": "Run by Kolts & Associates."
+      "revealedGuide": "Run by Kolts & Associates. One guard watches the kitchen, so come in the back way. The Kolt 556 rifle is in a case on the kitchen counter, and the safe needs no code."
     },
     {
       "id": "go-09",
@@ -28666,7 +29118,7 @@
       "area": "Hamlet",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "M7 Compound",
-      "revealedGuide": "Run by M7. Also known as the Nova Auto junkyard. The safe in the garage office opens with 7777, the number on the plate of the lowrider parked in that garage."
+      "revealedGuide": "Run by M7. Also known as the Nova Auto junkyard. The safe in the garage office opens with 7777: it's written on the wall behind the safe and on the plate of the lowrider parked in that garage."
     },
     {
       "id": "go-10",
@@ -28680,7 +29132,7 @@
       "area": "East Lummox County",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Weed Grow",
-      "revealedGuide": "Run by M7."
+      "revealedGuide": "Run by M7. High security. There are four key valuables, including the Marabunta Grande Type 9 in the office, the Albany Verdant Buccaneer and a safe you have to break open."
     },
     {
       "id": "go-11",
@@ -28707,7 +29159,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Watson Bay Safehouse",
-      "revealedGuide": "Run by La Polilla Negra.",
+      "revealedGuide": "Run by La Polilla Negra. The safe code is 1819; it's in an email on the kitchen computer.",
       "nx": 0.4411,
       "ny": 0.6745,
       "region": "Mariana County",
@@ -28739,7 +29191,7 @@
       "area": "Belville",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Biker Hideout",
-      "revealedGuide": "Run by Final Chapter. The safe code is 1982."
+      "revealedGuide": "Run by Final Chapter. The safe code is 1982. Go in by the gate on the right. Key valuables include the Ride Free H&L .38 revolver and the LCC Monarch Avarus."
     },
     {
       "id": "go-15",
@@ -28753,7 +29205,7 @@
       "area": "Ambrosia",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Irons Building Supply",
-      "revealedGuide": "Run by Final Chapter."
+      "revealedGuide": "Run by Final Chapter. Key valuables: the Final Chapter KVGA-12 shotgun on the wall, with body armour beside it, and the safe in the upstairs office, which needs no code."
     },
     {
       "id": "go-16",
@@ -28763,7 +29215,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Hog Stars Garage",
-      "revealedGuide": "Run by Final Chapter.",
+      "revealedGuide": "Run by Final Chapter. Watch out for the dog. For a quiet way in, climb the dumpster to the roof and drop in through the hatch. Key valuables: the Shortstraw shotgun in the lounge, an office safe with no code and the Bravado Devil's Rope Gauntlet.",
       "nx": 0.5315,
       "ny": 0.3245,
       "region": "Kelly County",
@@ -28809,7 +29261,7 @@
       "area": "La Perle",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Illegal Sneaker Trade",
-      "revealedGuide": "Run by San4San. The safe code is 4124."
+      "revealedGuide": "Run by San4San, out of the Drip Drops sneaker store in La Perle. Get in through the alley door or by threatening the clerk; armed gang members wait in the back room. A note in the back room gives code 4124, which opens the safe in Room 12, upstairs across the alley (third door from the right). A sticky bomb opens it too, but loudly."
     },
     {
       "id": "go-20",
@@ -28823,7 +29275,7 @@
       "area": "La Perle",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "JanJak's Garage",
-      "revealedGuide": "Run by San4San. The safe code is 4444."
+      "revealedGuide": "Run by San4San. The safe code, 4444, is on a sticky note on the office fridge, and the safe is in the next room. Other key valuables: the San4San KZ-59 rifle and a pink Gin Tulip."
     },
     {
       "id": "go-21",
@@ -28851,7 +29303,7 @@
       "area": "Southside",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Kamar Devon Community Center",
-      "revealedGuide": "Run by PTT Youngin$."
+      "revealedGuide": "Run by PTT Youngin$. Key valuables include the PTT Youngin$ K17 pistol in the kitchen and a Novak Laurent Argonaut watch."
     },
     {
       "id": "go-23",
@@ -28865,7 +29317,7 @@
       "area": "Southside",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Southside Trap House",
-      "revealedGuide": "Run by PTT Youngin$."
+      "revealedGuide": "Run by PTT Youngin$. There's only one key valuable: a B&G Ark Royal Ashore watch in the kitchen. Approach from the back."
     },
     {
       "id": "go-24",
@@ -28879,7 +29331,7 @@
       "area": "Little Cuba",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Saber Shipping Yard",
-      "revealedGuide": "Run by The Guardia Brothers. The safe code is 8046."
+      "revealedGuide": "Run by The Guardia Brothers. The safe code is 8046. A note with all three of the gang's safe codes is at the Saber Shipping Facility."
     },
     {
       "id": "go-25",
@@ -28893,7 +29345,7 @@
       "area": "Little Cuba",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Casa Guardia",
-      "revealedGuide": "Run by The Guardia Brothers. The safe code is 1965."
+      "revealedGuide": "Run by The Guardia Brothers. The safe code is 1965. A note with all three of the gang's safe codes is at the Saber Shipping Facility."
     },
     {
       "id": "go-26",
@@ -28907,7 +29359,7 @@
       "area": "Balsero",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Saber Shipping Facility",
-      "revealedGuide": "Run by The Guardia Brothers. The safe code is 1122."
+      "revealedGuide": "Run by The Guardia Brothers. The safe code is 1122. The note listing all three of the gang's safe codes is here."
     },
     {
       "id": "go-27",
@@ -28938,7 +29390,7 @@
       "area": "Salton",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Slator Towing Inc",
-      "revealedGuide": "Run by other criminals."
+      "revealedGuide": "Run by other criminals. Key valuables: the Imponte Bloodbath Phoenix in a service bay and the office safe, which needs no code."
     },
     {
       "id": "go-29",
@@ -28952,7 +29404,7 @@
       "area": "Waxman Island",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Chatfield Storage & Logistics",
-      "revealedGuide": "Run by other criminals."
+      "revealedGuide": "Run by other criminals. The safe code, 5800, is on a laptop inside one of the containers."
     },
     {
       "id": "go-30",
@@ -28966,7 +29418,7 @@
       "area": "Balsero",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Leonida Carrier Warehouse",
-      "revealedGuide": "Run by other criminals."
+      "revealedGuide": "Run by other criminals. The safe code is 9256. Key valuables: the GRX-556 rifle, a Crowex Octane 'Midas' watch and the Canis Gunrunner Kamacho. A roof hatch gives you a quiet way in."
     },
     {
       "id": "go-31",
@@ -28980,7 +29432,7 @@
       "area": "La Perle",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Cigar Import Front",
-      "revealedGuide": "Run by other criminals."
+      "revealedGuide": "Run by other criminals. The back-room door code is 1426; the safe's own code is somewhere on site."
     },
     {
       "id": "go-32",
@@ -28994,7 +29446,7 @@
       "area": "Emerald Springs",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Gas Station Meth Front",
-      "revealedGuide": "Run by other criminals."
+      "revealedGuide": "Run by other criminals. The meth lab is behind the 24/7 in Emerald Springs."
     },
     {
       "id": "go-33",
@@ -29023,7 +29475,7 @@
       "area": "Bonanza",
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Carter Mining Boathouse",
-      "revealedGuide": "Run by other criminals. The code is 9360."
+      "revealedGuide": "Run by other criminals. The safe code changes from game to game: read it off the yellow sticky note on the packing table."
     },
     {
       "id": "go-35",
@@ -29033,7 +29485,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Vespucci Mansion",
-      "revealedGuide": "Run by other criminals.",
+      "revealedGuide": "Run by other criminals. Key valuables: the Kingpin Heathen rifle, two safes with no code and the Progen Royal Ruby Emerus.",
       "nx": 0.6945,
       "ny": 0.4668,
       "region": "Vice-Dale County",
@@ -29047,7 +29499,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Industrial Weed Grow",
-      "revealedGuide": "Run by other criminals.",
+      "revealedGuide": "Run by other criminals, and one of the toughest operations: more guards keep arriving. Key valuables: the Chronic Vatra SMG in a fenced pen on the east side, the Vapid Cultivator Sandking in the middle by the north gate, and the safe in the raised office on the west side.",
       "nx": 0.4029,
       "ny": 0.5862,
       "region": "Mariana County",
@@ -29075,7 +29527,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Walker Farm",
-      "revealedGuide": "Run by other criminals.",
+      "revealedGuide": "Run by other criminals, north-west of Dino Golf. The only key valuable is the safe next to the surveillance monitors in the main red barn.",
       "nx": 0.4341,
       "ny": 0.3202,
       "region": "Kelly County",
@@ -29089,7 +29541,7 @@
       "spoiler": true,
       "guide": "Clear the operation. It only counts once you've taken all of its key valuables (hover over the map icon to see them). Operations restock after a while.",
       "revealedTitle": "Ocean Beach Lab",
-      "revealedGuide": "Run by other criminals.",
+      "revealedGuide": "Run by other criminals, behind Gabriel Wexler's salon: go in from the alley. Key valuables: the Zodiac Nipper .38 on the ground-floor workbench and the safe in the upstairs office, which needs no code.",
       "nx": 0.7605,
       "ny": 0.4972,
       "region": "Vice-Dale County",
@@ -29999,7 +30451,7 @@
           "value": "$500 - $2,000"
         }
       ],
-      "guide": "La Perle: Vetiver Minimarket."
+      "guide": "La Perle: Vetiver Minimarket, a convenience store. Low security, take $500–$2,000. Has an ATM."
     },
     {
       "id": "su-hugo-s-quick-mart",
@@ -30395,7 +30847,7 @@
           "value": "$500 - $2,000"
         }
       ],
-      "guide": "Waning Sands: 24/7, a gas station shop."
+      "guide": "Waning Sands: 24/7, a convenience store. Low security, take $500–$2,000. Has an ATM."
     },
     {
       "id": "su-leonida-key-lento-mini-mart",
@@ -30413,7 +30865,7 @@
           "value": "$500 - $2,000"
         }
       ],
-      "guide": "Key Lento: Leonida Key Lento Mini Mart."
+      "guide": "Key Lento: Leonida Key Lento Mini Mart, a convenience store. Low security, take $500–$2,000. The ATM is just inside the front door."
     },
     {
       "id": "su-one-stop-liquor-key-lento",
@@ -30521,7 +30973,7 @@
           "value": "$500 - $2,000"
         }
       ],
-      "guide": "Millport: Trotman's Supermarket."
+      "guide": "Millport: Trotman's Supermarket, a small supermarket. Low security, take $500–$2,000. Has an ATM."
     },
     {
       "id": "su-ltd-food-mart-ocean-beach",
@@ -30920,7 +31372,7 @@
       "region": "Vice City",
       "area": "Balsero",
       "revealedTitle": "Kitty Litter lab: North Balsero Lockup",
-      "revealedGuide": "Balsero: a garage with a keypad door. The code is 1999."
+      "revealedGuide": "Balsero: a garage with a keypad door on NW 15th St, behind a fence. The code is 1999, shown on a billboard nearby. Grab the receipt from the back-left counter, then wreck the lab with explosives or fire."
     },
     {
       "id": "lb-04",
@@ -30972,7 +31424,7 @@
       "region": "Vice City",
       "area": "Crosstown",
       "revealedTitle": "Kitty Litter lab: Central Crosstown Lockup",
-      "revealedGuide": "Crosstown: a garage behind Cross My Heart Tattoos."
+      "revealedGuide": "Crosstown: a garage behind Cross My Heart Tattoos. Go round the right side of the building into the back alley; a guard waits outside the brown shutter."
     },
     {
       "id": "lb-08",
@@ -31038,7 +31490,7 @@
       "region": "Vice City",
       "area": "Tequesta",
       "revealedTitle": "Kitty Litter lab: Tequesta Condo",
-      "revealedGuide": "Tequesta: the upper floor of the eastern, C-shaped motel."
+      "revealedGuide": "Tequesta: the upper floor of the eastern, C-shaped motel. Open the door with the Snap Gun or break it in. The cook may throw a beaker that sets the lab alight."
     },
     {
       "id": "lb-13",
@@ -31745,7 +32197,8 @@
       "ny": 0.6156,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "slot": 13
+      "slot": 13,
+      "guide": "A small, brightly banded snake of the coastal forests. A single shot from a low-power rifle keeps it intact."
     },
     {
       "id": "an-eastern-cottontail-rabbit",
@@ -32067,7 +32520,8 @@
           "r": 0.0233
         }
       ],
-      "slot": 22
+      "slot": 22,
+      "guide": "A turtle with a bright orange shell. Search beaches and the water's edge, and use a low-power rifle."
     },
     {
       "id": "an-leonida-black-bobcat",
@@ -32089,7 +32543,8 @@
       "ny": 0.6255,
       "region": "Mariana County",
       "area": "Bobcat Key",
-      "slot": 23
+      "slot": 23,
+      "guide": "A rare dark bobcat of the woods, out at any time of day. It's dangerous up close, so take it from range."
     },
     {
       "id": "an-leonida-bobcat",
@@ -32146,7 +32601,8 @@
       "ny": 0.7309,
       "region": "Mariana County",
       "area": "Pelican Valley",
-      "slot": 25
+      "slot": 25,
+      "guide": "A rare dark, spotted panther of the forests. Keep your distance and shoot from range."
     },
     {
       "id": "an-leonida-cottonmouth",
@@ -34261,7 +34717,8 @@
       "ny": 0.3949,
       "region": "Kelly County",
       "area": "Emerald Springs",
-      "slot": 18
+      "slot": 18,
+      "guide": "Small freshwater fish of Leonida's lakes and rivers. Use a small freshwater lure to catch one."
     },
     {
       "id": "an-largemouth-bass",
@@ -34290,7 +34747,8 @@
           "r": 0.0117
         }
       ],
-      "slot": 19
+      "slot": 19,
+      "guide": "Small freshwater fish of lakes, rivers and swamps. Use a small freshwater lure to catch one."
     },
     {
       "id": "an-leonida-gar",
@@ -34956,7 +35414,8 @@
           "r": 0.0315
         }
       ],
-      "slot": 4
+      "slot": 4,
+      "guide": "Only comes out at night, over most kinds of land. Zoom in on it overhead to study it."
     },
     {
       "id": "an-bottlenose-dolphin",
@@ -35132,7 +35591,8 @@
           "r": 0.021
         }
       ],
-      "slot": 10
+      "slot": 10,
+      "guide": "Scurries along city streets after dark. Keep your eyes on the ground."
     },
     {
       "id": "an-humpback-whale",
@@ -35267,7 +35727,8 @@
       "ny": 0.5034,
       "region": "Vice-Dale County",
       "area": "Waxman Island",
-      "slot": 15
+      "slot": 15,
+      "guide": "Only found in captivity, in zoos and enclosures. Its pink face sets it apart from the capuchin."
     },
     {
       "id": "an-short-beaked-common-dolphin",
@@ -35816,7 +36277,8 @@
       "ny": 0.5546,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "slot": 20
+      "slot": 20,
+      "guide": "A pet dog seen on residential streets and in yards around town. You can pet it, feed it or scold it."
     },
     {
       "id": "an-belgian-malinois",
@@ -35944,7 +36406,8 @@
           "r": 0.0082
         }
       ],
-      "slot": 25
+      "slot": 25,
+      "guide": "A pet dog seen on residential streets and in yards around town. You can pet it, feed it or scold it."
     },
     {
       "id": "an-doberman-pinscher",
@@ -36146,7 +36609,8 @@
           "r": 0.0397
         }
       ],
-      "slot": 31
+      "slot": 31,
+      "guide": "A pet dog seen on residential streets and in yards around town. You can pet it, feed it or scold it."
     },
     {
       "id": "an-rottweiler",
@@ -36602,7 +37066,8 @@
           "r": 0.0397
         }
       ],
-      "slot": 2
+      "slot": 2,
+      "guide": "Comes out at night along woodland edges and in towns, mostly in the north."
     },
     {
       "id": "an-american-crow",
@@ -37680,7 +38145,8 @@
           "r": 0.0303
         }
       ],
-      "slot": 33
+      "slot": 33,
+      "guide": "Soars over coastal water and the open sea. Males have a red throat pouch."
     },
     {
       "id": "an-monk-parakeet",
@@ -38110,7 +38576,8 @@
       "ny": 0.4908,
       "region": "Kelly County",
       "area": "Buckskin Swamp",
-      "slot": 45
+      "slot": 45,
+      "guide": "A long-tailed, reddish hawk of the wetlands and forests."
     },
     {
       "id": "an-red-tailed-hawk",
@@ -38514,7 +38981,8 @@
           "r": 0.028
         }
       ],
-      "slot": 57
+      "slot": 57,
+      "guide": "A fish-hunting bird of prey that stays near water; the Key Lento coast is a good place to look."
     },
     {
       "id": "an-whooping-crane",
@@ -38742,7 +39210,8 @@
           "r": 0.0385
         }
       ],
-      "slot": 5
+      "slot": 5,
+      "guide": "Out in the open ocean west of Leonida. Look for the dark tips on its fins."
     },
     {
       "id": "an-blue-land-crab",
@@ -39711,7 +40180,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
       "spoiler": true,
-      "guide": "Deck 4 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 4 target. Hunt it in Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-golden-fox"
       ]
@@ -39723,7 +40192,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
       "spoiler": true,
-      "guide": "Deck 4 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 4 target. Hunt it in Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-eastern-diamondback-rattlesnake"
       ]
@@ -39735,7 +40204,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 4: Rattlesnake Venom and an Armadillo Shell",
       "spoiler": true,
-      "guide": "Deck 4 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 4 target. Hunt it in Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-nine-banded-armadillo"
       ]
@@ -39747,7 +40216,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 5: Black Fur and Predator Glands",
       "spoiler": true,
-      "guide": "Look in open fields. Deck 5 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Look in open fields. Deck 5 target. Hunt it in North Kelly County and Mariana County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-northern-black-coyote"
       ]
@@ -39759,7 +40228,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 5: Black Fur and Predator Glands",
       "spoiler": true,
-      "guide": "Look in open fields. Deck 5 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Look in open fields. Deck 5 target. Hunt it in North Kelly County and Mariana County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-black-fox"
       ]
@@ -39770,7 +40239,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 5: Black Fur and Predator Glands",
       "spoiler": true,
-      "guide": "It keeps to the thickest woodland. Deck 5 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "It keeps to the thickest woodland. Deck 5 target. Hunt it in North Kelly County and Mariana County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-leonida-black-panther"
       ]
@@ -39782,7 +40251,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
       "spoiler": true,
-      "guide": "Deck 6 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
+      "guide": "Deck 6 target. Hunt it in Pelican Valley, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-american-crocodile"
       ]
@@ -39794,7 +40263,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
       "spoiler": true,
-      "guide": "Deck 6 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 6 target. Hunt it in Pelican Valley, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-leonida-cottonmouth"
       ]
@@ -39806,7 +40275,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 6: Crocodile Meat and Cottonmouth Glands",
       "spoiler": true,
-      "guide": "Look in the brush. Deck 6 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Look in the brush. Deck 6 target. Hunt it in Pelican Valley, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-marsh-rabbit"
       ]
@@ -39818,7 +40287,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
       "spoiler": true,
-      "guide": "Only comes out at night, after about 19:30. Deck 7 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Only comes out at night, after about 19:30. Deck 7 target. Hunt it in North Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-northern-albino-raccoon"
       ]
@@ -39830,7 +40299,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
       "spoiler": true,
-      "guide": "Deck 7 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Deck 7 target. Hunt it in North Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-canada-goose"
       ]
@@ -39842,7 +40311,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 7: White Fur and Feathers",
       "spoiler": true,
-      "guide": "Look in and around water. Deck 7 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Look in and around water. Deck 7 target. Hunt it in North Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-white-river-otter"
       ]
@@ -39854,7 +40323,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
       "spoiler": true,
-      "guide": "Only comes out at night. Deck 8 target. Hunt it, then deliver the carcass to Bret in pristine or good condition.",
+      "guide": "Only comes out at night. Deck 8 target. Hunt it in Lummox County and Kelly County, then deliver the carcass to Bret in pristine or good condition.",
       "linkedMissions": [
         "an-gloriana-opossum"
       ]
@@ -39865,7 +40334,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
       "spoiler": true,
-      "guide": "They move in groups. Deck 8 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
+      "guide": "They move in groups. Deck 8 target. Hunt it in Lummox County and Kelly County, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-spotted-wild-boar"
       ]
@@ -39877,7 +40346,7 @@
       "category": "bret-decks",
       "subgroup": "Deck 8: Boar Meat and Bear Meat",
       "spoiler": true,
-      "guide": "Look in the forest. Deck 8 target. Hunt it, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
+      "guide": "Look in the forest. Deck 8 target. Hunt it in Lummox County and Kelly County, then photograph the kill for Bret instead of hauling the carcass: it is too big to carry, so Bret collects it himself.",
       "linkedMissions": [
         "an-american-black-bear"
       ]
@@ -41703,7 +42172,7 @@
       "category": "vehicles",
       "subgroup": "Muscle cars",
       "spoiler": true,
-      "guide": "Muscle car in the game's Vehicles log."
+      "guide": "Muscle car in the game's Vehicles log. It turns up most often around Port Gellhorn and the Gellhorn International Raceway."
     },
     {
       "id": "vh-declasse-vigero-zx-convertible",
@@ -50265,7 +50734,7 @@
       "category": "vehicles",
       "subgroup": "Aircraft",
       "spoiler": true,
-      "guide": "Aircraft in the game's Vehicles log."
+      "guide": "Aircraft in the game's Vehicles log. Look for one parked on the VCIA tarmac beside the hangars."
     },
     {
       "id": "vh-buckingham-swift",
@@ -51493,7 +51962,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: parked inside a barn."
+      "guide": "Ambrosia: in a barn on the west side of town."
     },
     {
       "id": "sv-95",
@@ -51712,7 +52181,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Watson Bay",
-      "guide": "Watson Bay: at a residence.",
+      "guide": "Watson Bay: a black and red RV camper parked beside a blue house on the east side.",
       "areas": [
         {
           "nx": 0.4317,
@@ -51787,7 +52256,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: in a garage.",
+      "guide": "La Perle: in a white garage at the fire station. If it isn't there, save and reload.",
       "areas": [
         {
           "nx": 0.6257,
@@ -51901,7 +52370,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: in a parking garage.",
+      "guide": "Ocean Beach: a gold car on level 2 of a multi-storey car park.",
       "areas": [
         {
           "nx": 0.7572,
@@ -52076,7 +52545,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: parked in a hangar."
+      "guide": "VCIA: a blue and white camo helicopter in the hangar in the north-east corner."
     },
     {
       "id": "sv-140",
@@ -52088,7 +52557,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: parked inside a hangar."
+      "guide": "VCIA: a black jet in a hangar on the north side."
     },
     {
       "id": "sv-141",
@@ -52122,7 +52591,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar.",
+      "guide": "VCIA: in a hangar on the north side, which it shares with the Love Fist Youga van.",
       "areas": [
         {
           "nx": 0.5401,
@@ -52139,7 +52608,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "VCIA",
-      "guide": "VCIA: in a hangar.",
+      "guide": "VCIA: in a hangar on the north side, which it shares with the Love Fist Shamal jet.",
       "areas": [
         {
           "nx": 0.5401,
@@ -52252,7 +52721,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: in a parking garage."
+      "guide": "Rockridge: in the street-level parking under the middle of the Synergy Plaza building. It doesn't always spawn, so save and reload or come back later."
     },
     {
       "id": "sv-153",
@@ -52279,7 +52748,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: outside a Pay 'n' Spray.",
+      "guide": "Stockyard: a pink car outside the Pay 'n' Spray, with two gang members standing next to it.",
       "areas": [
         {
           "nx": 0.651,
@@ -52356,7 +52825,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Grassrivers",
-      "guide": "Grassrivers: in a hangar garage."
+      "guide": "Grassrivers: a pink plane in the hangar at the south end of the airstrip."
     },
     {
       "id": "sv-160",
@@ -52419,7 +52888,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Salton",
-      "guide": "Salton: parked outside a motel.",
+      "guide": "Salton: outside a yellow motel building. It only turns up after a chain of events from chapter 3 (an easter egg at an antenna tower, then dealing with the local lab); come back a day or more later, and be quick, as an estate agent may drive it away.",
       "areas": [
         {
           "nx": 0.5813,
@@ -52508,7 +52977,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Balsero",
-      "guide": "Balsero: in a parking garage.",
+      "guide": "Balsero: on the roof level of a multi-storey car park, by the white \"L3\" marking on the stairwell.",
       "areas": [
         {
           "nx": 0.555,
@@ -52525,7 +52994,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Crosstown",
-      "guide": "Crosstown: in a garage.",
+      "guide": "Crosstown: a red car parked in front of a white garage (outside, not inside).",
       "areas": [
         {
           "nx": 0.6323,
@@ -52542,7 +53011,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Crosstown",
-      "guide": "Crosstown: on a rooftop.",
+      "guide": "Crosstown: on the helipad of the police building. Landing there gets you a wanted level, so fly in with another helicopter.",
       "areas": [
         {
           "nx": 0.6323,
@@ -52571,7 +53040,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Downtown",
-      "guide": "Downtown: in a parking garage.",
+      "guide": "Downtown: on the lowest level of the garage under the arena, in bay VIP 03 in the north-east corner.",
       "areas": [
         {
           "nx": 0.643,
@@ -52600,7 +53069,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Peacock Estates",
-      "guide": "Peacock Estates: at the founder's home.",
+      "guide": "Peacock Estates: parked outside on the right side of the founder's villa.",
       "areas": [
         {
           "nx": 0.6122,
@@ -52660,7 +53129,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Washington Beach",
-      "guide": "Washington Beach: in a parking lot."
+      "guide": "Washington Beach: a blue bike under the bridge between Oldby Island and Washington Island."
     },
     {
       "id": "sv-182",
@@ -52728,7 +53197,7 @@
       "spoiler": true,
       "region": "Vice Beach",
       "area": "Dalton Island",
-      "guide": "Dalton Island: moored at a dock.",
+      "guide": "Dalton Island: moored on the south side of the island.",
       "areas": [
         {
           "nx": 0.7604,
@@ -52779,7 +53248,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Rockridge",
-      "guide": "Rockridge: in a lock-up.",
+      "guide": "Rockridge: in a lock-up behind a keypad. From chapter 3, and missable: the keypad stops working after chapter 3. The owner's apartment (a bedroom note and a hallway dog picture unlock her laptop) and her social posts lead to the code, 92665.",
       "areas": [
         {
           "nx": 0.6007,
@@ -52907,7 +53376,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: in a garage.",
+      "guide": "Waning Sands: in a locked garage attached to a house. Get in through the side door, then open the garage door from inside.",
       "areas": [
         {
           "nx": 0.651,
@@ -52960,7 +53429,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: kept at Jillian Jones's home."
+      "guide": "Millport: parked beside Jillian Jones's house in south-east Lummox County."
     },
     {
       "id": "sv-202",
@@ -53272,7 +53741,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: at the motocross track.",
+      "guide": "Waning Sands: a black and orange dirt bike near the entrance to the motocross stunt-run challenge.",
       "areas": [
         {
           "nx": 0.651,
@@ -53318,7 +53787,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Belville",
-      "guide": "Belville: in a house garage.",
+      "guide": "Belville: in a white mansion's garage, alongside another pink Growler. You need the key cloner (from chapter 3).",
       "areas": [
         {
           "nx": 0.6111,
@@ -53352,7 +53821,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach: at the marina.",
+      "guide": "Ocean Beach: in a small car park at the marina, near Raul's houseboat. It only appears late in the story.",
       "areas": [
         {
           "nx": 0.7572,
@@ -55096,6 +55565,154 @@
       ]
     },
     {
+      "id": "gr-16",
+      "title": "McClane Garage",
+      "category": "garages",
+      "subgroup": "From the story",
+      "spoiler": true,
+      "nx": 0.5534,
+      "ny": 0.6986,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "Eastern Hamlet, down the alley left of the Big Shots gun store on Palmetto Ave. You leave a car here in chapter 1; once the story is finished, open the garage door to make it yours. Jason's own Ganado and Brian's 1922 pistol are inside. Free. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "Ganado": "sv-274",
+        "Brian's 1922 pistol": "wp-brians-1922",
+        "Little Boxes": "tr-54"
+      }
+    },
+    {
+      "id": "gr-17",
+      "title": "Diablo Roofing",
+      "category": "garages",
+      "subgroup": "Rewards",
+      "spoiler": true,
+      "nx": 0.6017,
+      "ny": 0.5465,
+      "region": "Vice-Dale County",
+      "area": "Salton",
+      "guide": "Salton, north-east of the airport. Scan all 112 pieces of Ahol street art and it's yours, with the Ahol Blista waiting inside. Free. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "Ahol street art": "category:street-art",
+        "Ahol Blista": "sv-281",
+        "Little Boxes": "tr-54"
+      }
+    },
+    {
+      "id": "gr-18",
+      "title": "Scuttlebutt Drive Garage",
+      "category": "garages",
+      "subgroup": "Rewards",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Key Lento, behind the kayak rental. Finish all five of Cal's fishing challenges as Jason, collect the Blazin' Phoenix from Coastal Auto Care, then read Cal's message. Free. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "Blazin' Phoenix": "sv-271",
+        "Little Boxes": "tr-54"
+      }
+    },
+    {
+      "id": "gr-19",
+      "title": "Paradise Garage",
+      "category": "garages",
+      "subgroup": "Bonus content",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Watson Bay",
+      "needs": "ultimate",
+      "guide": "Paradise RV Park, Watson Bay. Ultimate Edition only: it shows up on the map about a day after an optional chapter 2 side mission, with Wyman's Dominator Buggy inside. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "Dominator Buggy": "vh-67-vapid-dominator-buggy",
+        "Little Boxes": "tr-54"
+      }
+    },
+    {
+      "id": "gr-20",
+      "title": "Shore Court Garage",
+      "category": "garages",
+      "subgroup": "Bonus content",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "needs": "preorder",
+      "guide": "Shore Drive, Ocean Beach. Comes with the Vintage Vice City bonus pack from chapter 3, with the '55 Stanier inside. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "'55 Stanier": "vh-55-vapid-stanier",
+        "Little Boxes": "tr-54"
+      }
+    },
+    {
+      "id": "gr-21",
+      "title": "Caledonia Boulevard Garage",
+      "category": "garages",
+      "subgroup": "Bonus content",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "needs": "gtaplus",
+      "guide": "Caledonia Boulevard, Crosstown. Needs an active GTA+ membership and opens from chapter 3, with the Venturas BLVD Elegy inside. 1 parking spot. Doesn't count towards Little Boxes.",
+      "stats": [
+        {
+          "label": "Parking spots",
+          "value": "1"
+        }
+      ],
+      "guideLinks": {
+        "Venturas BLVD Elegy": "sv-268",
+        "Little Boxes": "tr-54"
+      },
+      "areas": [
+        {
+          "nx": 0.6323,
+          "ny": 0.4749,
+          "r": 0.0165
+        }
+      ]
+    },
+    {
       "id": "gy-01",
       "title": "Zenith",
       "category": "gyms",
@@ -55254,7 +55871,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Small, discreet pistol that stays hidden until it's needed.",
+      "guide": "Small, discreet pistol that stays hidden until it's needed. Sold at any Ammu-Nation for $550.",
       "stats": [
         {
           "label": "Mag size",
@@ -55461,7 +56078,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "K17 converted to full auto; good for suppressing fire.",
+      "guide": "K17 converted to full auto; good for suppressing fire. Sold for $1,700 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -55512,7 +56129,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Flashy modern 9mm pistol. Buy it at Ammu-Nation.",
+      "guide": "Flashy modern 9mm pistol. Sold at any Ammu-Nation for $2,100.",
       "stats": [
         {
           "label": "Mag size",
@@ -55615,7 +56232,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Duke revolver with extra kick, built for one-shot kills.",
+      "guide": "Duke revolver with extra kick, built for one-shot kills. Sold at any Ammu-Nation for $1,800.",
       "stats": [
         {
           "label": "Mag size",
@@ -55718,7 +56335,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Heavy revolver with stopping power to spare.",
+      "guide": "Heavy revolver with stopping power to spare. Sold for $3,000 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -55873,7 +56490,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Small, mass-produced machine pistol; deadliest up close.",
+      "guide": "Small, mass-produced machine pistol; deadliest up close. Sold at any Ammu-Nation for $1,100.",
       "stats": [
         {
           "label": "Mag size",
@@ -56127,11 +56744,11 @@
     },
     {
       "id": "wp-adb-pd-80",
-      "title": "ADB PD-80",
+      "title": "ADB PD-90",
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Compact, sturdy SMG made for personal defence.",
+      "guide": "Compact, sturdy SMG made for personal defence. Sold for $3,350 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -56336,7 +56953,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Semi-auto shotgun that keeps up a steady rate of fire.",
+      "guide": "Semi-auto shotgun that keeps up a steady rate of fire. Sold at Ammu-Nation for $2,300 once the store opens up more of its stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -56387,7 +57004,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Stubby pump-action shotgun for self-defence.",
+      "guide": "Stubby pump-action shotgun for self-defence. Sold at any Ammu-Nation for $850.",
       "stats": [
         {
           "label": "Mag size",
@@ -56489,7 +57106,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Sawn-off hunting shotgun, short enough for tight spaces.",
+      "guide": "Sawn-off hunting shotgun, short enough for tight spaces. Sold at any Ammu-Nation for $1,325.",
       "stats": [
         {
           "label": "Mag size",
@@ -56563,7 +57180,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Sturdy semi-auto shotgun for clearing buildings.",
+      "guide": "Sturdy semi-auto shotgun for clearing buildings. Sold for $3,825 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -56614,7 +57231,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Tactical semi-auto shotgun favoured by the military.",
+      "guide": "Tactical semi-auto shotgun favoured by the military. Sold at any Ammu-Nation for $2,825.",
       "stats": [
         {
           "label": "Mag size",
@@ -56768,7 +57385,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Versatile bullpup rifle suited to precise bursts.",
+      "guide": "Versatile bullpup rifle suited to precise bursts. Sold for $2,450 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Fire style",
@@ -56965,7 +57582,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Battle rifle with big power and big recoil.",
+      "guide": "Battle rifle with big power and big recoil. Sold at any Ammu-Nation for $2,900.",
       "stats": [
         {
           "label": "Mag size",
@@ -57068,7 +57685,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Powerful semi-auto rifle, formerly a military issue.",
+      "guide": "Powerful semi-auto rifle, formerly a military issue. Sold for $2,375 at Ammu-Nation stores with expanded stock and at hunting stores.",
       "stats": [
         {
           "label": "Mag size",
@@ -57119,7 +57736,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Modern 9mm carbine that handles many roles.",
+      "guide": "Modern 9mm carbine that handles many roles. Sold at any Ammu-Nation for $900.",
       "stats": [
         {
           "label": "Mag size",
@@ -57222,7 +57839,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Updated M306 built for naval special forces.",
+      "guide": "Updated M306 built for naval special forces. Ammu-Nation sells it for $2,550 once you've won gold in the shooting range challenges.",
       "stats": [
         {
           "label": "Mag size",
@@ -57379,7 +57996,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Sporting sniper rifle trusted by hunters.",
+      "guide": "Sporting sniper rifle trusted by hunters. Sold at any Ammu-Nation, hunting stores included, for $950.",
       "stats": [
         {
           "label": "Mag size",
@@ -57430,7 +58047,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Anti-materiel rifle, devastating at long range.",
+      "guide": "Anti-materiel rifle, devastating at long range. Sold for $3,975 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -57481,7 +58098,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Sniper rifle unlocked through Bret Vogel's hunting jobs.",
+      "guide": "Sniper rifle unlocked through Bret Vogel's hunting jobs. It's the reward for Bret's ninth target deck, and Ammu-Nation sells it for $2,150 after that.",
       "stats": [
         {
           "label": "Brand",
@@ -57560,7 +58177,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Light machine gun that clears groups of targets fast.",
+      "guide": "Light machine gun that clears groups of targets fast. Sold for $10,000 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -57873,7 +58490,7 @@
       "category": "weapons",
       "subgroup": "Guns",
       "spoiler": true,
-      "guide": "Heavy pistol that hits far harder than its size suggests.",
+      "guide": "Heavy pistol that hits far harder than its size suggests. Sold for $3,100 at the bigger Ammu-Nation stores with expanded stock.",
       "stats": [
         {
           "label": "Mag size",
@@ -58962,7 +59579,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Laird 350 found at the Kingfishers' Sunrise RV Park base.",
+      "guide": "Laird 350 found in a room on the west side of the Kingfishers' Manatee Motel hideout in Grassrivers.",
       "stats": [
         {
           "label": "Category",
@@ -58975,12 +59592,12 @@
       ],
       "guideLinks": {
         "Laird 350": "wp-fortune-son-laird-350",
-        "Sunrise RV Park": "go-02"
+        "Manatee Motel": "go-03"
       },
-      "nx": 0.496,
-      "ny": 0.752,
+      "nx": 0.519,
+      "ny": 0.733,
       "region": "Mariana County",
-      "area": "Pelican Valley"
+      "area": "Grassrivers"
     },
     {
       "id": "wp-assassin-nipper-38",
@@ -59346,7 +59963,7 @@
       "ny": 0.6085,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "1922 variant earned by finishing the puzzle at the end of a secret conspiracy trail (Easter egg 47).",
+      "guide": "1922 variant earned by finishing the puzzle at the end of a secret conspiracy trail (Easter egg 47). Pick it up beside the TV once the puzzle ends.",
       "stats": [
         {
           "label": "Category",
@@ -59482,7 +60099,7 @@
       "ny": 0.2633,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "1922 variant in a safe in a hidden bunker on Sharktooth Island, part of a secret conspiracy trail (Easter egg 47).",
+      "guide": "1922 variant in a safe in a hidden bunker on Sharktooth Island, part of a secret conspiracy trail (Easter egg 47). Restore the power inside; the bunker keypad is 010317 and the safe 2975.",
       "stats": [
         {
           "label": "Category",
@@ -59861,7 +60478,7 @@
       "ny": 0.4563,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Gold W-10 variant: once you've finished Tyrone's side jobs, he calls Jason over to his La Perle apartment to collect it.",
+      "guide": "Gold W-10 variant: about a day after you finish Tyrone's side jobs, he calls Jason over to his La Perle apartment to collect it. Tyrone then texts that he'll pay more for Narcotics you fence with him, the best Narcotics fence prices in the game.",
       "stats": [
         {
           "label": "Category",
@@ -60075,7 +60692,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "DW-9 variant offered as a reward after helping a costumed furry cornered by police, a random night encounter from about 9 PM to 4 AM. It usually appears on Miramar Dr, Crosstown, across from the chapter 3 apartment; some players find it on the waterside road in nearby Bayside instead. Offer him a ride straight away: standing around or driving off gets him shot and fails it for good. You can take up to $15,000 in cash instead of the gun.",
+      "guide": "DW-9 variant earned by helping a costumed furry cornered by police, a random night encounter from about 9 PM to 4 AM. It usually appears on Miramar Dr, Crosstown, across from the chapter 3 apartment, or on the road north-east of the vinyl record shop; some players find it on the waterside road in nearby Bayside instead. Offer him a ride straight away: standing around or driving off gets him shot. If you skip it, it can come back a few in-game days later. Drive him to his friend's parking garage, swap into the van waiting in the back corner (one of the group drives off in your vehicle as a decoy), then take the van to the hideout house without drawing the police. The reward offers up to $15,000 in cash or the gun; take the cash, then turn on the group to get the gun as well.",
       "stats": [
         {
           "label": "Category",
@@ -60576,7 +61193,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "556 variant leaning on a crate just inside a bunker in Big Pine, North Mariana County; enter from the southwest.",
+      "guide": "556 variant in the north-east corner of a bunker garage in Big Pine, North Mariana County, part of a secret conspiracy trail (Easter egg 47). The hatch code is on the tree just north of it; inside, restore the power and press the control-room button to open the garage.",
       "stats": [
         {
           "label": "Category",
@@ -60590,7 +61207,10 @@
       "area": "Big Pine",
       "region": "Mariana County",
       "nx": 0.3845,
-      "ny": 0.6084
+      "ny": 0.6084,
+      "guideLinks": {
+        "Easter egg 47": "ee-47"
+      }
     },
     {
       "id": "wp-grx-556",
@@ -64609,7 +65229,7 @@
       "region": "Kelly County",
       "guide": "A random animal encounter in the Kelly County countryside, from chapter 2. You choose how it ends.",
       "revealedTitle": "Tootsie the talking cow",
-      "revealedGuide": "A runaway show cow wanders the fields west of Ambrosia and south of Frogswater. The best chance is at the crossroads east of the Starlet Motel, then down the south road towards the orchard. Pet her and she whispers for help. Shoo her away to set her free, or lead her back to her farmer's truck for a small cash reward."
+      "revealedGuide": "A runaway show cow wanders the farmland around Emerald Springs, west of Ambrosia and south of Frogswater. The best chance is at the crossroads east of the Starlet Motel, then down the south road towards the orchard. Pet her and she whispers for help. Shoo her away to set her free, or lead her back to her farmer's truck for a $1,000 reward."
     },
     {
       "id": "ee-42",
@@ -64652,9 +65272,9 @@
       "category": "easter-eggs",
       "spoiler": true,
       "region": "Lummox County",
-      "guide": "A late-night scare on a back road in Lummox County. Go alone, between 1 and 4 AM. No reward.",
+      "guide": "A late-night scare on a back road in Lummox County. Go alone, between 1 and 4 AM. You can end it for a small reward.",
       "revealedTitle": "La Llorona, the ghost lady",
-      "revealedGuide": "Drive slowly, alone, between 1 and 4 AM on the road just north of Killtelligence Provisions. Your car starts acting up and a woman appears crawling on the road, then vanishes. Get out and call out to hear crying from the radio; get back in for a jump scare. The car stays haunted afterwards. No reward."
+      "revealedGuide": "Drive slowly, alone, between 1 and 4 AM on the road just north of Killtelligence Provisions. Your car starts acting up and a woman appears crawling on the road, then vanishes. Get out and call out to hear crying from the radio; get back in for a jump scare. The car stays haunted afterwards. In the final haunting it catches fire with her trapped inside: shoot through the window and she crawls free, which ends the haunting and raises your Focus. The car is lost either way."
     },
     {
       "id": "ee-46",
@@ -64667,7 +65287,7 @@
       "area": "Manifest Canyon",
       "guide": "A strange phone call at a fenced hilltop tower in Manifest Canyon. Come back a few days later to finish it. The reward is a free car.",
       "revealedTitle": "The cell-tower caller",
-      "revealedGuide": "Take the dirt track up to the fenced red-and-white cell tower with a hut, in the hills of Manifest Canyon south of Grayson. Walk up to the tower and an unknown woman calls, knowing far too much about Jason's past. The hut is locked at first: come back a few in-game days later (sleeping two days works) and it's open. Inside, a monitor shows code 6156, which opens Nancy's lock-up on the shore north-east of Grayson, holding Nancy's Crawler.",
+      "revealedGuide": "Take the dirt track up to the fenced red-and-white cell tower with a hut, in the hills of Manifest Canyon south of Grayson. Walk up to the tower and an unknown woman calls, knowing far too much about Jason's past. The hut is locked at first: come back a few in-game days later (sleeping two days works) and it's open. Inside, a monitor shows code 6156, which opens Nancy's lock-up on the shore north-east of Grayson, holding Nancy's Crawler. In the house next to the lock-up you'll find Nancy's body and a phone recording that explains how she met her end. A cabinet beside her shows another code, 7522; what it opens isn't known yet.",
       "guideLinks": {
         "Nancy's Crawler": "sv-10"
       }
@@ -64701,9 +65321,9 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Downtown",
-      "guide": "A conspiracy trail that starts at a memorial in Downtown Vice City and leads to hidden bunkers. Either character; guides differ on whether it opens from chapter 1 or chapter 3. The rewards include a tank and a permanent boost.",
+      "guide": "A conspiracy trail that starts at a memorial in Downtown Vice City and leads to hidden bunkers. Either character, in any chapter. The rewards include a tank and a permanent boost.",
       "revealedTitle": "President Russo's bunkers",
-      "revealedGuide": "By day, go to the IAA's Friends of Freedom memorial in Downtown and talk to the man on the wall about President Russo. He sends you to an apartment in Little Cuba, where a tape gives you a code. Bunker 1 is on Sharktooth Island, north of Waning Sands: keypad 010317, then safe 2975 for Russo's 1922. Bunker 2 is in the woods south of the highway near Big Pine, with its keypad code 085355 on a tree: inside are the Cold War 556 and a Hauners Ridgway tank. Finish the brainwashing puzzle (090607, then the password \"President Russo 0612\") for the Brainwasher 1922, a tattoo and a permanent maxed-out Focus.",
+      "revealedGuide": "By day, go to the IAA's Friends of Freedom memorial in Downtown and talk to the man on the wall about President Russo. He sends you to an apartment in Little Cuba, where a tape gives you a code. Bunker 1 is on Sharktooth Island, north of Waning Sands: keypad 010317, then safe 2975 for Russo's 1922. Bunker 2 is in the woods south of the highway near Big Pine, south-west of Richardson Hunting Supplies, with its keypad code 085355 on a tree: inside are the Cold War 556 and a Hauners Ridgway tank. Finish the brainwashing puzzle (090607, then the password \"President Russo 0612\"), at the computer pick Find the Source, use the clock to switch to the wrecked version of the place and answer the phone in the newly opened room on the right, then switch back, pick Break the Cycle and shoot Russo in the hallway. Back in the real world the Brainwasher 1922 is beside the TV, and you also get a tattoo and a permanent maxed-out Focus. Leave the tank until the trail is done: it may vanish after you drive it once.",
       "guideLinks": {
         "Friends of Freedom memorial": "wl-iaa-s-friends-of-freedom",
         "Russo's 1922": "wp-russos-1922",
@@ -64809,7 +65429,7 @@
       "area": "Waning Sands",
       "guide": "A night-time mystery spread across the Lake Bonner neighbourhood near Waning Sands. Bring a weapon.",
       "revealedTitle": "Killer Karen",
-      "revealedGuide": "Visit Lake Bonner after midnight in-game; the bodies only show up at night and a chime plays as you reach each one. Scene 1 is behind a house at the south end, by a wall daubed in red. Scene 2 is a house in the north with blood seeping from the garage; open the door. Scene 3 is a south-west house with a pool. Scene 4 appears after the third: a locked shipping container at the building site just outside the neighbourhood, opened with the Cut-Off Tool. Then go to the house at the north-west end of the street, enter by the side door and pick up the homeowners' association notebook to start the fight. Loot the room afterwards and you can take her motorbike."
+      "revealedGuide": "You need the Cut-Off Tool, which the story gives you in chapter 3, so get that far first. Visit Lake Bonner after midnight in-game; the bodies only show up at night and a chime plays as you reach each one. Scene 1 is behind a house at the south end, by a wall daubed in red. Scene 2 is a house in the north with blood seeping from the garage; open the door. Scene 3 is a south-west house with a pool. Scene 4 appears after the third: a locked shipping container at the building site just outside the neighbourhood, opened with the Cut-Off Tool. Then go to the house at the north-west end of the street, enter by the side door and pick up the homeowners' association notebook to start the fight; she comes at you with pepper spray, then a knife. Loot the room afterwards and you can take her motorbike, a Maibatsu Sanchez."
     },
     {
       "id": "ee-56",
@@ -64896,7 +65516,7 @@
       "area": "Belville",
       "guide": "A late-night encounter in the farmland just north of Belville. Go on foot and alone.",
       "revealedTitle": "The voice in the tall grass",
-      "revealedGuide": "Head into the sugar cane fields just north of Belville on foot, alone, between roughly 2:30 and 4:20 AM in-game. Fog rolls in and an unseen child starts calling you further into the cane; Focus mode shows where the voice is coming from. Follow it and she turns hostile, ending the encounter with a scream. Nothing to unlock."
+      "revealedGuide": "Head into the sugar cane fields just north of Belville on foot, alone, after 3 AM in-game (roughly 3:15 to 4:30). Fog rolls in and an unseen child starts calling you further into the cane; Focus mode shows where the voice is coming from. Follow it and she turns hostile, ending the encounter with a scream. Nothing to unlock."
     },
     {
       "id": "ee-61",
@@ -64920,7 +65540,7 @@
       "area": "Vice Beach",
       "guide": "Listen out on foot along a Vice Beach street lined with trees. It isn't marked on the map.",
       "revealedTitle": "The man in the sewer",
-      "revealedGuide": "On foot in Vice Beach, find the storm drain set into the kerb between two large trees, on a street with a green bike lane and a chain-link fence. Stand by it until a Strange Voice prompt appears: a No Flusher down in the sewer is searching for the DNA he flushed away, and ends up asking for his lawyer. Nothing to unlock."
+      "revealedGuide": "On foot in Vice Beach, find the storm drain set into the kerb between two large trees, on a street with a green bike lane and a chain-link fence. Stand by it until a Strange Voice prompt appears: a No Flusher down in the sewer is searching for the DNA he flushed away, and ends up asking for his lawyer. He can turn up under other drains too, including one by a gas station in La Perle. Nothing to unlock."
     },
     {
       "id": "ee-63",
@@ -65607,7 +66227,323 @@
       "region": "Vice-Dale County",
       "guide": "A random street crash in Vice City that turns into a shady money offer. Keep an eye on busy junctions.",
       "revealedTitle": "The insurance fraudster",
-      "revealedGuide": "Cruise busy junctions in Vice City (it has been seen in Balsero and Vice Beach) until a Sahara delivery truck slams into a car and sets it on fire. Pull the trapped driver out. Once he realises who hit him, he makes his burns look worse so he can sue, and asks you to back up his story for a bribe. Stay nearby after the chat and he phones a friend: you can play along for the bribe (about $10,000) or blackmail him for more (up to about $18,000). The money arrives by text and BuckMe a few in-game days later."
+      "revealedGuide": "Cruise busy junctions in Vice City (it has been seen in Balsero, Vice Beach and Belville, among others) until a Sahara delivery truck slams into a car and sets it on fire. Pull the trapped driver out. Once he realises who hit him, he makes his burns look worse so he can sue, and asks you to back up his story for a bribe. Stay nearby after the chat and he phones a friend: you can play along for the bribe (about $10,000) or blackmail him for more (up to about $18,000). The money arrives by text and BuckMe a few in-game days later."
+    },
+    {
+      "id": "ee-119",
+      "title": "Easter egg 119",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Peacock Estates",
+      "guide": "A guarded waterfront mansion in Peacock Estates, Vice City, tied to a real-world celebrity. Look, don't touch.",
+      "revealedTitle": "The Weeknd's mansion",
+      "revealedGuide": "A waterfront mansion in Peacock Estates, Vice City, linked to The Weeknd. Guards stand watch and a fleet of cars sits outside, but the house is closed: you can look at it from outside and that's all."
+    },
+    {
+      "id": "ee-120",
+      "title": "Easter egg 120",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A random encounter out at sea while you fish off Vice City's coast. No reward, just a story to watch.",
+      "revealedTitle": "The Finbuster pitch",
+      "revealedGuide": "Take a boat out into the ocean east of Ocean Beach (it has also been reported off Key Lento and Vice Beach) and start fishing. An inventor pulls up, mocks your technique and gives you a free trial of his $10,000 Finbuster gadget, which blows up a shoal of fish and two unlucky scuba divers. Dive down to recover it, and the Coast Guard turns up. To get away clean, choose to do the talking, lie, then blame an algae bloom: he bribes the officer with a watch. Other answers earn you a wanted level. There's no reward and you don't get to keep the gadget."
+    },
+    {
+      "id": "ee-121",
+      "title": "Easter egg 121",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "Think twice before stealing a certain red electric car in Vice City.",
+      "revealedTitle": "The self-driving getaway",
+      "revealedGuide": "Steal a red Coil Raiden (one has been found in Belville). Once you're in, the car locks its doors, takes over the steering and drives you straight to the police. Smash a window to get out before it delivers you."
+    },
+    {
+      "id": "ee-122",
+      "title": "Easter egg 122",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A night-time roadside encounter in south Kelly County that pays off if you meet the same man twice.",
+      "revealedTitle": "Bud the UFO believer",
+      "revealedGuide": "At night around Port Gellhorn and south Kelly County, look for Bud standing on the back of his pickup, shouting at the sky about UFOs. The first time, he drives off and leaves some beers behind. Meet him again on another night and a satellite comes crashing down: follow him to the crash site."
+    },
+    {
+      "id": "ee-123",
+      "title": "Easter egg 123",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A police raid on a house in Kelly County that isn't what it seems. Worth a look in the garage afterwards.",
+      "revealedTitle": "The cat litter raid",
+      "revealedGuide": "In Kelly County (reported around Ambrosia) you can come across a SWAT team storming a suspected drug house. The suspect turns out to be a woman who makes actual cat litter. Once things calm down, search her garage for a cash box worth a few hundred dollars."
+    },
+    {
+      "id": "ee-124",
+      "title": "Easter egg 124",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A group of locals on a Kelly County river bridge with a dare for you.",
+      "revealedTitle": "The bridge jump dare",
+      "revealedGuide": "On a river bridge in Kelly County (reported near Frogswater), some locals dare you to jump off into the river. Take the dare and they steal your vehicle while you're in the water: grab one of the quad bikes or bikes nearby and chase them down."
+    },
+    {
+      "id": "ee-125",
+      "title": "Easter egg 125",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A stranded mud racer in Kelly County needs a lift.",
+      "revealedTitle": "The mud racer's lift",
+      "revealedGuide": "In Kelly County, near the Thrillbilly Mud Club, a mud racer called Beefslap is stuck with a broken-down car. Give him a ride to the mud club, where you meet Sweat Juicy and play a football-throwing game with them."
+    },
+    {
+      "id": "ee-126",
+      "title": "Easter egg 126",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A street scene in Key Lento where someone refuses to come quietly.",
+      "revealedTitle": "Dancing on a cop car",
+      "revealedGuide": "In Key Lento, a man climbs onto a police car and dances on the roof to avoid arrest while the officers try to talk him down. It usually ends with him getting tasered and arrested. There's no reward: just watch, and don't get too close or the police may turn on you."
+    },
+    {
+      "id": "ee-127",
+      "title": "Easter egg 127",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "An influencer stunt in Vice City that goes wrong high above the traffic.",
+      "revealedTitle": "Caden O's overpass stunt",
+      "revealedGuide": "On a freeway overpass in Vice City (reported Downtown), influencer Caden O slips mid-stunt and ends up hanging off the edge. Try to pull him back up or leave him to it: the rescue can fail, and if he falls he drops about $100."
+    },
+    {
+      "id": "ee-128",
+      "title": "Easter egg 128",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A tourist photo op at a Key Lento landmark that ends badly.",
+      "revealedTitle": "Bros on the Wonder Whale",
+      "revealedGuide": "At the Wonder Whale in Key Lento, three tourists clambering on the statue ask you to take their photo. Before you can, a drunk sailor turns up and knocks them off with a harpoon. No reward, just the show."
+    },
+    {
+      "id": "ee-129",
+      "title": "Easter egg 129",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "guide": "A wildlife emergency in the Lummox County woods. Someone needs your help, or your gun.",
+      "revealedTitle": "The tourist and the bear",
+      "revealedGuide": "In the Lummox County woods (reported around Mount Kalaga and below the MacAlister Gold Mine), a black bear has a tourist cornered. Shoot the bear to save him and some money arrives later by BuckMe. Tell him to play dead and the bear mauls him. You can also just rob him for about $105 to $121."
+    },
+    {
+      "id": "ee-130",
+      "title": "Easter egg 130",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A street crime in Key Lento with an unlikely culprit.",
+      "revealedTitle": "The mobility scooter robber",
+      "revealedGuide": "Around Key Lento (it has several spots, including outside the gun shop), an old woman on a mobility scooter holds up a tourist and takes his wallet. Knock her off the scooter and hand the wallet back. There's no cash in it for you, just goodwill with the locals."
+    },
+    {
+      "id": "ee-131",
+      "title": "Easter egg 131",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "guide": "Smoke on the water off the southern keys. Worth a closer look by boat.",
+      "revealedTitle": "The exploding drug boat",
+      "revealedGuide": "Out at sea off the Keys (reported in the waters around Key Lento and Watson Bay), a burning boat blows up and leaves a few packages of cocaine floating at the wreck, each worth around $400. Grab them quickly, and watch out for a shark nearby."
+    },
+    {
+      "id": "ee-132",
+      "title": "Easter egg 132",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A stranded stranger in Ocean Beach needs a lift home, and some discretion.",
+      "revealedTitle": "Naked Gene",
+      "revealedGuide": "Around Ocean Beach, a naked man called Gene who has been robbed of everything asks you to drive him home. Lose the people chasing you on the way. At his house his wife confronts him: cover for him and he gives you a luxury watch, or tell her the truth and you get nothing."
+    },
+    {
+      "id": "ee-133",
+      "title": "Easter egg 133",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A stranger in Vice City with a bet about your grip.",
+      "revealedTitle": "The choke challenge",
+      "revealedGuide": "On foot in Vice City (reported in Bayside and on a grassy strip by a beach promenade), a man bets you $1,000 that you can't choke him out. Hold the chokehold until he taps out and the $1,000 is yours."
+    },
+    {
+      "id": "ee-134",
+      "title": "Easter egg 134",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A chatty fitness fanatic in a small Ocean Beach park.",
+      "revealedTitle": "The former AI CEO",
+      "revealedGuide": "In a small park by Ocean Beach, near Vice Beach, a man working out tells anyone nearby that he used to be the CEO of an AI company. Just listen in: there's no reward."
+    },
+    {
+      "id": "ee-135",
+      "title": "Easter egg 135",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "A woman in a dressing gown flags you down on a Kelly County road and begs for help at her farmhouse.",
+      "revealedTitle": "The woman in the dressing gown",
+      "revealedGuide": "Driving through Kelly County, you may be flagged down by a tearful woman in a dressing gown. She says there's been an accident and she can't lift her husband, Ronny, on her own. Follow her back to the farmhouse to find out what really happened, and expect to be asked to help get him down to the river."
+    },
+    {
+      "id": "ee-136",
+      "title": "Easter egg 136",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Stockyard",
+      "guide": "A secret at the Electric Fang tattoo parlour in Stockyard. Visit at night. Ultimate Edition only.",
+      "revealedTitle": "The Electric Fang arcade secret",
+      "revealedGuide": "Ultimate Edition only. At the Electric Fang tattoo parlour in Stockyard, play the arcade cabinet in the back room at night. The room lights up in neon and a butterfly back tattoo unlocks in the shop. Apply it, then play the cabinet again on a later night to earn a free T-shirt from Stock 305."
+    },
+    {
+      "id": "ee-137",
+      "title": "Easter egg 137",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Bluegrass",
+      "guide": "A locked warehouse in Bluegrass that rewards a little persistence. From chapter 2.",
+      "revealedTitle": "The Bluegrass weapons warehouse",
+      "revealedGuide": "In Bluegrass, at a construction site under the railway bridge, a hangar-like warehouse has a big blue sliding door. Stand at it and keep switching between Jason and Lucia until it opens. That needs free character switching, so do it from chapter 2 and before chapter 4. Inside is a stash of about a dozen guns plus knives, grenades and body armour, and it's said to restock daily."
+    },
+    {
+      "id": "ee-138",
+      "title": "Easter egg 138",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "Two men in the Grassrivers with a van stuck in the mud, and something restless in the back.",
+      "revealedTitle": "The tiger in the van",
+      "revealedGuide": "On a back road in the Grassrivers, near Pelican Valley and Cottonmouth Lake, two men are standing by a dark van stuck in the mud, and you can hear growling from inside. Push the van free and talk to the driver for a small reward. Or open the back doors: a Bengal tiger jumps out and goes for the men. It may also turn up elsewhere in the Keys."
+    },
+    {
+      "id": "ee-139",
+      "title": "Easter egg 139",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "A rusting wreck in the mangroves by Cottonmouth Lake that's worth checking more than once.",
+      "revealedTitle": "The Cottonmouth Lake wreck",
+      "revealedGuide": "A rusted, half-sunk car sits in the mangroves at Cottonmouth Lake, south of Hamlet. The first visit gives you a shotgun, and there are three bags of cocaine inside. Walk a short way off and come back and the bags reportedly reappear, so park something with storage nearby and sell the haul to a fence. This may have been patched."
+    },
+    {
+      "id": "ee-140",
+      "title": "Easter egg 140",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "A stranded driver on a Key Lento highway needs a lift and a favour.",
+      "revealedTitle": "Alan's missing wife",
+      "revealedGuide": "On the north-east stretch of the Sunbelt Highway in Key Lento, by a gift shop, Alan's car has broken down. Drive him to La Medusa and look for a red pickup on Dolphin Drive: he finds his wife Janet at a pool party there. Follow him out afterwards and ask about your money to get $300. Don't start a fight with the men at the party or you may lose the reward."
+    },
+    {
+      "id": "ee-141",
+      "title": "Easter egg 141",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "A rooftop seat in Ambrosia with a view worth waiting up for. Go after midnight.",
+      "revealedTitle": "The Spaceship House flyover",
+      "revealedGuide": "At the Spaceship House on the west side of Ambrosia, climb the ladder at the back after midnight and sit in the lawn chair on the roof. The street lights go out one by one and a UFO passes over the town. No reward, just the show."
+    },
+    {
+      "id": "ee-142",
+      "title": "Easter egg 142",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Hamlet",
+      "guide": "A sitcom nod on a car you deal with early in the story, in Hamlet.",
+      "revealedTitle": "The ASSMAN plate",
+      "revealedGuide": "During a chapter 1 mission at the police impound in Hamlet, check the rear plate on the red Imponte Phoenix: it reads ASSMAN, a nod to Seinfeld. No reward."
+    },
+    {
+      "id": "ee-143",
+      "title": "Easter egg 143",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "A nod to an old game on a motel door in Port Gellhorn.",
+      "revealedTitle": "The Love Fist sticker",
+      "revealedGuide": "On a door at the Starlet Motel in Port Gellhorn there's a Love Fist sticker, the band from GTA Vice City. No reward."
+    },
+    {
+      "id": "ee-144",
+      "title": "Easter egg 144",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Grassrivers",
+      "guide": "A curious headline on a table somewhere in the Grassrivers swamps.",
+      "revealedTitle": "The aliens newspaper",
+      "revealedGuide": "In one of the swamp shacks in the Grassrivers, a newspaper on a table carries an alien headline, a nod to a GTA V trailer. Sources don't say which shack, so check the tables as you explore. No reward."
+    },
+    {
+      "id": "ee-145",
+      "title": "Easter egg 145",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A familiar face from an earlier game turns up in an Ocean Beach club during the story. Chapter 4.",
+      "revealedTitle": "Jimmy De Santa's cameo",
+      "revealedGuide": "In a chapter 4 story mission at Club VYB, inside the Doigt d'Or hotel in Ocean Beach, you seat VIP guests in the queue. One of them is Jimmy De Santa from GTA V, who offers $35,000 for a table. Pick him and you get an extra scene with him later in the night."
+    },
+    {
+      "id": "ee-146",
+      "title": "Easter egg 146",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Starfish Island",
+      "guide": "A gated waterfront mansion here is styled on a real music star's home.",
+      "revealedTitle": "Rick Ross's mansion",
+      "revealedGuide": "On the south side of Starfish Island's inner loop, the big estate facing the water is modelled on rapper Rick Ross's Florida mansion: look for the teal pool and the glass back wall. You can't go inside. It's a different house from the Vercetti lookalike at the north-east turnaround."
+    },
+    {
+      "id": "ee-147",
+      "title": "Easter egg 147",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "guide": "A News app story from chapter 2 nods to a character from an earlier game.",
+      "revealedTitle": "Madd Dogg's yacht",
+      "revealedGuide": "From chapter 2, a Vice City Horn story in the News app says Madd Dogg, the rapper from GTA San Andreas, has bought a wrecked container ship in Okchiloha Bay to turn it into a yacht called the Queen Vanessa."
+    },
+    {
+      "id": "ee-148",
+      "title": "Easter egg 148",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "guide": "A random street event that ends with a nod to an earlier game.",
+      "revealedTitle": "The San Andreas shout-out",
+      "revealedGuide": "During a random convenience-store robbery event, the clerk who was just robbed may ask to hold your gun. Hand it over and he shouts out Madd Dogg and OG Loc, the rappers from GTA San Andreas. There's no fixed store, and you get a small payout of around $300."
     },
     {
       "id": "mu-1",
@@ -67022,7 +67958,8 @@
           "sf-52",
           "sf-53",
           "sf-55",
-          "sf-51"
+          "sf-51",
+          "sf-47"
         ]
       },
       "tr-21": {
