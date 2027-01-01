@@ -1,5 +1,5 @@
 {
-  "version": 220,
+  "version": 221,
   "ads": {
     "rewarded": true,
     "interstitial": true,
@@ -1344,9 +1344,9 @@
         }
       ],
       "revealedTitle": "This Was No Boat Accident",
-      "revealedGuide": "Finish Kenton's final mission, Maritime Disputes, at the end of his treasure diving strand. He calls shortly after the chapter 1 mission Island Dreams: dive the wrecks he marks, dig up the treasure with the metal detector and hand it in. He's away for a stretch after chapter 1 and texts Jason again in chapter 2 or 3 (calling Brian as Jason in chapter 2 can speed that up), so nothing is missed. The final mission also gives you the Rugger Fortune boat. Still open after the story.",
+      "revealedGuide": "Finish Kenton's final mission, Maritime Dispute, at the end of his treasure diving strand. He calls shortly after the chapter 1 mission Island Dreams: dive the wrecks he marks, dig up the treasure with the metal detector and hand it in. He's away for a stretch after chapter 1 and texts Jason again in chapter 2 or 3 (calling Brian as Jason in chapter 2 can speed that up), so nothing is missed. The final mission also gives you the Rugger Fortune boat. Still open after the story.",
       "guideLinks": {
-        "Maritime Disputes": "sf-41",
+        "Maritime Dispute": "sf-41",
         "Island Dreams": "ms-009",
         "Rugger Fortune": "vh-rugger-fortune"
       }
@@ -3394,7 +3394,7 @@
       "guide": "Strangers & Freaks side mission, strand 5. Unlocks in chapter 2.",
       "revealedTitle": "Veteran Hunted",
       "revealedGivenBy": "Bret",
-      "revealedGuide": "Bret's strand, mission 1 of 2. Unlocks in chapter 2. Counts towards the Strangers & Freaks trophy. Jason only. Bret is in the far north of Lummox County. Jason has to go alone, and the kill needs a single shot to the heart or head. Press L3+R3 to follow the scent trail, and study the deer before you shoot. Pays $500 and a unique SMG, which you can take back out of any Ammu-Nation weapons locker.",
+      "revealedGuide": "Bret's strand, mission 1 of 2. Unlocks in chapter 2. Not confirmed to count towards the Strangers & Freaks trophy. Jason only. Bret is in the far north of Lummox County. Jason has to go alone, and the kill needs a single shot to the heart or head. Press L3+R3 to follow the scent trail, and study the deer before you shoot. Pays $500 and a unique SMG, which you can take back out of any Ammu-Nation weapons locker.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
       },
@@ -3409,9 +3409,9 @@
       "givenBy": "Strand 05",
       "spoiler": true,
       "guide": "Strangers & Freaks side mission, strand 5. Unlocks in chapter 2.",
-      "revealedTitle": "Bret's Hunting Decks",
+      "revealedTitle": "Bret's Target Decks",
       "revealedGivenBy": "Bret",
-      "revealedGuide": "Bret's strand, mission 2 of 2. Unlocks in chapter 2. Counts towards the Strangers & Freaks trophy. Finish Bret's hunting target decks.",
+      "revealedGuide": "Bret's strand, mission 2 of 2. Unlocks in chapter 2. Not confirmed to count towards the Strangers & Freaks trophy. Finish Bret's hunting target decks.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Bret's hunting target decks": "category:bret-decks"
@@ -3903,8 +3903,8 @@
       "id": "sf-35",
       "title": "Side mission 35",
       "category": "stranger-missions",
-      "region": "Kelly County",
-      "area": "Buckskin Swamp",
+      "region": "Leonard County",
+      "area": "Waning Sands",
       "chapter": 4,
       "givenBy": "Strand 14",
       "spoiler": true,
@@ -3947,7 +3947,8 @@
       "revealedGuide": "Pilot Pete's strand, mission 2 of 5. Unlocks in chapter 4. Counts towards the Strangers & Freaks trophy. Jason only. Land the seaplane next to the supplier. You get 7 drops in about 2 hours; red circles bring a wanted level. Pays $20,000.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25"
-      }
+      },
+      "region": "Kelly County"
     },
     {
       "id": "sf-37",
@@ -4020,7 +4021,7 @@
       "guide": "Strangers & Freaks side mission, strand 15. Unlocks in chapter 1.",
       "revealedTitle": "Search the Dive Sites",
       "revealedGivenBy": "Kenton",
-      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, Kenton asks you back to his shop (Check in with Kenton), and then sends you to the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Disputes. Doesn't count towards the Strangers & Freaks trophy.",
+      "revealedGuide": "Kenton's strand, the treasure dives. Unlocks in chapter 1: Kenton calls shortly after Island Dreams and shows up as KR at his shop in Key Lento. Dive the wrecks he marks, find the treasure with the metal detector and sell it at his counter. The first three are Nuestra Señora del Ocio, de la Noche and de la Ética Laxa; once they're clear, Kenton asks you back to his shop (Check in with Kenton), and then sends you to the next three: Nuestra Señora Lujuriosa, Urca de Cinco Torres and Urca de Santa Sierra. After those he adds two dive sites: Belpoint Strait and the Bobcat Dive Site in Leonida Bay. He's away for a while after chapter 1 and texts Jason again in chapter 2 or 3; calling Brian as Jason in chapter 2 can speed that up. A wreck only counts once you've found everything there. The Kenton sets list has every treasure and where to search. Leads to his final mission, Maritime Dispute. Doesn't count towards the Strangers & Freaks trophy.",
       "guideLinks": {
         "Strangers & Freaks": "tr-25",
         "Island Dreams": "ms-009",
@@ -4033,7 +4034,7 @@
         "Belpoint Strait": "kw-7-01",
         "Bobcat Dive Site": "kw-8-01",
         "Kenton sets list": "category:kenton-sets",
-        "Maritime Disputes": "sf-41",
+        "Maritime Dispute": "sf-41",
         "Check in with Kenton": "sf-62"
       },
       "areas": [
@@ -4110,7 +4111,7 @@
       "givenBy": "Strand 15",
       "spoiler": true,
       "guide": "Strangers & Freaks side mission, strand 15. Comes after the strand's earlier mission.",
-      "revealedTitle": "Maritime Disputes",
+      "revealedTitle": "Maritime Dispute",
       "revealedGivenBy": "Kenton",
       "revealedGuide": "Kenton's strand, the final mission, after his treasure dives. Finishing it unlocks the This Was No Boat Accident trophy and gives you the Rugger Fortune, a second dive boat alongside Kenton's Huntress at Island Dreams. Guides describe it as a showdown at sea. It opens in chapter 3, once you've done at least 3 dive sites and checked in with Kenton: he gets in touch with Jason later in the chapter, and you start it at his shop. Doesn't count towards the Strangers & Freaks trophy. Still open after the story.",
       "guideLinks": {
@@ -4674,6 +4675,38 @@
       "guide": "Strangers & Freaks side mission, strand 9. Unlocks in chapter 4.",
       "revealedTitle": "That's Where The Money Is…",
       "revealedGuide": "Yasmani's strand. Unlocks in chapter 4 after VCIA Takedown and starts at Cafe Orquidea in Ocean Beach. Tail the security van and then the guard, rob the vault and shake off the police. Pays about $80,000, earns A Classic Blitz Play and opens up the large bank vaults for Maximum Withdrawal. Doesn't count towards the Strangers & Freaks trophy."
+    },
+    {
+      "id": "sf-68",
+      "title": "Side mission 68",
+      "category": "stranger-missions",
+      "region": "Mariana County",
+      "area": "Capri",
+      "chapter": 3,
+      "givenBy": "Strand 26",
+      "spoiler": true,
+      "guide": "Strangers & Freaks side mission, strand 26. Unlocks in chapter 3.",
+      "revealedTitle": "By Invitation Only",
+      "revealedGivenBy": "Capri Police",
+      "revealedGuide": "Capri Police's hidden mission. From chapter 3, in Capri's town centre, police hassle a gold-painted street performer by the pavilion near the Bean Machine: stay and get arrested, or surrender to Capri cops at one or two stars. Instead of being busted, you wake up in a cage. Kick it open, take your gear and the shotgun from the SUV, then shoot the officers (it doesn't hurt your criminal profile). Grab the keys, free the other prisoners and leave. Earns the CPD Moreland 850 and counts towards the Strangers & Freaks trophy.",
+      "guideLinks": {
+        "Strangers & Freaks": "tr-25",
+        "CPD Moreland 850": "wp-cpd-moreland-850"
+      }
+    },
+    {
+      "id": "sf-69",
+      "title": "Side mission 69",
+      "category": "stranger-missions",
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "chapter": 2,
+      "givenBy": "Strand 27",
+      "spoiler": true,
+      "guide": "Strangers & Freaks side mission, strand 27. Unlocks in chapter 2.",
+      "revealedTitle": "One For the Road",
+      "revealedGivenBy": "Sal",
+      "revealedGuide": "Sal's hidden mission. From chapter 2, when you're alone in Port Gellhorn, a gunshot can ring out beside a building: use Focus to find the wounded Sal. It won't start while the Kingpin Bowling robbery is on cooldown. Buy and equip a Duke 556 at the Ammu-Nation in north-west Port Gellhorn, go to Kingpin Bowling, talk to the two guards, protect Sal and take out Booker, then drive Sal home to the south of town. His Chino waits in the garage there."
     },
     {
       "id": "tk-optional-tasks",
@@ -6675,11 +6708,11 @@
       "category": "cards",
       "subgroup": "Vice City Club De Futbol",
       "spoiler": true,
-      "nx": 0.7462,
-      "ny": 0.4688,
+      "nx": 0.744,
+      "ny": 0.469,
       "region": "Vice-Dale County",
       "area": "Ocean Beach",
-      "guide": "Ocean Beach waterfront: the room on the top floor, with the card on a table."
+      "guide": "Adella Whittaker Condominium on Cabega St, Ocean Beach: fifth (top) floor, in the south-east corner apartment. The card is on the desk in the storage closet."
     },
     {
       "id": "cd-04-18",
@@ -20651,13 +20684,13 @@
     },
     {
       "id": "wt-11",
-      "title": "B&G Ark Royal Quantum",
+      "title": "B&G Ark Royal Quantum (Titanium & Gray)",
       "category": "watches",
       "subgroup": "Mariana County",
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Lucia only. In the house of a man lost in a VR game, just north-west of Manatee's Rest in Key Lento: open the safe in the hallway by the bathroom and the watch is inside. Save before you go in, and look for the house with the garage shut and the front door left ajar. His house isn't always the same one: it can also be near Key Lento Marina or on Reservoir St in Ambrosia. If he isn't there, reload and try again.",
+      "guide": "Lucia only. In the house of a man lost in a VR game, just north-west of Manatee's Rest in Key Lento: open the safe in the hallway by the bathroom and the watch is inside. Save before you go in, and look for the house with the garage shut and the front door left ajar. His house isn't always the same one: it can also be near Key Lento Marina or on Reservoir St in Ambrosia. If he isn't there, reload and try again. It can also be one of three houses close together in Capri (Fortuna St, Cassia St or Bayview Ave). The watch is only in the safe when he's home.",
       "areas": [
         {
           "nx": 0.5376,
@@ -20851,13 +20884,13 @@
     },
     {
       "id": "wt-24",
-      "title": "B&G Ark Royal Ashore (Silver)",
+      "title": "B&G Ark Royal Ashore Chrono (Platinum & White)",
       "category": "watches",
       "nx": 0.7658,
       "ny": 0.6094,
       "subgroup": "Vice-Dale County",
       "spoiler": true,
-      "guide": "A random event, not a fixed spot: in the morning, playing solo as Lucia, follow the barking dog on the south-east beach of Dalton Island, near the Catterline Residence.",
+      "guide": "Lucia only, solo. A random beach camp rather than a fixed spot: the watch lies in the sand among some litter by the bushes. Spots the main guides agree on are the south-east beach of Dalton Island near the Catterline Residence, the north end of Washington Beach against a white wall, and under the trees at the back of Ocean Beach; other beaches are possible too. A barking dog sometimes leads you there, but you don't need it. Mornings are the usual time. If the camp isn't there, leave the area and come back, or reload.",
       "region": "Vice-Dale County",
       "area": "Dalton Island"
     },
@@ -20888,7 +20921,7 @@
     },
     {
       "id": "wt-27",
-      "title": "Novak Laurent Argonaut",
+      "title": "Novak Laurent Argonaut (Haute Fantaisie)",
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
@@ -20900,7 +20933,7 @@
     },
     {
       "id": "wt-28",
-      "title": "Crowex Ambassador",
+      "title": "Crowex Ambassador (Diamonds & Gold)",
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
@@ -20915,7 +20948,7 @@
     },
     {
       "id": "wt-29",
-      "title": "B&G Ark Royal Ashore Chrono",
+      "title": "B&G Ark Royal Ashore Chrono (Rose Gold)",
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
@@ -20932,7 +20965,7 @@
     },
     {
       "id": "wt-30",
-      "title": "Crowex Ambassador",
+      "title": "Crowex Ambassador (Rose Gold)",
       "category": "watches",
       "subgroup": "Vice-Dale County",
       "spoiler": true,
@@ -20955,7 +20988,7 @@
       "spoiler": true,
       "guide": "In the office safe at Augie's Accounting Solutions on NW 8th St, where Rockridge meets Crosstown. Intimidate the staff first; the safe sits on a cabinet in the back office behind reception.",
       "region": "Vice-Dale County",
-      "area": "Crosstown"
+      "area": "Rockridge"
     },
     {
       "id": "wt-32",
@@ -21238,7 +21271,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "A tattoo magazine for Jason in western Grayson: follow the black ghost cat to the locked Benson office building north-east of the bait shop, the one covered in strange markings. The magazine is under the desk inside. Complete Easter egg 35 first, or the magazine is not there.",
+      "guide": "A tattoo magazine for Jason in western Grayson: follow the black ghost cat to the locked Benson office building north-east of the bait shop, the one covered in strange markings. The magazine is under the desk inside. The office only opens partway through Easter egg 35, once you've seen the cat twice, so the magazine comes before the cemetery.",
       "guideLinks": {
         "Easter egg 35": "ee-35"
       },
@@ -47603,7 +47636,7 @@
       "category": "vehicles",
       "subgroup": "Supercars",
       "spoiler": true,
-      "guide": "Supercar in the game's Vehicles log. It's the last car on Randy's Wish List, parked on Dalton Island."
+      "guide": "Supercar in the game's Vehicles log. It's the last car on Randy's Wish List, parked on Dalton Island. It can also turn up at random on a car-carrier truck in the dirt lot just south of Boone Speedway in Hamlet, near a yellow SCOOP container; save and reload if it isn't there. Registering it costs $100,000."
     },
     {
       "id": "vh-more-supercars",
@@ -48668,7 +48701,7 @@
       "category": "vehicles",
       "subgroup": "Utility vehicles",
       "spoiler": true,
-      "guide": "Utility vehicle in the game's Vehicles log."
+      "guide": "Utility vehicle. A golf cart found in northern Capri, for example outside Rusty Town, and around Waning Sands."
     },
     {
       "id": "vh-32-vapid-golfer",
@@ -49135,7 +49168,9 @@
       "category": "vehicles",
       "subgroup": "Military vehicles",
       "spoiler": true,
-      "guide": "Military vehicle in the game's Vehicles log."
+      "guide": "Military vehicle. An armoured car waiting in the vehicle bay of a hidden site in Grassrivers, at the end of the conspiracy trail that starts at a memorial in Downtown Vice City. It can't be stored in a garage.",
+      "region": "Mariana County",
+      "area": "Grassrivers"
     },
     {
       "id": "vh-more-military-vehicles",
@@ -50933,7 +50968,7 @@
       "category": "vehicles",
       "subgroup": "Watercraft",
       "spoiler": true,
-      "guide": "Watercraft in the game's Vehicles log.",
+      "guide": "Watercraft. Often moored at docks; look around Key Lento, for example behind the Tiki Touchdown bar.",
       "stats": [
         {
           "label": "Category",
@@ -50960,7 +50995,7 @@
     },
     {
       "id": "vh-dinka-marquis",
-      "title": "Dinka Marquis",
+      "title": "Calder Marquis",
       "category": "vehicles",
       "subgroup": "Watercraft",
       "spoiler": true,
@@ -51290,7 +51325,7 @@
       "category": "vehicles",
       "subgroup": "Aircraft",
       "spoiler": true,
-      "guide": "Aircraft in the game's Vehicles log."
+      "guide": "Aircraft. A helicopter often found on the helipad on the west side of the Crude Islands oil platform; also seen around Vice City and Vice Beach."
     },
     {
       "id": "vh-buckingham-volatus",
@@ -51298,7 +51333,7 @@
       "category": "vehicles",
       "subgroup": "Aircraft",
       "spoiler": true,
-      "guide": "Aircraft in the game's Vehicles log."
+      "guide": "Aircraft. A helicopter that usually sits on the Coast Guard Station helipad at Port Gellhorn; also seen around Vice City."
     },
     {
       "id": "vh-more-aircraft",
@@ -51467,7 +51502,7 @@
       "ny": 0.2725,
       "region": "Kelly County",
       "area": "North Kelly County",
-      "guide": "North of the Thrillbilly Mud Club: parked by the river. It's a black and red buggy; save and reload if it isn't there."
+      "guide": "On the far riverbank opposite the Thrillbilly Mud Club, next to a big leaning tree. It's a black and red buggy, left unlocked; save and reload if it isn't there."
     },
     {
       "id": "sv-14",
@@ -51924,7 +51959,7 @@
       "ny": 0.3292,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: outside the run-down La Cascara Motel on the beachfront."
+      "guide": "Port Gellhorn: parked out front of the run-down La Cascara Motel on the beachfront, the Kolts & Associates gang operation on the west side of town. It's a red and black muscle car and one of the hideout's key valuables."
     },
     {
       "id": "sv-52",
@@ -52008,7 +52043,7 @@
       "ny": 0.6612,
       "region": "Vice-Dale County",
       "area": "Peacock Estates",
-      "guide": "Peacock Estates: in the garage of a big mansion on the south side. The mansion is on Palladia Ln. Break open the garage door; you'll need the Key Cloner (from Randy in chapter 3) to take the car. It has an Advanced Tracker, so a Pay 'n' Spray will only register it after Randy's call once you've delivered his Mamba GT; registration is $87,400. Only its tyres are bulletproof."
+      "guide": "Peacock Estates: in the garage of the big bell-tower mansion that a chapter 3 story mission takes you to, the same garage as the Candy Suxxx Bat. Break open the garage door; you'll need the Key Cloner (from Randy in chapter 3) to take the car. It has an Advanced Tracker, so a Pay 'n' Spray will only register it after Randy's call once you've delivered his Mamba GT; registration is $87,400. Only its tyres are bulletproof."
     },
     {
       "id": "sv-59",
@@ -52092,7 +52127,7 @@
       "ny": 0.1882,
       "region": "Lummox County",
       "area": "Grayson",
-      "guide": "Grayson: a green motorcycle parked behind a house, right next to the Third Eye Youga."
+      "guide": "Grayson: a green motorcycle on the grass behind a house at the cliff edge, beside a small doghouse, right next to the Third Eye Youga. It's sometimes missing, so save and reload until it appears."
     },
     {
       "id": "sv-66",
@@ -52461,7 +52496,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Port Gellhorn",
-      "guide": "Port Gellhorn: in a garage on the north-east side of town. It's a purple truck.",
+      "guide": "Port Gellhorn: a purple truck in a garage on the north-east side of town; the garage door is left half open. It's sometimes missing, so save and reload until it appears.",
       "nx": 0.388,
       "ny": 0.3031
     },
@@ -52550,7 +52585,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Capri",
-      "guide": "Capri: a custom-painted Buckingham Windsor Drop outside a luxury home.",
+      "guide": "Capri: a custom-painted Buckingham Windsor Drop outside a luxury villa in northern Capri. The owner sometimes drives off in it, so if it's gone, save and reload or come back later.",
       "nx": 0.2994,
       "ny": 0.4996
     },
@@ -52694,7 +52729,7 @@
       "spoiler": true,
       "region": "Mariana County",
       "area": "Key Lento",
-      "guide": "Key Lento: yard of a house in the northern part of Key Lento, on its east side.",
+      "guide": "Key Lento: a grey muscle car in front of a small red house on the east side of the island, in its northern part.",
       "nx": 0.5586,
       "ny": 0.8205
     },
@@ -52793,7 +52828,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Gellhorn",
-      "guide": "Gellhorn: a drift-tuned Elegy in the raceway garage. Walk into the garage and take it.",
+      "guide": "Gellhorn: a blue drift-tuned Elegy in the garage north-west of the Port Gellhorn Raceway. Open the garage door, walk in and take it.",
       "nx": 0.333,
       "ny": 0.402
     },
@@ -53275,7 +53310,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "Stockyard",
-      "guide": "Stockyard: near a studio.",
+      "guide": "Stockyard: parked outside the Sound4Sound recording studio.",
       "areas": [
         {
           "nx": 0.651,
@@ -53632,7 +53667,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "South Kelly County",
-      "guide": "South Kelly County: in the garage of a gas station shop; get in through the store."
+      "guide": "South Kelly County: a pink dirt bike in the garage of a gas station shop. Get in through the store, or break in through the white door at the back of the gas station."
     },
     {
       "id": "sv-179",
@@ -53985,7 +54020,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: parked outside Jacob's Tavern."
+      "guide": "Millport: parked beside Jacob's Tavern. Registering it costs $7,000."
     },
     {
       "id": "sv-203",
@@ -54217,7 +54252,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "Ambrosia",
-      "guide": "Ambrosia: in a garage in the north of town, near the Blood Sugar tattoo parlour."
+      "guide": "Ambrosia: a plain-looking demolition car by the Blood Sugar tattoo parlour in the north of town. It stands behind the chain-link fence by the street, not inside the locked garage. Save and reload if it's missing."
     },
     {
       "id": "sv-219",
@@ -54394,7 +54429,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Millport",
-      "guide": "Millport: inside a cargo container; you need the lock cutter to open it.",
+      "guide": "Millport: inside a yellow cargo container wedged between a red one and a green one. Shove the green bins and wooden pallets aside with a vehicle, then cut the red lock with the Cut-Off Tool.",
       "areas": [
         {
           "nx": 0.6091,
@@ -54483,7 +54518,7 @@
       "spoiler": true,
       "region": "Lummox County",
       "area": "Kalaga National Park",
-      "guide": "Mount Kalaga: inside a shipping container."
+      "guide": "Mount Kalaga: locked in a yellow SCOOP shipping container on a trail loop east of the highway near Grayson. Cut the padlock with the Cut-Off Tool, which the story gives you in chapter 3."
     },
     {
       "id": "sv-237",
@@ -54551,7 +54586,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Mount Hailes Country Club",
-      "guide": "Mount Hailes Country Club, Waning Sands: a gold golf cart parked at the club.",
+      "guide": "Mount Hailes Country Club, Waning Sands: a gold golf cart plugged into an electric charging point at the club.",
       "areas": [
         {
           "nx": 0.6154,
@@ -54717,7 +54752,7 @@
       "spoiler": true,
       "region": "Leonard County",
       "area": "Waning Sands",
-      "guide": "Waning Sands: parked in Dwindle Wood (Oldwood), a custom lowrider-style scooter."
+      "guide": "Waning Sands: a purple custom lowrider-style mobility scooter by an apartment door in the Dwindle Wood retirement community on Vinewood Beach."
     },
     {
       "id": "sv-254",
@@ -54836,7 +54871,7 @@
       "spoiler": true,
       "region": "Kelly County",
       "area": "North Kelly County",
-      "guide": "North Kelly County: a plane at the airstrip."
+      "guide": "North Kelly County: a specially painted crop duster parked at the airstrip. If it isn't there, save and reload."
     },
     {
       "id": "sv-262",
@@ -54877,7 +54912,7 @@
       "spoiler": true,
       "region": "Vice-Dale County",
       "area": "La Perle",
-      "guide": "La Perle: comes from the story, then left in the alley behind the Pay'n'Spray."
+      "guide": "La Perle: a reward from chapter 4, through an optional mission that opens once one of the story's mission strands is finished. After that it's left in the alley behind the Pay'n'Spray."
     },
     {
       "id": "sv-265",
@@ -60972,7 +61007,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "W-10 variant at a crime scene in a second-floor room of the Sunlite Motel on Shore Drive, Ocean Beach; take the stairs under the red awning and look for the bloodied doorway. The scene is timed: go around midday (roughly 12:00 to 14:00), ideally alone, try the locked door by the glass-block window, then walk the upstairs walkway, go down the far stairs and follow the passage to the street. Once a red convertible drives off and leaves a body behind, go back up: the door is open and the gun is on the floor inside.",
+      "guide": "W-10 variant at a crime scene in a second-floor room of the Sunlite Motel on Shore Drive, Ocean Beach, across from the beach gym. Go between 12:00 and 13:00 (it sometimes still works until about 14:00), alone, and don't park at the kerb outside the diner. Take the stairs under the red awning and try the locked door by the glass-block window, walk the upstairs walkway, go down the far stairs and follow the passage back to the street. A shooting plays out and a red convertible drives off, leaving a body behind (scan the lowrider first if you want it for the vehicle log). Go back up: the door is open and the gun is on the floor. Take it before you leave, as you can't get back into the room later.",
       "stats": [
         {
           "label": "Category",
@@ -61237,7 +61272,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "DW-9 variant earned by helping a costumed furry cornered by police, a random night encounter from about 9 PM to 4 AM. It usually appears on Miramar Dr, Crosstown, across from the chapter 3 apartment, or on the road north-east of the vinyl record shop; some players find it on the waterside road in nearby Bayside instead. Offer him a ride straight away: standing around or driving off gets him shot. If you skip it, it can come back a few in-game days later. Drive him to his friend's parking garage, swap into the van waiting in the back corner (one of the group drives off in your vehicle as a decoy), then take the van to the hideout house without drawing the police. The reward offers up to $15,000 in cash or the gun; take the cash, then turn on the group to get the gun as well.",
+      "guide": "Missable. DW-9 variant earned by helping a costumed furry cornered by police, a random night encounter (one guide says in any chapter), roughly 9 PM to 4 AM. It usually appears on Miramar Dr, Crosstown, across from the chapter 3 apartment, or on the road north-east of the vinyl record shop; some players find it on the waterside road in nearby Bayside instead. Offer him a ride straight away: talking without offering one, waiting or driving off gets him shot, and then it's gone for good. If you never go near him, it can come back a few in-game days later. Drive him to his friend's parking garage, swap into the van in the back corner (one of the group drives off in your vehicle as a decoy), then take the van to the hideout house without drawing the police. At the end you choose between cash and the gun: the gun only comes from this mission, so pick it. One guide says you can also take the cash and then kill the group to get both.",
       "stats": [
         {
           "label": "Category",
@@ -61256,7 +61291,8 @@
           "ny": 0.4749,
           "r": 0.0165
         }
-      ]
+      ],
+      "missable": true
     },
     {
       "id": "wp-crabshack-vf5",
@@ -61310,7 +61346,7 @@
       "ny": 0.2499,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Kelly County: it turns up in a smuggling run at an airstrip rather than as a fixed pickup. Bring down the plane as it takes off, clear the area, then check the back of the van. It's a random night event, roughly 1 to 5 AM, when bikers meet for a deal at the airstrip.",
+      "guide": "Kelly County: it comes from a night-time smuggling deal at the airstrip by the highway rather than a fixed pickup. Go roughly 1 to 5 AM and drive east along the highway towards the strip: a small plane lands and a biker gang meets it with a white van. The gun is in the back of the van, along with some cash. Grabbing it starts a firefight and the plane takes off again. If bikers are holding someone hostage in the north-east building instead, deal with that first, then drive past again. If nothing is happening, come back another night.",
       "stats": [
         {
           "label": "Category",
@@ -62381,7 +62417,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Camo pattern of the Fairview FF-50 that can't be modded. You can't buy it: it's dropped by the armed hunter in Easter egg 18. Kill him and pick the rifle up where he falls, as it isn't handed to you at the end.",
+      "guide": "Camo pattern of the Fairview FF-50 that can't be modded. You can't buy it: it's dropped by the armed hunter in Easter egg 18. Kill him and pick the rifle up where he falls, as it isn't handed to you at the end. Missable: if you leave without it, it's gone.",
       "stats": [
         {
           "label": "Category",
@@ -62399,7 +62435,8 @@
       "nx": 0.5383,
       "ny": 0.0896,
       "region": "Lummox County",
-      "area": "Hyde Island"
+      "area": "Hyde Island",
+      "missable": true
     },
     {
       "id": "wp-franciscos-lmg-6",
@@ -62511,7 +62548,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Unique knife behind a locked upstairs door in the Evergreen cabin on Lake Tallaloko's west side, East Lummox County. The door code comes from a puzzle that opens up after chapter 2; see Easter egg 36.",
+      "guide": "Unique knife in the locked Evergreen cabin on Lake Tallaloko's north-west shore, East Lummox County. Go round the stone wall from the lake side; the knife lies in the middle of the ritual circle inside. The door code comes from two clues you can photograph from chapter 2 on; see Easter egg 36.",
       "stats": [
         {
           "label": "Category",
@@ -62729,7 +62766,7 @@
       "ny": 0.2135,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Odd knife covered in strange symbols, in a small sunken boat east of Little Hardin Island. From about 10 PM, follow the green-lit buoys east from the lighthouse until fog rolls in and your engine cuts out, then dive with scuba gear and a metal detector: the knife is under one of the wreck's seats.",
+      "guide": "Odd knife covered in strange symbols, in a small sunken boat east of Little Hardin Island. Between 10 PM and 5 AM, follow the green-lit buoys east from the lighthouse until fog rolls in and your engine cuts out, then dive with scuba gear and a metal detector: the knife lies inside the wreck beside a skeleton. Works in any chapter.",
       "stats": [
         {
           "label": "Category",
@@ -62751,7 +62788,7 @@
       "ny": 0.4664,
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Zebra-print bat handed to Lucia as the reward for a chapter 3 music-video mission in Crosstown.",
+      "guide": "Zebra-print bat paid out, along with $2,000, about a day after you finish a chapter 3 music-video mission in Crosstown. Either character can play it.",
       "stats": [
         {
           "label": "Category",
@@ -62771,7 +62808,7 @@
       "category": "weapons",
       "subgroup": "Variants",
       "spoiler": true,
-      "guide": "Signed bat from adult star Candy Suxxx, inside Gil Reynolds' mansion in Peacock Estates. You can only grab it while searching the house for the safe during a chapter 3 story mission. Missable.",
+      "guide": "Signed bat from adult star Candy Suxxx, in the garage of Gil Reynolds' mansion on Gable Drive, Peacock Estates. Once the chapter 3 story mission at the house is done, climb the fence beside the gate and force open the left of the two brown garage doors: the bat leans on the back wall between the bench and the cue rack. Not missable.",
       "stats": [
         {
           "label": "Category",
@@ -65401,7 +65438,8 @@
       "revealedTitle": "The Pennywise elevator",
       "revealedGuide": "Go into the Haymarket building in Ocean Beach and turn left from reception to the lifts. The left lift has a red balloon on it and is out of order, so call the right one: it arrives stuffed with balloons. Step in and let the doors close. The light cuts out and a clown appears for a moment before vanishing. There's no reward.",
       "nx": 0.734,
-      "ny": 0.4978
+      "ny": 0.4978,
+      "area": "Ocean Beach"
     },
     {
       "id": "ee-16",
@@ -65729,7 +65767,7 @@
       "area": "Grayson",
       "guide": "A nod to a horror novel, hidden in the woods in Lummox County.",
       "revealedTitle": "Pet Sematary",
-      "revealedGuide": "Grayson: in the woods beside SR-73 in southern Grayson, follow the strange animal noises to a hidden pet cemetery. Scanning the graves also counts as the Pet Cemetery WAiNK curiosity.",
+      "revealedGuide": "Grayson: in the woods beside SR-73 in southern Grayson, follow the strange animal noises to a hidden pet cemetery. Scanning the graves also counts as the Pet Cemetery WAiNK curiosity. A black ghost cat seen around Grayson, which vanishes in blue smoke, leads you up the woodland path here. At night, light the last candle to bring the cat, Gomez, back to life, then pet him for a Focus boost.",
       "guideLinks": {
         "Pet Cemetery": "wc-pet-cemetery"
       }
@@ -66224,7 +66262,7 @@
       "area": "Ambrosia",
       "guide": "A rooftop in Ambrosia, west of the gun store, with a second part at a house in south-east Capri.",
       "revealedTitle": "Breaking Bad nods",
-      "revealedGuide": "Head west from the gun store on the western edge of Ambrosia and follow the curving road: a green house on the left has a pizza lying on its roof, like the one Walter White throws. For the second nod, go to south-east Capri, east of the stadium and south of Tortoise Lake, where a house is tented for fumigation with a Leonida Pest Control sign and a Bugstars van outside. Keep an eye out on the roads too: cement trucks branded Grey Matter Ready-Mix, a nod to Gray Matter Technologies, turn up at random around Leonida."
+      "revealedGuide": "Head west from the gun store on the western edge of Ambrosia and follow the curving road: a green house on the left has a pizza lying on its roof, like the one Walter White throws. For the second nod, go to south-east Capri, just south of Tortoise Lake and north-west of the stadium, where a house is tented for fumigation with a Leonida Pest Control sign and often a Bugstars van outside (Capri has other tented houses, so look for the banner). You can slip under the back of the tent, but the fumes wear your health down. Keep an eye out on the roads too: cement trucks branded Grey Matter Ready-Mix, a nod to Gray Matter Technologies, turn up at random around Leonida."
     },
     {
       "id": "ee-72",
@@ -67434,7 +67472,7 @@
       "area": "Little Cuba",
       "guide": "A night-time theft in Little Cuba that needs a truck and a lot of nerve.",
       "revealedTitle": "The ATM thieves",
-      "revealedGuide": "At night in Little Cuba, two men may be tearing a wall ATM loose with a tow truck and dragging it away. Confront them and they give up the machine; break open its cash cassettes to get the marked bills inside. It can turn up elsewhere in Vice City too."
+      "revealedGuide": "At night in Little Cuba, two men may be tearing a wall ATM loose with a tow truck and dragging it away. Confront them and they give up the machine; break open its cash cassettes to get the marked bills inside. It can turn up elsewhere in Vice City too. It also happens at night at the RON gas station in Bayside, where the cassettes have been reported to hold about $6,500."
     },
     {
       "id": "ee-166",
@@ -67607,6 +67645,342 @@
       "guide": "Hold up a store and, now and then, the cashier reacts in an unexpected way. Random, no fixed spot.",
       "revealedTitle": "The gun-fan cashier",
       "revealedGuide": "During a random store hold-up, the cashier sometimes asks to hold your gun so he can look it over. What happens next varies, so hand it over at your own risk. No fixed spot and no reward beyond the till."
+    },
+    {
+      "id": "ee-182",
+      "title": "Easter egg 182",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "A red sign standing in the water at the north end of a Kelly County swamp hides a puzzle. Read it carefully. Weapon and drugs as the reward.",
+      "revealedTitle": "The Buckskin Swamp sign",
+      "revealedGuide": "At the north end of Buckskin Swamp, a red wooden sign stands in a pool among the cypresses. Its numbers are a decoy: read its reflection in the water, which flips the order and the arrows. Facing the sign, go 8 steps left (west) to a stump marked with a cross, then 18 steps south to a second marked stump, then 13 steps south-west and 11 steps south-east to the last tree. A grey box at its base holds a Duke Mustang .357 with ammo, plus some cocaine."
+    },
+    {
+      "id": "ee-183",
+      "title": "Easter egg 183",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Crosstown",
+      "guide": "A ready-modified street car with a cheeky number plate sometimes waits by a Crosstown garage. Just the car.",
+      "revealedTitle": "The Speed Demon Sultan",
+      "revealedGuide": "A grey Emperor Sultan with the plate SPD DMN, taped headlights and modifications already fitted is sometimes parked beside the Caledonia Boulevard Garage off NE 4th Ave in Crosstown, in the scrapyard alley north of Dutch Courage. It doesn't always spawn, so come back later if it's missing. It has a tracker, and registering it costs about $5,400."
+    },
+    {
+      "id": "ee-184",
+      "title": "Easter egg 184",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A police traffic stop in Ocean Beach goes badly wrong. Random; check the car they stopped.",
+      "revealedTitle": "The rookie cop",
+      "revealedGuide": "At a roadside traffic stop in Ocean Beach, two police cruisers have boxed in a sports car. The woman they arrested wriggles out through the squad car's window and runs, and the nervous rookie fires after her and hits his own partner instead. It's random. One guide reports a bag of drugs in the sports car's trunk."
+    },
+    {
+      "id": "ee-185",
+      "title": "Easter egg 185",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "guide": "Something unmapped floats in the bay west of Port Gellhorn. Bring a boat. No reward.",
+      "revealedTitle": "The trash island",
+      "revealedGuide": "In Draper Bay, west of Port Gellhorn, a floating island of rubbish that isn't on the map is solid enough to walk on. There's a single white plastic chair on it and dead fish in the murky water around it. Nothing to collect."
+    },
+    {
+      "id": "ee-186",
+      "title": "Easter egg 186",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Lummox County",
+      "guide": "Out in the Lummox County woods, an over-keen fitness fan has a run-in with a big cat, then wants to race you. No reward.",
+      "revealedTitle": "The paleo bro",
+      "revealedGuide": "In the Lummox County woods, a raw-diet gym bro shouts at a panther up a tree until it runs off, then challenges you to a foot race. Win or lose, there's no reward beyond bragging rights."
+    },
+    {
+      "id": "ee-187",
+      "title": "Easter egg 187",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "An odd evening stroll in Port Gellhorn. No reward.",
+      "revealedTitle": "The chicken walker",
+      "revealedGuide": "After dark in Port Gellhorn, a man may be out walking his pet chicken on a leash, with the bird dressed up in clothes. It's just a sight to see; there's no reward."
+    },
+    {
+      "id": "ee-188",
+      "title": "Easter egg 188",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "A shop clerk in Port Gellhorn has an unusual offer.",
+      "revealedTitle": "The staged robbery",
+      "revealedGuide": "At Avery Pawn in Port Gellhorn, the clerk may recognise Jason and Lucia and suggest faking a robbery. Punch him and he gives you the code to the back-room safe. Leave him standing and he calls the police to make it look real."
+    },
+    {
+      "id": "ee-189",
+      "title": "Easter egg 189",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Some visitors on the Ocean Beach strip need directions. No reward.",
+      "revealedTitle": "The lost tourists",
+      "revealedGuide": "On the Ocean Beach strip, three tourists in a pink golf cart may pull up and ask you where the nearest ATM is. Answer them and the driver heads off and finds one. There's no reward."
+    },
+    {
+      "id": "ee-190",
+      "title": "Easter egg 190",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "South Vice Dale County",
+      "guide": "A warehouse near Hamlet hides the aftermath of something bad.",
+      "revealedTitle": "The teddy bear factory",
+      "revealedGuide": "On the edge of Hamlet, by the big gravel-pit pools off the highway, the red Apollo Aggregates warehouse hides a drug operation gone wrong. Get in through the grey side door and you'll find the crew already dead, teddy bears cut open and stuffed with cocaine, and a van full of them. Search the rooms for cash, drugs and guns. The office safe holds a trading card."
+    },
+    {
+      "id": "ee-191",
+      "title": "Easter egg 191",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Buckskin Swamp",
+      "guide": "Something is hidden under a container at a building site in Kelly County. No reward.",
+      "revealedTitle": "The robot graveyard",
+      "revealedGuide": "At the Schlott Construction site in Buckskin Swamp, an orange shipping container on the edge of the lot sits over a pit. Shift the container and you'll find it full of scrapped robots."
+    },
+    {
+      "id": "ee-192",
+      "title": "Easter egg 192",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Little Cuba",
+      "guide": "A film nod at a Little Cuba shop.",
+      "revealedTitle": "The Spring Breakers robbers",
+      "revealedGuide": "At the Fast Cash pawn shop in Little Cuba, two women in swimsuits and balaclavas are stuck inside after a robbery gone wrong, a nod to the film Spring Breakers. Let them out, and you can loot the display cases yourself."
+    },
+    {
+      "id": "ee-193",
+      "title": "Easter egg 193",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Ambrosia",
+      "guide": "Someone in Ambrosia is in a tight spot, and you get a choice.",
+      "revealedTitle": "The man tied to the bed",
+      "revealedGuide": "In a green building in the alley south-east of the Xero Food Mart in Ambrosia, a man lies tied to a bed with a safe beside him. Quietly take the cash in the safe (about $1,200) without being seen, or untie him for a Focus boost."
+    },
+    {
+      "id": "ee-194",
+      "title": "Easter egg 194",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Southside",
+      "guide": "Another festive surprise in a shipping container, this one at the back of a Southside shopping plaza warehouse. You need a tool you get in chapter 3.",
+      "revealedTitle": "The second SCOOP Christmas container",
+      "revealedGuide": "At the back of the warehouse at Gator Plaza in Southside, north-east of Hamlet, cut open the SCOOP container with the Cut-Off Tool. Inside is more Christmas decor and some cash. It pairs with the Santa container behind Evergreen Shopping Mall."
+    },
+    {
+      "id": "ee-195",
+      "title": "Easter egg 195",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Peacock Estates",
+      "guide": "A chapter 3 story mission has a hidden alternative scene that's easy to miss. No reward.",
+      "revealedTitle": "Gil Reynolds' widow",
+      "revealedGuide": "In the chapter 3 mission Safe Word, once the safe is ripped out of Gil Reynolds' mansion, turn back and run Gil over with the safe still in tow. Later Nicole's usual phone call with Gil becomes a call with his wife Cindy, who learns he's dead; Nicole notes his money will keep her comfortable. Nothing in the game hints at it, and there's no reward."
+    },
+    {
+      "id": "ee-196",
+      "title": "Easter egg 196",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "Using an ATM in Vice City can draw an unwelcome visitor. Be ready for a fight.",
+      "revealedTitle": "The ATM borrower",
+      "revealedGuide": "Right after you use an ATM in Vice City (it's been seen when Lucia pays cash in), a woman walks up and asks to borrow $500. Turn her down and she pulls a gun on you; one guide says it happens even if you pay. Paying is reported to give Focus, and you can search her afterwards to get your money back. It's a random event."
+    },
+    {
+      "id": "ee-197",
+      "title": "Easter egg 197",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Bayside",
+      "guide": "Lucia only. A gym session in Bayside around midday can lead to a clash and a one-of-a-kind hat.",
+      "revealedTitle": "The gym influencer's cap",
+      "revealedGuide": "As Lucia, work out at Dynamix Fitness in Bayside between noon and 4 PM. Switching characters and back (a save and reload helps) can set off an encounter with a fitness influencer who's angry that Lucia walked into her video. Knock her down and her pink \"I'm That B****\" cap falls off: grab it before the police arrive and save it at a wardrobe to keep it. This is the only way to get the cap."
+    },
+    {
+      "id": "ee-198",
+      "title": "Easter egg 198",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Shoeless Keys",
+      "guide": "Some wildlife photographers in the Keys have something worth taking. It stays with you, though it does little.",
+      "revealedTitle": "The tourist's DSLR camera",
+      "revealedGuide": "At the wildlife viewing area in Shoeless Keys, north-east of Key Lento, photographers stand at the water's edge between the observation building and the small marina. Bump one into the shallows and pick up his camera; it can land under him. Avoid punching him, as the camera can vanish. It goes in your weapon wheel next to the binoculars and gives a zoomed first-person view, but it can't take photos: use your phone for those."
+    },
+    {
+      "id": "ee-199",
+      "title": "Easter egg 199",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A crash at a Vice City junction can leave something valuable behind if you're quick.",
+      "revealedTitle": "The crashed getaway car",
+      "revealedGuide": "On Vice City streets (most often Downtown, also Crosstown, Little Cuba and Stockyard), bank robbers' getaway car crashes at a junction and they scatter on foot. Search the wreck before the police arrive: their bag holds about $1,800."
+    },
+    {
+      "id": "ee-200",
+      "title": "Easter egg 200",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Steal enough cars around Ocean Beach and one of them may have an unexpected passenger. No reward.",
+      "revealedTitle": "The streamer in the trunk",
+      "revealedGuide": "Keep stealing cars around Ocean Beach until you hear banging from the trunk: a streamer is in there doing a live trunk challenge. A viewer calls the police and the chase sends his viewer count up; at the end he jumps out to prove it's real, and may not survive. Don't open the trunks of parked cars to look for him, or he calls the cops and walks off. No reward, and you still have to lose the police."
+    },
+    {
+      "id": "ee-201",
+      "title": "Easter egg 201",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "guide": "A driver with car trouble in Vice City could use a lift, and makes it worth your while.",
+      "revealedTitle": "The stranded motorist",
+      "revealedGuide": "Around Vice City (reported in Little Cuba, Crosstown, Tequesta, Salton, Southside, La Perle and other districts), a man stands by his broken-down car and asks for a ride. Drive him to his stop and he pays you when you get there (one run paid $1,875)."
+    },
+    {
+      "id": "ee-202",
+      "title": "Easter egg 202",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Keep an eye on an Ocean Beach jewelry store: sometimes someone else gets there first, and following them pays off.",
+      "revealedTitle": "The Rococo Rich robbers",
+      "revealedGuide": "At the Rococo Rich jewelry store in Ocean Beach, a robbery crew sometimes hits the shop, by day or night. You can step in, question them or rob them yourself. Follow them quietly to their getaway van in a nearby alley (go in loud and they open fire) and take the Senator Mask from the back; it's saved to your wardrobe. If nothing's happening, come back later."
+    },
+    {
+      "id": "ee-203",
+      "title": "Easter egg 203",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "In Port Gellhorn, a stranger on the run asks you for a ride and some backup. Expect a fight.",
+      "revealedTitle": "Harper's dog",
+      "revealedGuide": "In Port Gellhorn, Harper, on the run from Kolt & Associates, gets into your car and asks for a ride to a warehouse by June Import & Export, off Glenwood Ave, where the gang is holding her dog Rosie. Back her up: follow her in while she frees the dog, then fight off the Kolt members who come out of the garage. There's no payment, but you can loot the cash and goods lying around afterwards."
+    },
+    {
+      "id": "ee-204",
+      "title": "Easter egg 204",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Catalan Key",
+      "guide": "Someone is in trouble on the water off one of Vice City's bay islands, and helping out leads to a second, better-paid job.",
+      "revealedTitle": "WizzyJ!z, the stranded streamer",
+      "revealedGuide": "Off Catalan Key in Vice City's bay (also seen off Gloriana Key, Peacock Estates and Corsair Key), the streamer WizzyJ!z is stuck beside his flipped jet ski, live on stream. Give him a lift to the nearest bridge for $100. He then talks you into stealing his rival SweetpieCosmo's boat: shake off the pursuit for another $1,000."
+    },
+    {
+      "id": "ee-205",
+      "title": "Easter egg 205",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "La Perle",
+      "guide": "Odd noises from the back of a small La Perle grocery lead to an embarrassing discovery, and a generous shopkeeper.",
+      "revealedTitle": "The sausage photoshoot",
+      "revealedGuide": "Go into the small grocery next to the Vetiver Minimarket in La Perle by the back door and follow the camera-shutter sounds to the walk-in freezer. The clerk is in there, wearing nothing, taking photos of himself posing with sausages. Catch him at it and he lets you take whatever you want from the store, or you can rob it instead."
+    },
+    {
+      "id": "ee-206",
+      "title": "Easter egg 206",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Bayside",
+      "guide": "Pass a Bayside car showroom after dark and you may find someone else doing the shopping.",
+      "revealedTitle": "The Status Auto Imports car thieves",
+      "revealedGuide": "In the evening or at night (about 5 PM to 7 AM), a gang may be stealing high-end cars from the Status Auto Imports showroom in Bayside. Take the thieves out or steal one of the cars yourself, but they're fitted with anti-theft systems, so expect trouble driving off. No reward."
+    },
+    {
+      "id": "ee-207",
+      "title": "Easter egg 207",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Dalton Island",
+      "guide": "By day on the Vice Beach shores, a stray dog may be up to no good. Follow it.",
+      "revealedTitle": "The dog with a wallet",
+      "revealedGuide": "By day on the Vice Beach shores (one spot is on Dalton Island near the Big Entrance; also seen on Oldby Island, Washington Island and Vinewood Beach), a barking stray runs along the sand with a wallet in its mouth. Follow it slowly on foot, as a car can scare it off. It leads you into the bushes to a hidden stash with a valuable watch you can pawn."
+    },
+    {
+      "id": "ee-208",
+      "title": "Easter egg 208",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Late at night around Ocean Beach, a couple of party-goers need a lift. No reward.",
+      "revealedTitle": "Two girls who want a ride",
+      "revealedGuide": "At night (about 7 PM to 6 AM) around Ocean Beach and the rest of Vice Beach, two women out partying ask you for a lift. One pair wants to cruise Ocean Drive for a while before moving on; another just wants a ride home. Drive them where they ask. No reward has been reported."
+    },
+    {
+      "id": "ee-209",
+      "title": "Easter egg 209",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Kelly County",
+      "area": "Port Gellhorn",
+      "guide": "Leave your car outside a Port Gellhorn shop and some locals may take a shine to it. No reward.",
+      "revealedTitle": "The Kolts posing with your car",
+      "revealedGuide": "Park in a Port Gellhorn lot (one spot is outside Uncle Jack's Liquor) and go shopping. When you come back, two Kolt & Associates members are posing with your car for photos, and then they try to mug you. In La Perle the San4San gang does something similar, sitting on your car and refusing to move. No reward."
+    },
+    {
+      "id": "ee-210",
+      "title": "Easter egg 210",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "Around Ocean Beach, someone on two wheels is sure you nearly ran them over. No reward.",
+      "revealedTitle": "The angry cyclist",
+      "revealedGuide": "Around Ocean Beach (it's been seen by the LTD Food Mart), a cyclist stops you and insists you nearly hit him and owe him an apology. You can apologise, deny it, or wind him up and start a fight. No reward."
+    },
+    {
+      "id": "ee-211",
+      "title": "Easter egg 211",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Vice-Dale County",
+      "area": "Ocean Beach",
+      "guide": "A roadside argument around Ocean Beach over a car being towed. Step in, or make the most of the distraction.",
+      "revealedTitle": "The tow-truck fight over a Tempesta",
+      "revealedGuide": "Around Ocean Beach (it also turns up Downtown and in Tequesta), a big man is beating up a tow-truck driver who's hoisting his Pegassi Tempesta. Step in and floor him, or take the car while they're busy. At one Downtown spot it's the pink Tempesta that Randy wants for his Wish List. The car is the only reward."
+    },
+    {
+      "id": "ee-212",
+      "title": "Easter egg 212",
+      "category": "easter-eggs",
+      "spoiler": true,
+      "region": "Mariana County",
+      "area": "Key Lento",
+      "guide": "Someone in north Key Lento keeps a camera on the house next door. Daytime, no reward.",
+      "revealedTitle": "Mandy films the neighbour",
+      "revealedGuide": "By day, check Mandy's house in north Key Lento (the blue one with the white porch on Palm Beach Drive, just past the big American flag). She may be secretly filming her next-door neighbour Bert, who puts on a show to bother the holiday renters; one guide says he dances naked. It's a short scene with no reward."
     }
   ],
   "rules": {
@@ -68872,7 +69246,8 @@
           "sf-53",
           "sf-55",
           "sf-51",
-          "sf-47"
+          "sf-47",
+          "sf-68"
         ]
       },
       "tr-21": {
